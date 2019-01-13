@@ -5,4 +5,4 @@
 **[[Theme customization]]**  
 **[[CSS variables]]**
 
-## Theme Programming
+## Theme Development
