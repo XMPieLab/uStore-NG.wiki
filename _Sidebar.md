@@ -5,4 +5,9 @@
 **[[CSS variables]]**
 
 ## Theme Development
-**[Preparation]**
+**[Preparation](Preparation-for-theme-development)**  
+**[[Theme file structure]]**  
+**[[Adding a new page]]**  
+**[[Working with localization]]**  
+**[[Adding a new page]]**  
+**[[Adding a component]]** 
