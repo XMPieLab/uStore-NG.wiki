@@ -5,6 +5,7 @@
 **[[CSS variables]]**
 
 ## Theme Development
+**[[Theme development overview]]**
 **[Preparation](Preparation-for-theme-development)**  
 **[[Theme file structure]]**
 
