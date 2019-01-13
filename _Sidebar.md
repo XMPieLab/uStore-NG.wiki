@@ -6,7 +6,8 @@
 
 ## Theme Development
 **[Preparation](Preparation-for-theme-development)**  
-**[[Theme file structure]]**  
+**[[Theme file structure]]**
+
 **[[Adding a new page]]**  
 **[[Working with localization]]**  
 **[[Adding a new page]]**  
