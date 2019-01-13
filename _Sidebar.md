@@ -8,7 +8,7 @@
 **[[Theme development overview]]**  
 **[Preparation](Preparation-for-theme-development)**  
 **[[Theme file structure]]**  
-**[[State management]]**
+**[[State management]]**  
 **[[Custom state]]**
 
 **[[Adding a new page]]**  
