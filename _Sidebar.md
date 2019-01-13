@@ -1,6 +1,7 @@
 **[[Home]]**
 
-#Theme customization  
-**[[CSS-Variables]]**
+## Theme customization  
+**[[Theme customization]]**  
+**[[CSS variables]]**
 
-#Theme Programming
+## Theme Programming
