@@ -11,7 +11,7 @@
 **[[State management]]**  
 **[[Custom state]]**
 
-**[[Adding HTML content]]
+**[[Adding HTML content]]**  
 **[[Adding a new page]]**  
 **[[Working with localization]]**  
 **[[Adding a component]]**  
