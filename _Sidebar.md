@@ -5,11 +5,13 @@
 **[[CSS variables]]**
 
 ## Theme Development
-**[[Theme development overview]]**
+**[[Theme development overview]]**  
 **[Preparation](Preparation-for-theme-development)**  
-**[[Theme file structure]]**
+**[[Theme file structure]]**  
+**[[State management]]**
+**[[Custom state]]**
 
 **[[Adding a new page]]**  
 **[[Working with localization]]**  
-**[[Adding a new page]]**  
-**[[Adding a component]]** 
+**[[Adding a component]]**  
+**[[Working with REST API]]**
