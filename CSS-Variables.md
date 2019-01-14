@@ -2,16 +2,15 @@ The AquaBlue theme comes with CSS variables that affect many aspects of the UI.
 
 
 --default-font-weight  
---base-color-1: #ffffff;  
---base-color-2: #000000;  
---body-font-size: 14px;    /*!!!!!! For Hadas, remove and use var(--text-size-regular) */  
---body-min-width: 320px;  
 /* variables controlling theme (edited in theme editor) */  
 --header-height-desktop: 80px;  
 --header-height-mobile: 50px;  
+--header-padding-desktop  
+--header-padding-mobile  
 --header-background-color: #ffffff;  
 --text-color-header: #000000;  
---logo-image: '';  
+--logo-image
+--logo-image-mobile  
 --homepage-carousel-slide-1-image: '';  
 --homepage-carousel-slide-1-main-text: '';  
 --homepage-carousel-slide-1-sub-text: '';  
