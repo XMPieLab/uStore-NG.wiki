@@ -1,1 +1,1 @@
-Welcome to the uStore-NG wiki!
+Welcome to the uStore-NG wiki.
