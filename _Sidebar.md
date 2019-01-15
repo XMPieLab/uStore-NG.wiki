@@ -15,4 +15,5 @@
 **[[Adding a new page]]**  
 **[[Working with localization]]**  
 **[[Adding a component]]**  
-**[[Working with REST API]]**
+**[[Working with REST API]]**  
+**[[Theme tips and tricks]]**
