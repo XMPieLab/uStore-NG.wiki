@@ -10,6 +10,8 @@
 **[[Theme file structure]]**  
 **[[State management]]**  
 **[[Custom state]]**
+**[[Edit css variables]]**
+**[[Edit fonts]]**
 
 **[[Adding HTML content]]**  
 **[[Adding a new page]]**  
