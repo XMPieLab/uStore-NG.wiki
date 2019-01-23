@@ -2,7 +2,7 @@
 
 ## Theme customization  
 **[[Theme customization overview]]**  
-**[[CSS variables]]**
+**[[CSS variables]]**  
 **[[CSS editing]]**
 
 ## Theme Development
