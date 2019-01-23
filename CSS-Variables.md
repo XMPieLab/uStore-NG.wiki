@@ -1,67 +1,69 @@
-The AquaBlue theme comes with CSS variables that affect many aspects of the UI.
+**Header variables**  
+--header-height-desktop – The height of the header on desktop breakpoints  
+--header-height-mobile - The height of the header on mobile breakpoints  
+--header-padding-desktop – The padding of the header div on desktop breakpoints  
+--header-padding-mobile – The padding of the header div on mobile breakpoints  
+--header-background-color – The background color of the header  
+--text-color-header – The color of texts and icons in the header  
+--logo-image – The URL of the logo image on desktop breakpoints  
+--logo-image-mobile - The URL of the logo image on mobile breakpoints  
 
+**Mobile hamburger menu variables**  
+--submenu-background-color – The background color of the heading of a sub menu  
+--text-color-submenu: The text color of the heading of a sub menu  
 
---default-font-weight  
-/* variables controlling theme (edited in theme editor) */  
---header-height-desktop: 80px;  
---header-height-mobile: 50px;  
---header-padding-desktop  
---header-padding-mobile  
---header-background-color: #ffffff;  
---text-color-header: #000000;  
---logo-image
---logo-image-mobile  
---homepage-carousel-slide-1-image: '';  
---homepage-carousel-slide-1-main-text: '';  
---homepage-carousel-slide-1-sub-text: '';  
---homepage-carousel-slide-1-button-text: '';  
---submenu-background-color: #ffffff;  
---text-color-submenu: #000000;  
---text-color-highlight-hover: #ffffff;  
---carousel-height-desktop: 600px;  
---carousel-height-mobile: calc(var(--carousel-height-desktop)*0.75);  
---text-color-carousel:  #ffffff;  
---footer-background-color: #000000;  
---footer-text-color:  #ffffff;  
---category-image-height: 180px;  
----image-box-height: 275px;  
-/* common variables controlling theme and skin */  
---image-box-background-color: #f1f1f3;  
---image-box-border-width: 0px;  
---image-box-border-color: #d6d6d6;  
---button-primary-background-color: #2c50ff;  
---button-primary-border-color: var(--button-primary-background-color);  
---button-primary-text-color:  #ffffff;  
---button-secondary-background-color:  #ffffff;  
---button-secondary-border-color: var(--button-primary-background-color);  
---button-secondary-text-color: var(--button-primary-background-color);  
---text-color-heading: var(--text-color-ultra-dark);  
---text-color-ultra-dark: #000000;  
---text-color-dark: #484848;  
---text-color-medium: #767676;  
---text-color-disabled: #cacaca;  
---color-error: #ff625a;  
---color-warning: #f5a623;  
---color-success: #2fc943;  
---color-line: #d6d6d6;  
---color-highlight: #2c50ff;  
---color-fill: #f1f1f3;  
---font-family: 'OpenSans Regular';  
---image-box-padding: 20px;  
---button-border-radius: 25px;  
---text-size-h1: 60px;  
---text-size-h2: 30px;  
---text-size-h3: calc(var(--text-size-h1)*0.4);  
---text-size-h4: calc(var(--text-size-h2)*0.67);  
---text-size-label: 16px;  
---text-size-regular: calc(var(--text-size-label)*0.875);  
---text-size-fineprint: calc(var(--text-size-label)*0.75);  
-  
-/* variables controlling skin */  
---formfield-border-radius: 5px; /*!!!!!! For Daniel, remove and use var(--form-input-border-radius) */  
---form-input-border-radius: 5px;  
-  
---text-color-highlight: var(--color-highlight); /*!!!!!! For Daniel, remove and use var(--text-color-highlight) */  
---text-color-link: #2C50FF; /*!!!!!! For Daniel, remove and use var(--text-color-highlight) */  
---color-line-alpha: rgba(114,114,114,0.5); /*!!!!!!For Daniel, change the name to --table-scrollbar-color   */  
---color-dark: #484848; /*!!!!!!For Daniel, remvoe and change hardcoded on css*/  
+**Homepage banner variables**  
+--carousel-height-desktop – The height of the banner on desktop breakpoints  
+--carousel-height-mobile – The height of the banner on mobile breakpoints  
+--text-color-carousel:  The color of the heading texts  
+
+**Footer variables**  
+--footer-background-color – The background color of the footer  
+--footer-text-color – The text color
+
+**Button variabels**  
+A primary button is the main call to action on a page.  
+A secondary button is any other button on the page.  
+--button-primary-background-color – The background color of a primary button  
+--button-primary-border-color – The border color of a primary button  
+--button-primary-text-color - The text color of a primary button  
+--button-secondary-background-color - The background color of a secondary button  
+--button-secondary-border-color – The border color of a secondary button  
+--button-secondary-text-color – The text color of a secondary button  
+--button-border-radius – The radius of the button corners  
+
+**Image box variables**  
+Image boxes are the gray boxes that contain product images.  
+--image-box-height – The height of an image box  
+--image-box-background-color – The background color of an image box  
+--image-box-border-width – the border width of an image box  
+--image-box-border-color – the border color of an image box  
+--image-box-padding – The padding of the div which contains the image  
+
+**Text variables**  
+A few variables control the color of texts. They vary from darker tones to lighter tones of texts.  
+--text-color-heading - The color of heading texts in the main area of the site (not on header)  
+--text-color-ultra-dark – The color of the darkest text  
+--text-color-dark – The color of a dark text  
+--text-color-medium – The color of the lightest text  
+--text-color-disabled – The color of disabled text  
+--color-error – The color of error text  
+--color-warning – The color of warning text  
+--color-success: The color of success text  
+--color-line – The color of lines, e.g. divider lines, search bar border    
+--color-highlight: The main color of the theme, usually used for highlighted elements, e.g. links, total price, table header background, menu hover color  
+--color-fill – The background color for non-white regions (defaults to grey), e.g. image box background, All category menu  
+--text-color-on-highlight-bg – The text color on areas with –color-highlight background, e.g. table header text  
+--text-size-h1  
+--text-size-h2  
+--text-size-h3  
+--text-size-h4  
+--text-size-label - The text size of labels  
+--text-size-regular - The size of running text (usually descriptions)  
+--text-size-fineprint – The size of small text
+
+**More variables**  
+--category-image-height – The height of the div containing the category image  
+--form-input-border-radius – The corner radius of form input controls, e.g. textbox, dropdown  
+--table-scrollbar-color ***  
+--default-font-weight ***
