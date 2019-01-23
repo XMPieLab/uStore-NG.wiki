@@ -1,3 +1,8 @@
+uStore NG uses CSS variables to control the look or recurring UI elements such as buttons.  
+The theme editor edit the most commonly used variables in a WYSIWYG way.  
+You can set a value for the rest of the variables via the Variable CSS tab in the theme editor.  
+Note that any variable declared in the Variable CSS overides the value set in the theme editor.# # 
+
 **Header variables**  
 --header-height-desktop – The height of the header on desktop breakpoints  
 --header-height-mobile - The height of the header on mobile breakpoints  
