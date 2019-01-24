@@ -1,6 +1,6 @@
 uStore NG uses CSS variables to control the look of recurring UI elements, such as buttons.  
 The theme editor enables editing the most commonly-used variables in a WYSIWYG way.  
-You can set a value for the rest of the variables via the Variables CSS panel in the theme editor.  
+You can set a value for all other variables via the Variables CSS panel in the theme editor.  
 Note that any variable declared in the Variables CSS overrides the value set in the theme editor.
 
 **Header variables**  
