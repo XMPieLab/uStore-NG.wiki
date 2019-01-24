@@ -15,7 +15,7 @@ Note that any variable declared in the Variables CSS panel overrides the value s
 
 **Mobile hamburger menu variables**  
 **--submenu-background-color – The bg color of the heading (top row) of a submenu when drilling in on mobile**  
---text-color-submenu - The text color of the heading (top row) of a submenu when drilling in on mobile  
+**--text-color-submenu - The text color of the heading (top row) of a submenu when drilling in on mobile**  
 
 **Homepage banner variables**  
 --carousel-height-desktop – The height of the banner on desktop breakpoints  
