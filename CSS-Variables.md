@@ -9,7 +9,7 @@ Note that any variable declared in the Variables CSS panel overrides the value s
 --header-padding-desktop – The padding of the header div on desktop breakpoints  
 --header-padding-mobile – The padding of the header div on mobile breakpoints  
 --header-background-color – The background color of the header  
---text-color-header – The color of texts and icons in the header  
+--text-color-header – The color of text and icons in the header  
 --logo-image – The URL of the logo image on desktop breakpoints  
 --logo-image-mobile - The URL of the logo image on mobile breakpoints  
 
@@ -20,7 +20,7 @@ Note that any variable declared in the Variables CSS panel overrides the value s
 **Homepage banner variables**  
 --carousel-height-desktop – The height of the banner on desktop breakpoints  
 --carousel-height-mobile – The height of the banner on mobile breakpoints  
---text-color-carousel:  The color of the heading texts  
+--text-color-carousel:  The color of the heading text  
 
 **Footer variables**  
 --footer-background-color – The background color of the footer  
@@ -46,8 +46,8 @@ Image boxes are the gray boxes that contain product images.
 --image-box-padding – The padding of the div which contains the image  
 
 **Text variables**  
-A few variables control the color of texts. They vary from darker tones to lighter tones of texts.  
---text-color-heading - The color of heading texts in the main area of the site (not on header)  
+A few variables control the color of texts. They vary from darker tones to lighter tones.  
+--text-color-heading - The color of text in headings (e.g. H1, H2) in the body of the site (not in the header)  
 --text-color-ultra-dark – The color of the darkest text  
 --text-color-dark – The color of a dark text  
 --text-color-medium – The color of the lightest text  
