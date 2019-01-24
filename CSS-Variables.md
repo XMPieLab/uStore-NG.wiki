@@ -14,7 +14,7 @@ Note that any variable declared in the Variables CSS panel overrides the value s
 --logo-image-mobile - The URL of the logo image on mobile breakpoints  
 
 **Mobile hamburger menu variables**  
-**--submenu-background-color – The bg color of the heading (top row) of a submenu when drilling in on mobile**  
+**--submenu-background-color – The background color of the heading (top row) of a submenu when drilling in on mobile**  
 **--text-color-submenu - The text color of the heading (top row) of a submenu when drilling in on mobile**  
 
 **Homepage banner variables**  
@@ -47,24 +47,24 @@ Image boxes are the boxes that contain product images.
 
 **Text variables**  
 A few variables control the color of texts. They vary from darker tones to lighter tones.  
---text-color-heading - The color of text in headings (e.g. H1, H2) in the body of the site (not in the header)  
+**--text-color-heading - The color of text in headings (e.g. H1, H2) in the body of the site (not in the header)**  
 --text-color-ultra-dark – The color of the darkest text  
---text-color-dark – The color of a dark text  
---text-color-medium – The color of the lightest text  
+--text-color-dark – The color of the dark text  
+--text-color-medium – The color of the light text  
 --text-color-disabled – The color of disabled text  
 --color-error – The color of error text  
 --color-warning – The color of warning text  
 --color-success: The color of success text  
 --color-line – The color of lines, e.g. divider lines, search bar border    
 --color-highlight: The main color of the theme, usually used for highlighted elements, e.g. links, total price, table header background, menu hover color  
---color-fill – The background color for non-white regions (defaults to grey), e.g. image box background, All Category menu  
---text-color-on-highlight-bg – The text color which will overlay the highlight color (-–color-highlight) when the highlight color is used in the background, e.g. column headings in a table  
+--color-fill – The background color of non-white regions (defaults to grey), e.g. image box background, All Category menu  
+**--text-color-on-highlight-bg – The text color which overlays the highlight color (-–color-highlight) when the highlight color is used in the background, e.g. column headings in a table**  
 --text-size-h1  
 --text-size-h2  
 --text-size-h3  
 --text-size-h4  
 --text-size-label - The text size of labels  
---text-size-regular - The size of running text (usually descriptions)  
+--text-size-regular - The size of running text (usually used for descriptions)  
 --text-size-fineprint – The size of small text
 
 **More variables**  
