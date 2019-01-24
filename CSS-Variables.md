@@ -3,6 +3,8 @@ The theme editor, which is a WYSIWYG editor, lets you edit the commonly-used var
 However, you can set a value for all other variables via the Variables CSS panel in the theme editor.  
 Note that any variable declared in the Variables CSS panel overrides the value set in the theme editor.
 
+The following is a list of all available variables:
+
 **Header variables**  
 --header-height-desktop – The height of the header on desktop breakpoints  
 --header-height-mobile - The height of the header on mobile breakpoints  
