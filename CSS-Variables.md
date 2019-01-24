@@ -14,8 +14,8 @@ Note that any variable declared in the Variables CSS panel overrides the value s
 --logo-image-mobile - The URL of the logo image on mobile breakpoints  
 
 **Mobile hamburger menu variables**  
---submenu-background-color – The background color of the heading of a sub menu  
---text-color-submenu: The text color of the heading of a sub menu  
+--submenu-background-color – The background color of the heading of a submenu  
+--text-color-submenu: The text color of the heading of a submenu  
 
 **Homepage banner variables**  
 --carousel-height-desktop – The height of the banner on desktop breakpoints  
