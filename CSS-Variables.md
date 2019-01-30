@@ -13,7 +13,7 @@ The following is a list of the available variables:
 --header-background-color – The background color of the header  
 --text-color-header – The color of text and icons in the header  
 --logo-image – The URL of the logo image on desktop breakpoints  
---logo-image-mobile - The URL of the logo image on mobile breakpoints  
+--logo-image-mobile - The URL of the logo image on mobile breakpoints.
 
 **Mobile hamburger menu variables**  
 **--submenu-background-color – The background color of the heading (top row) of a submenu when drilling in on mobile**  
