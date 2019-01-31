@@ -1,4 +1,4 @@
-**[[Home]]**
+**[Home](uStore NG)**
 
 ## Theme customization  
 **[[Theme customization overview]]**  
