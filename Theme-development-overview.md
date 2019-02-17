@@ -20,4 +20,4 @@ Before you start developing a theme you'll need to understand basic concepts:
 2. Locating files and components you would like to edit. See [[file structure]]  
 3. Editing static content.  See **Editing static content** on the right menu.  
 4. Coding dynamic content and changing storefront behavior. See [[Coding a theme]] on the right menu.  
-5. Reading and writing uStore data using REST API. See [[Working with REST APIs]]  
+5. Reading and writing uStore data using REST API. See [[Working with REST API]]  
