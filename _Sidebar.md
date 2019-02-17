@@ -10,7 +10,7 @@
 **[[Getting started]]**   
 **[[Theme file structure]]**  
 
-### Editing static content  
+### Editing static content
 **[[Editing HTML content]]**  
 **[[Adding a new page]]**  
 **[[Adding a component]]**  
