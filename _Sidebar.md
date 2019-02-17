@@ -7,7 +7,7 @@
 
 ## Theme Development
 **[[Theme development overview]]**  
-**[Preparation](Preparation-for-theme-development)**  
+**[[Getting started]]**  
 **[[Theme file structure]]**  
 **[[State management]]**  
 **[[Custom state]]**  
