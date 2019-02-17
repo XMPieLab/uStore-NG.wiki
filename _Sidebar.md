@@ -7,8 +7,7 @@
 
 ## Theme Development
 **[[Theme development overview]]**  
-**[[Getting started]]**  
-**[[Theme configuration]]**  
+**[[Getting started]]**   
 **[[Theme file structure]]**  
 
 **[[Editing HTML content]]**  
