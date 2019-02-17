@@ -14,7 +14,7 @@
 **[[Editing HTML content]]**  
 **[[Adding a new page]]**  
 **[[Adding a component]]**  
-**[[Customizing a skin]]**
+**[[Customizing a skin]]**  
 **[[Edit css variables]]**  
 **[[Edit fonts]]**  
 
