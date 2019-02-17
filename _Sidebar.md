@@ -10,14 +10,14 @@
 **[[Getting started]]**   
 **[[Theme file structure]]**  
 
-## Editing static content  
+### Editing static content  
 **[[Editing HTML content]]**  
 **[[Adding a new page]]**  
 **[[Adding a component]]**  
 **[[Edit css variables]]**  
 **[[Edit fonts]]**  
 
-## Coding a theme
+### Coding a theme
 **[[uStore data model]]**  
 **[[Accessing uStore data model]]**  
 **[[Managing custom state]]**  
