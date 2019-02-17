@@ -22,7 +22,7 @@
 **[[uStore data model]]**  
 **[[Accessing uStore data model]]**  
 **[[Managing custom state]]**  
-**[[Working with REST APIs]]**  
+**[[Working with REST API]]**  
 **[[Working with localization]]**  
 **[[Helper services]]**  
 
