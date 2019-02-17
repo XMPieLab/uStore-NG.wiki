@@ -3,7 +3,7 @@
 ## Theme customization  
 **[[Theme customization overview]]**  
 **[[CSS variables]]**  
-**[[CSS editing]]**
+**[[CSS editing]]**  
 
 ## Theme Development
 **[[Theme development overview]]**  
@@ -14,6 +14,7 @@
 **[[Editing HTML content]]**  
 **[[Adding a new page]]**  
 **[[Adding a component]]**  
+**[[Customizing a skin]]**
 **[[Edit css variables]]**  
 **[[Edit fonts]]**  
 
