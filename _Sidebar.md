@@ -8,15 +8,21 @@
 ## Theme Development
 **[[Theme development overview]]**  
 **[[Getting started]]**  
+**[[Theme configuration]]**  
 **[[Theme file structure]]**  
-**[[State management]]**  
-**[[Custom state]]**  
+***
+**[[Editing HTML content]]**  
+**[[Adding a new page]]**  
+**[[Adding a component]]**  
 **[[Edit css variables]]**  
 **[[Edit fonts]]**  
-
-**[[Adding HTML content]]**  
-**[[Adding a new page]]**  
-**[[Working with localization]]**  
-**[[Adding a component]]**  
-**[[Working with REST API]]**  
+***
+**[[uStore data model]]**  
+**[[Accessing uStore data model]]**  
+**[[Managing custom state]]**  
+**[[Working with REST APIs]]**  
+**[[Working with localization]]**
+**[[Helper services]]**  
+***
+**[[Adding external package]]**
 **[[Theme tips and tricks]]**
