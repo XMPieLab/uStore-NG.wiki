@@ -2,8 +2,8 @@
 
 ## Theme customization  
 **[[Theme customization overview]]**  
-**[[CSS variables]]**  
-**[[CSS editing]]**  
+**[[Editing CSS variables]]**  
+**[[Editing CSS]]**  
 
 ## Theme Development
 **[[Theme development overview]]**  
@@ -15,8 +15,8 @@
 **[[Adding a new page]]**  
 **[[Adding a component]]**  
 **[[Customizing a skin]]**  
-**[[Edit css variables]]**  
-**[[Edit fonts]]**  
+**[[Editing css variables]]**  
+**[[Editing fonts]]**  
 
 ### Coding a theme
 **[[uStore data model]]**  
