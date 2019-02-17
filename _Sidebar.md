@@ -21,8 +21,8 @@
 **[[Accessing uStore data model]]**  
 **[[Managing custom state]]**  
 **[[Working with REST APIs]]**  
-**[[Working with localization]]**
+**[[Working with localization]]**  
 **[[Helper services]]**  
 ***
-**[[Adding external package]]**
+**[[Adding external package]]**  
 **[[Theme tips and tricks]]**
