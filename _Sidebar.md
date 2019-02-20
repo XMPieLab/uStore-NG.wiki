@@ -15,7 +15,7 @@
 **[[Adding a new page]]**  
 **[[Adding a component]]**  
 **[[Customizing a skin]]**  
-**[[Editing css variables]]**  
+**[[Adding css variables]]**  
 **[[Editing fonts]]**  
 
 ### Coding a theme
