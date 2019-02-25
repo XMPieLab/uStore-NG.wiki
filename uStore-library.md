@@ -2,3 +2,8 @@ The uStore library is a pure javascript library which enables you to access the 
 
 How to import the library: 
 `import { UStoreProvider } from '@ustore/core'`
+
+How to access the REST API: 
+`UStoreProvider.api.{controller-name}.{function-name}`
+
+
