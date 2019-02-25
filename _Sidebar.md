@@ -19,6 +19,7 @@
 **[[Editing fonts]]**  
 
 ### Coding a theme
+**[[uStore library]]**  
 **[[uStore data model]]**  
 **[[Accessing uStore data model]]**  
 **[[Managing custom state]]**  
