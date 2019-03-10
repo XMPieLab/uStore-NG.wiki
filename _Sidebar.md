@@ -20,7 +20,6 @@
 
 ### Coding a theme
 **[[uStore library]]**  
-**[[uStore data model]]**  
 **[[Accessing uStore data model]]**  
 **[[Managing custom state]]**  
 **[[Working with REST API]]**  
