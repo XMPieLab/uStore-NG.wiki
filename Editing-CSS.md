@@ -16,5 +16,3 @@ Use the snippet below. The class you recorded is referred as main-class in it.
    background-image: url("../assets/<image-file>");
 }
 ```
-
-**Changing product image box height**
