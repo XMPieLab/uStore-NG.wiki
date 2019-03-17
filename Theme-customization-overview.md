@@ -1,2 +1,1 @@
-uStore NG makes look and feel customization easy and flexible.  
-...
+Coming soon
