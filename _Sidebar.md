@@ -4,6 +4,7 @@
 **[[Theme customization overview]]**  
 **[[Editing CSS variables]]**  
 **[[Editing CSS]]**  
+**[[Migration from Legacy to NG]]**
 
 ## Theme Development
 **[[Theme development overview]]**  
