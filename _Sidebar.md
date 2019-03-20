@@ -10,6 +10,7 @@
 **[[Theme development overview]]**  
 **[[Getting started]]**   
 **[[Theme file structure]]**  
+**[[Publishing the theme]]**
 
 ### Editing static content
 **[[Editing HTML content]]**  
