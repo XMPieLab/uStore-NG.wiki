@@ -16,4 +16,35 @@ In this section you will learn how to setup the theme development environment, a
 3. Open the theme folder in an IDE, open the terminal and change the folder to **src** as follows:
 
 `cd src`
+
 The terminal path will now direct to the **src** folder.
+
+4. Install the node packages. In the terminal type:
+
+`npm install`
+
+All node packages will be installed without errors. You can ignore any warnings.
+
+5. Start the application on the local node server, giving the uStore server URL as the parameter where the test store is located and the API calls are being called to. In the terminal type:
+
+`npm start -- server=<uStoreServerUrl>`
+
+The theme will be compiled with no errors.
+
+**NOTE**: `<uStoreServerUrl>` is the full URL to the server containing the protocol and the external domain or server IP, e.g. http://uStoreServer/  or http://216.58.216.164/
+
+6. Open a browser and in the address line type the following URL: 
+
+`http://localhost:5000/ustore?storeid=<storeID>&devMode=true&devthemename=<themeName>`
+
+where the parameters are: 
+`storeID` – The ID of your test store. The store ID can be found in the store list in uStore Backoffice.
+`devMode` – Denotes that the environment is set to development.
+`devthemename` – The name of the theme that was originally downloaded (see the name in the config.json).
+
+**NOTE**: These parameters should always be present in the URL before logging into the store, in order to have a working development environment. Add them again if you are redirected to the login page during theme development as they will be removed from the URL.
+
+7. Log in to the store and check that the homepage is up and running.
+8. Develop the theme on the local environment as any other React project.
+9. When development is completed, create a theme package and upload it to the uStore Backoffice, as described in Publishing the Theme.
+
