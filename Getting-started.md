@@ -1,6 +1,6 @@
 In this section you will learn how to setup the theme development environment, and get to know the theme technology basics. This will allow you to start developing a theme in the new uStore Theme technology, which can be used in a uStore store from version 10 and above.
 
-# Prerequisites
+## Prerequisites
 **Environment prerequisites:**
 * A local machine with the latest Node.js installed (comes with the npm installation)
 * An Integrated Development Environment (IDE) for theme editing, such as Visual Studio Code, or Notepad++ with Command Prompt.
@@ -11,7 +11,7 @@ In this section you will learn how to setup the theme development environment, a
 * A uStore user who has permissions to access the test store.
 * (Optional) Credentials of a uStore user who has permissions to access uStore Backoffice. This will enable you to download the initial theme package and upload the developed theme back to the server.
 
-# Setting up the environment
+## Setting up the environment
 1. Open uStore Backoffice and go to **Presets > Theme Management. **
 2. Download XMPie’s **AquaBlue** theme to your local machine and extract the folder. 
 3. Open the theme folder in an IDE, open the terminal and change the folder to **src** as follows:
@@ -52,7 +52,7 @@ where the parameters are:
 8. Develop the theme on the local environment as any other React project.
 9. When development is completed, create a theme package and upload it to the uStore Backoffice, as described in [Publishing the Theme](ADD LINK).
 
-# Theme technology basics
+## Theme technology basics
 The theme application is constructed of several areas, each built using a different technology.
 
 * The new areas of the application are the Home page, Category page, Header and Footer, which are written in ReactJS technology. They have a modern UI and a responsive layout.
