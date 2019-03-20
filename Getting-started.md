@@ -14,5 +14,6 @@ In this section you will learn how to setup the theme development environment, a
 1. Open uStore Backoffice and go to **Presets > Theme Management. **
 2. Download XMPie’s **AquaBlue** theme to your local machine and extract the folder. 
 3. Open the theme folder in an IDE, open the terminal and change the folder to **src** as follows:
+
 `cd src`
 The terminal path will now direct to the **src** folder.
