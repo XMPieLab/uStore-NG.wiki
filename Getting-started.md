@@ -4,6 +4,7 @@ In this section you will learn how to setup the theme development environment, a
 **Environment prerequisites:**
 * A local machine with the latest Node.js installed (comes with the npm installation)
 * An Integrated Development Environment (IDE) for theme editing, such as Visual Studio Code, or Notepad++ with Command Prompt.
+
 **uStore prerequisites:**
 * A uStore server version 10 and above which you can access over HTTP from your local machine.
 * An online NG store (i.e. test store) available on uStore Backoffice. The store should have at least one product category with at least one online product.
@@ -38,13 +39,16 @@ The theme will be compiled with no errors.
 `http://localhost:5000/ustore?storeid=<storeID>&devMode=true&devthemename=<themeName>`
 
 where the parameters are: 
+
 `storeID` – The ID of your test store. The store ID can be found in the store list in uStore Backoffice.
+
 `devMode` – Denotes that the environment is set to development.
+
 `devthemename` – The name of the theme that was originally downloaded (see the name in the config.json).
 
 **NOTE**: These parameters should always be present in the URL before logging into the store, in order to have a working development environment. Add them again if you are redirected to the login page during theme development as they will be removed from the URL.
 
 7. Log in to the store and check that the homepage is up and running.
 8. Develop the theme on the local environment as any other React project.
-9. When development is completed, create a theme package and upload it to the uStore Backoffice, as described in Publishing the Theme.
+9. When development is completed, create a theme package and upload it to the uStore Backoffice, as described in [Publishing the Theme](ADD LINK).
 
