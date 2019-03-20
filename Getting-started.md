@@ -57,7 +57,7 @@ The theme application is constructed of several areas, each built using a differ
 
 * The new areas of the application are the Home page, Category page, Header and Footer, which are written in ReactJS technology. They have a modern UI and a responsive layout.
 
-*The remaining areas are legacy pages, written in ASPX and .NET technology. Their style is controlled by the legacy skin, adapted to work in the theme technology. The skin has a mobile version and is also supported in mobile devices in most areas of the application. 
+* The remaining areas are legacy pages, written in ASPX and .NET technology. Their style is controlled by the legacy skin, adapted to work in the theme technology. The skin has a mobile version and is also supported in mobile devices in most areas of the application. 
 
 The legacy pages are hosted inside an iframe in the new React pages, so in fact routing is carried out using the React/Next.js routing mechanism to enable a natural flow of navigation in the store. The new React code includes a page with an iframe for each of the legacy pages, referred to as “hybrid” pages.
 
