@@ -50,7 +50,7 @@ where the parameters are:
 
 7. Log in to the store and check that the homepage is up and running.
 8. Develop the theme on the local environment as any other React project.
-9. When development is completed, create a theme package and upload it to the uStore Backoffice, as described in [Publishing the Theme](ADD LINK).
+9. When development is completed, create a theme package and upload it to the uStore Backoffice, as described in [Publishing the Theme](https://github.com/XMPieLab/uStore-NG/wiki/Publishing-the-theme).
 
 ## Theme technology basics
 The theme application is constructed of several areas, each built using a different technology.
