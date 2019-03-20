@@ -52,3 +52,15 @@ where the parameters are:
 8. Develop the theme on the local environment as any other React project.
 9. When development is completed, create a theme package and upload it to the uStore Backoffice, as described in [Publishing the Theme](ADD LINK).
 
+# Theme technology basics
+The theme application is constructed of several areas, each built using a different technology.
+
+* The new areas of the application are the Home page, Category page, Header and Footer, which are written in ReactJS technology. They have a modern UI and a responsive layout.
+
+*The remaining areas are legacy pages, written in ASPX and .NET technology. Their style is controlled by the legacy skin, adapted to work in the theme technology. The skin has a mobile version and is also supported in mobile devices in most areas of the application. 
+
+The legacy pages are hosted inside an iframe in the new React pages, so in fact routing is carried out using the React/Next.js routing mechanism to enable a natural flow of navigation in the store. The new React code includes a page with an iframe for each of the legacy pages, referred to as “hybrid” pages.
+
+The React areas in the application and their style are entirely controlled by the theme development process. This is not the case for legacy pages. The code of legacy pages cannot be modified and the page style can be controlled only via the existing variables of the theme. 
+
+Notice that while developing the new areas of the theme, changes that you make to variables cannot be seen in legacy pages in the development environment. They will be visible only when you publish the theme and assign it to a store.
