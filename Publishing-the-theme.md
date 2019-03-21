@@ -24,7 +24,9 @@ To create a theme package follow these steps:
 
 2. In the Back Office > Theme Management window, upload the theme package. Use the New Theme button for creating a new theme or the Replace button for replacing an existing theme.
 
-If you wish to assign the theme to an online store, do the following:
+Now that the theme is published it can be assigned to a store. This entails placing the store offline. If you are not the store administrator, ensure that you have permission to do so.
+
+To assign a theme to a store do the following:
  
 1. In the Back Office, select the store to which you want to assign the theme.
 
