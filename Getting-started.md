@@ -64,3 +64,9 @@ The legacy pages are hosted inside an iframe in the new React pages, so in fact 
 The React areas in the application and their style are entirely controlled by the theme development process. This is not the case for legacy pages. The code of legacy pages cannot be modified and the page style can be controlled only via the existing variables of the theme. 
 
 Notice that while developing the new areas of the theme, changes that you make to variables cannot be seen in legacy pages in the development environment. They will be visible only when you publish the theme and assign it to a store.
+
+## Training video 
+
+The following Campus video demonstrates how to setup your development environment for creating or modifying uStore NG Themes:
+
+[![Campus video](https://github.com/XMPieLab/uStore-NG/blob/master/video-thumbs/3-dev-env.jpg)]( http://campus.xmpie.com/DocVideo.aspx?id=d683f807-d187-4857-abed-992910ca5556&auth=047204182033124170054225018055007092027161211206)
