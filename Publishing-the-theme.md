@@ -4,9 +4,9 @@ To create a theme package follow these steps:
 
 1. Go back to the terminal and type:
 
-`Ctrl-C` (type y if needed to approve termination)
+   `Ctrl-C` (type y if needed to approve termination)
 
-`npm run publish -- name=<themeName> displayName='<displayName>'`
+   `npm run publish -- name=<themeName> displayName='<displayName>'`
 
 Where the parameters are: 
 
