@@ -15,9 +15,9 @@ This folder contains React components with layout and logic, style and asset fil
 
 * **Environment-specific** – These files and folders should not be modified or removed.
 
-  *Folders: .next, node_modules, npm_packages, out, pages.
+* * Folders: .next, node_modules, npm_packages, out, pages.
 
-  *All configuration files contained in the root folder. 
+* * All configuration files contained in the root folder. 
 
 * **assets** – Holds the assets of the application, such as fonts and images. The initial images are the default ones used in the application.
 
@@ -28,6 +28,8 @@ This folder contains React components with layout and logic, style and asset fil
 * **localization** – Contains the localization files for each of the out-of-the-box cultures provided with uStore installation. For more details on how to use and modify these files, see [localizations](https://github.com/XMPieLab/uStore-NG/wiki/Working-with-localization).
 
 * **routes** – Contains React components which behave as pages in the application, i.e. they can be accessed through a specific route (URL) in the application.
+
+* **services** – contains the theme services. It is possible to add custom services to this folder.
 
 * **styles** – Contains style files.
 
