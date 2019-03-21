@@ -34,3 +34,19 @@ This folder contains React components with layout and logic, style and asset fil
 * **styles** – Contains style files.
 
 * **ustore-internal** – Contains general [helper services](https://github.com/XMPieLab/uStore-NG/wiki/Helper-services) and specific behavior, which is internally used in the application. This folder and its content should not be modified or removed.
+
+## Folder aliases in the theme
+There are a few name aliases for folders in the theme: $assets, $core-components, $themelocalization, $routes, $themeservices (services folder), $styles, $ustoreinternal. Using them makes sure the folder is accessible in all working environments (development and production), and so the path to these folders should be constructed using these aliases. 
+
+Examples for alias use:
+In the src\components\CategoryItem.js component, there is a use of an image from the assets folder, using the alias:
+
+`const imageUrl = model.ImageUrl ? model.ImageUrl : require(`$assets/images/default.png`)`
+
+In the src\components\Layout\Header\Search.js component, the Icon component is imported from the core-component folder using the alias:
+
+`import Icon from '$core-components/Icon'`
+
+In the src\components\Layout\Header\Cart.js component, there is use of the urlGenerator util in order to construct a url for the link. The urlGenerator is imported from the ustore-internal folder using the alias:
+
+`import urlGenerator from '$ustoreinternal/services/urlGenerator'`
