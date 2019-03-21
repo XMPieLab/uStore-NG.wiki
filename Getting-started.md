@@ -16,9 +16,9 @@ In this section you will learn how to setup the theme development environment, a
 2. Download XMPie’s **AquaBlue** theme to your local machine and extract the folder. 
 3. Open the theme folder in an IDE, open the terminal and change the folder to **src** as follows:
 
-`cd src`
+   `cd src`
 
-The terminal path will now direct to the **src** folder.
+   The terminal path will now direct to the **src** folder.
 
 4. Install the node packages. In the terminal type:
 
