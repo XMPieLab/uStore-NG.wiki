@@ -20,9 +20,14 @@ To create a theme package follow these steps:
 
    `npm run republish`
 
-   The RRRepublish command will create a package with the same theme name, in order to perform a replace of existing theme. Notice that XMPie themes cannot be replaced, only custom themes uploaded by the customer.
+   The Republish command creates a package with the same theme name in order to perform a replacement of the existing theme. Notice that XMPie out-of-the-box themes cannot be replaced, only custom themes uploaded by the customer.
 
-2. Upload the theme package to backoffice – use New Theme button for creating a new theme, use Replace button for replacing an existing theme.
+2. In the Back Office > Theme Management window, upload the theme package. Use the New Theme button for creating a new theme or the Replace button for replacing an existing theme.
 
-3. Go to store setup and connect theme to store, place store online.
-4. Go to store preview -> store UI contains the new theme that you uploaded.
+If you wish to assign the theme to an online store, do the following:
+ 
+1. In the Back Office, select the store to which you want to assign the theme.
+
+2. In Store setup > Appearance tab, select the required theme and place the store online.
+
+3. Click the Preview button to see the store with its new UI.
