@@ -2,10 +2,33 @@ After downloading a theme and extracting the theme package, the following file s
 
 * **skin folder** – Files of uStore’s legacy skin, adapted to support the new uStore themes engine. These files and images are used in the uStore legacy pages, which are contained in an iframe inside the React application theme in most pages of the application. 
 
-Note: Custom skins prior to uStore version 10 are not supported. All skins must be recreated on top of the out-of-the-box skin files supplied with the theme, in order to maintain functionality of variables modified through the Theme Customization editor.
+Note: Custom skins prior to uStore version 10 are not supported. All skins must be recreated on top of the out-of-the-box skin files supplied with the theme, in order to maintain functionality of variables modified through the [Theme Customization](ADD LINK) editor.
 
 * **src folder** – The main source code folder for the React application. See more below.
 
 * **config.json** – The config file of the theme which contains information regarding the theme. Don’t modify or remove this file.
 
 * **thumbnail.png** – The theme’s thumbnail, which is displayed in the uStore Backoffice application when uploading the theme or when selecting it for a store. If the default thumbnail is replaced, the file name should be kept as is.
+
+## src folder
+This folder contains React components with layout and logic, style and asset files, which together control the UI of the new areas of the application. The src folder structure holds the entire React application and contains other areas that are either environment specific (React/Next.js) or uStore specific.
+
+* **Environment-specific** – These files and folders should not be modified or removed.
+
+* * Folders: .next, node_modules, npm_packages, out, pages.
+
+* * All configuration files contained in the root folder. 
+
+* **assets** – Holds the assets of the application, such as fonts and images. The initial images are the default ones used in the application.
+
+* **components** – Contains most of the React code that describes the UI of the application. Its structure is hierarchal with sub folders that denote the application’s different areas (such as Header), and contain React components (.js files) and their matching style files (.scss files).
+
+* **core-components** – Contains components which are common to the entire React application, and often repeated in more than one place. Their matching style files (.scss files) are also contained in the folder.
+
+* **localization** – Contains the localization files for each of the out-of-the-box cultures provided with uStore installation. For more details on how to use and modify these files, see [localizations](ADD LINK).
+
+* **routes** – Contains React components which behave as pages in the application, i.e. they can be accessed through a specific route (URL) in the application.
+
+* **styles** – Contains style files.
+
+* **ustore-internal** – Contains [theme services](ADD LINK) and specific behavior, which is internally used in the application. This folder and its content should not be modified or removed.
