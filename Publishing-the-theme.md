@@ -33,3 +33,9 @@ To assign a theme to a store do the following:
 2. In Store setup > Appearance tab, select the required theme and place the store online.
 
 3. Click the Preview button to see the store with its new UI.
+
+## Training video
+
+The following Campus video demonstrates how to publish and use a new uStore NG Theme:
+
+[![Campus video](https://github.com/XMPieLab/uStore-NG/blob/master/video-thumbs/7-publishing.jpg)]( http://campus.xmpie.com/DocVideo.aspx?id=144f6ef6-56b1-4893-9767-9da7007365bb&auth=167126127137078053026026249050225135217114105044)
