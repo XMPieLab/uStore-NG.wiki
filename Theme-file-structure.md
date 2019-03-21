@@ -48,8 +48,12 @@ const imageUrl = model.ImageUrl ? model.ImageUrl : require('$assets/images/defau
 
 In the _src\components\Layout\Header\Search.js_ component, the Icon component is imported from the core-component folder using the alias **$core-components** to core-components folder:
 
-`import Icon from '$core-components/Icon'`
+```javascript
+import Icon from '$core-components/Icon'
+```
 
 In the _src\components\Layout\Header\Cart.js_ component, there is use of the urlGenerator util in order to construct a url for the link. The urlGenerator is imported from the ustore-internal folder using the alias **$ustoreinternal**:
 
-`import urlGenerator from '$ustoreinternal/services/urlGenerator'`
+```javascript
+import urlGenerator from '$ustoreinternal/services/urlGenerator'
+```
