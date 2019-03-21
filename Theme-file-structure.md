@@ -42,7 +42,9 @@ Examples for alias use:
 
 In the _src\components\CategoryItem.js_ component, there is a reference to an image from the assets folder, using the alias **$assets** to assets folder:
 
-`const imageUrl = model.ImageUrl ? model.ImageUrl : require('$assets/images/default.png')`
+```javascript
+const imageUrl = model.ImageUrl ? model.ImageUrl : require('$assets/images/default.png')
+```
 
 In the _src\components\Layout\Header\Search.js_ component, the Icon component is imported from the core-component folder using the alias **$core-components** to core-components folder:
 
