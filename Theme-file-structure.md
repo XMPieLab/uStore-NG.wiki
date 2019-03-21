@@ -33,4 +33,4 @@ This folder contains React components with layout and logic, style and asset fil
 
 * **styles** – Contains style files.
 
-* **ustore-internal** – Contains [theme services](https://github.com/XMPieLab/uStore-NG/wiki/Helper-services) and specific behavior, which is internally used in the application. This folder and its content should not be modified or removed.
+* **ustore-internal** – Contains general [helper services](https://github.com/XMPieLab/uStore-NG/wiki/Helper-services) and specific behavior, which is internally used in the application. This folder and its content should not be modified or removed.
