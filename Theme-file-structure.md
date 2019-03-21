@@ -2,7 +2,7 @@ After downloading a theme and extracting the theme package, the following file s
 
 * **skin folder** – Files of uStore’s legacy skin, adapted to support the new uStore themes engine. These files and images are used in the uStore legacy pages, which are contained in an iframe inside the React application theme in most pages of the application. 
 
-Note: Custom skins prior to uStore version 10 are not supported. All skins must be recreated on top of the out-of-the-box skin files supplied with the theme, in order to maintain functionality of variables modified through the [Theme Customization](ADD LINK) editor.
+Note: Custom skins prior to uStore version 10 are not supported. All skins must be recreated on top of the out-of-the-box skin files supplied with the theme, in order to maintain functionality of variables modified through the [Theme Customization](https://github.com/XMPieLab/uStore-NG/wiki/Theme-customization-overview) editor.
 
 * **src folder** – The main source code folder for the React application. See more below.
 
@@ -15,9 +15,9 @@ This folder contains React components with layout and logic, style and asset fil
 
 * **Environment-specific** – These files and folders should not be modified or removed.
 
-* * Folders: .next, node_modules, npm_packages, out, pages.
+  *Folders: .next, node_modules, npm_packages, out, pages.
 
-* * All configuration files contained in the root folder. 
+  *All configuration files contained in the root folder. 
 
 * **assets** – Holds the assets of the application, such as fonts and images. The initial images are the default ones used in the application.
 
@@ -25,10 +25,10 @@ This folder contains React components with layout and logic, style and asset fil
 
 * **core-components** – Contains components which are common to the entire React application, and often repeated in more than one place. Their matching style files (.scss files) are also contained in the folder.
 
-* **localization** – Contains the localization files for each of the out-of-the-box cultures provided with uStore installation. For more details on how to use and modify these files, see [localizations](ADD LINK).
+* **localization** – Contains the localization files for each of the out-of-the-box cultures provided with uStore installation. For more details on how to use and modify these files, see [localizations](https://github.com/XMPieLab/uStore-NG/wiki/Working-with-localization).
 
 * **routes** – Contains React components which behave as pages in the application, i.e. they can be accessed through a specific route (URL) in the application.
 
 * **styles** – Contains style files.
 
-* **ustore-internal** – Contains [theme services](ADD LINK) and specific behavior, which is internally used in the application. This folder and its content should not be modified or removed.
+* **ustore-internal** – Contains [theme services](https://github.com/XMPieLab/uStore-NG/wiki/Helper-services) and specific behavior, which is internally used in the application. This folder and its content should not be modified or removed.
