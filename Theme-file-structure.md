@@ -29,7 +29,7 @@ This folder contains React components with layout and logic, style and asset fil
 
 * **routes** – Contains React components which behave as pages in the application, i.e. they can be accessed through a specific route (URL) in the application.
 
-* **services** – contains the theme services. It is possible to add custom services to this folder.
+* **services** – contains the theme service that initiate the custom state of the theme. It is possible to add custom services to this folder.
 
 * **styles** – Contains style files.
 
