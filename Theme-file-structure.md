@@ -35,24 +35,24 @@ This folder contains React components with layout and logic, style and asset fil
 
 * **ustore-internal** – Contains general [helper services](https://github.com/XMPieLab/uStore-NG/wiki/Helper-services) and specific behavior, which is internally used in the application. This folder and its content should not be modified or removed.
 
-## Folder aliases in the theme
-There are a few name aliases for folders in the theme: **$assets**, **$core-components**, **$themelocalization**, **$routes**, **$themeservices** (services folder), **$styles**, **$ustoreinternal**. By using them, we make sure that the folder is accessible in all working environments (development and production), and so the path to these folders should be constructed using these aliases. 
+## Alias names for theme folders
+Several folders in the theme have alias names: **$assets**, **$core-components**, **$themelocalization**, **$routes**, **$themeservices** (services folder), **$styles**, **$ustoreinternal**. By using these alias names we ensure that the folder is accessible in all working environments (development and production). The path to these folders should be constructed using these alias names. 
 
-Examples for alias use:
+Examples of alias name use:
 
-In the _src\components\CategoryItem.js_ component, there is a reference to an image from the assets folder, using the alias **$assets** to assets folder:
+The _src\components\CategoryItem.js_ component contains a reference to an image in the assets folder by using the alias name **$assets**:
 
 ```javascript
 const imageUrl = model.ImageUrl ? model.ImageUrl : require('$assets/images/default.png')
 ```
 
-In the _src\components\Layout\Header\Search.js_ component, the Icon component is imported from the core-component folder using the alias **$core-components** to core-components folder:
+The Icon component is imported into the _src\components\Layout\Header\Search.js_ component from the core-component folder using the alias name **$core-components**:
 
 ```javascript
 import Icon from '$core-components/Icon'
 ```
 
-In the _src\components\Layout\Header\Cart.js_ component, there is use of the urlGenerator util in order to construct a url for the link. The urlGenerator is imported from the ustore-internal folder using the alias **$ustoreinternal**:
+The urlGenerator service is imported into the _src\components\Layout\Header\Cart.js_ component from the ustore-internal folder using the alias name **$ustoreinternal**:
 
 ```javascript
 import urlGenerator from '$ustoreinternal/services/urlGenerator'
