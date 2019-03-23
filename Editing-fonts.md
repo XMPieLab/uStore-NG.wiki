@@ -15,14 +15,14 @@ The theme’s default fonts can be modified. See [online references](https://www
     }
 ```
 
-Now it’s possible to use this font in the application, and reference it using the name given in the font-family property. For example, to change the font that is used throughout the application, change the variable of font-family in the _src\styles\variables.scss_ file as follows:
+Now it’s possible to use this font in the application, and reference it using the name given in the `font-family` property. For example, to change the font that is used throughout the application, change the variable of `--font-family` in the _src\styles\variables.scss_ file as follows:
 
 ```css
 --font-family: 'Amita';
 ```
 
 The font is now changed for the entire application. 
-You can also create a font face for a specific part of the application and reference it by using the CSS `font-family` rule with the font name given in the font-face declaration:
+You can also create a font face for a specific part of the application and reference it by using the CSS `font-family` rule with the font name given in the `font-face` declaration:
 
 ```css
 font-family: 'Amita';
