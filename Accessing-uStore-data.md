@@ -80,4 +80,4 @@ export default withState(Price)
 
 The following Campus video demonstrates how to access the uStore data:
 
-[![Campus video](https://github.com/XMPieLab/uStore-NG/blob/master/video-thumbs/3-dev-env.jpg)]( http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf)
+[![Campus video](https://user-images.githubusercontent.com/4184783/54881703-303ff880-4e5b-11e9-82e9-dde1ed4048f1.png)]( http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf)
