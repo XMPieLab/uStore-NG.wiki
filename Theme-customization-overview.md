@@ -30,7 +30,7 @@ With the theme editor you can now edit CSS easily.
 Just add the css classes you need in the Custom CSS section of the theme editor.  
 
 ## CSS Precedence
-As you can see there are a few levels of theme customization.
+As you can see there are a few levels of theme customization.  
 This is the CSS precedence of these edits, the higher level overrides the lower levels:
 1. Custom CSS
 2. Variables CSS
