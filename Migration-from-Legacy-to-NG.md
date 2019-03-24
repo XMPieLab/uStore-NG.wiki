@@ -13,4 +13,4 @@ Migration of a legacy store to a uStore NG mode requires the following actions:
 There is a good chance that javascripts and custom plugins will keep on working, as most of the uStore pages show the legacy ASP.net pages inside an iFrame, except for the homepage, category page, header and footer.  
 Nevertheless, you should verify their operability.  
 
-It is advisable to duplicate the live store, test all the changes on the duplicated store, and once done, redo the changes on the live store.
+It is advisable to duplicate the live store, test all the changes on the duplicated store, and once ready, redo the changes on the live store.
