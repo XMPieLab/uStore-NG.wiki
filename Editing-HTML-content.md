@@ -36,7 +36,8 @@ return (
   }
 …
 ```
-Check the browser to see whether the text has been added to the Homepage just before the promotion banner area.
+Check the browser to see that the text has been added to the Homepage just before the promotion banner area:
+![Homepage with welcome text](https://user-images.githubusercontent.com/7942533/54876532-424d7700-4e1a-11e9-9b89-a0330f09303f.png)
 
 
 ## Training video 
