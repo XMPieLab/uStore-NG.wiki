@@ -13,7 +13,8 @@ Let’s look at an example of a state:
 }
 ```
 
-You can access all data models in the state by installing and opening the Redux DevTools in your browser:
+You can access all data models in the state by installing and opening the Redux DevTools in your browser:  
+
 ![redux chrome extension](https://user-images.githubusercontent.com/4184783/54881501-5fee0100-4e59-11e9-9f1f-8a2fdd59d889.png)
 
 ### Pages vs. Components
