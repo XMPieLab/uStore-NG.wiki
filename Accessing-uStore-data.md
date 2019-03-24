@@ -75,3 +75,9 @@ const Price = ({state}) => {
 
 export default withState(Price)
 ```
+
+## Training video 
+
+The following Campus video demonstrates how to access the uStore data:
+
+[![Campus video](https://github.com/XMPieLab/uStore-NG/blob/master/video-thumbs/3-dev-env.jpg)]( http://campus.xmpie.com/DocVideo.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&auth=047204182033124170054225018055007092027161211206)
