@@ -6,7 +6,7 @@ Custom skins, javascript added to stores and custom plugins will all work on leg
 ## Migrating a store to uStore NG  
 Migration of a legacy store to a uStore NG mode requires the following actions:
 1. Setting up the store to a uStore NG mode.
-2. Customize the theme to resemble the previous skin
+2. Customize the theme or create a new one, to resemble the previous skin
 3. Test that javascripts added to the store still work well.
 4. Test that custom plugins still work well. 
 
