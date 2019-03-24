@@ -1,16 +1,18 @@
-The uStore library is a pure javascript library which enables you to access the REST API and get data from the server, effect the state of the application and add custom state.
+uStore library is a new JavaScript library which is part of uStore’s NG technology. It contains out-of-the-box services provided by XMPie which enhance your theme development process.
+The uStore library provides the following services:
+•	Call API requests to the uStore server. See Working with REST API
+•	Use uStore data objects through the state object. See uStore data model
+•	Set and Get custom data throughout the application. See Managing custom state  
 
-How to import the library: 
-`import { UStoreProvider } from '@ustore/core'`  
+# Usage
+Import the (@ustore/core) library and the UStoreProvider object as follows:
+`import {UStoreProvider} from '@ustore/core'`
 
-How to access the REST API:  
-`UStoreProvider.api.{controller-name}.{function-name}`  
-You can read about working with REST API [here](https://github.com/XMPieLab/uStore-NG/wiki/Working-with-REST-API)  
+# Example usage
+The following is an example of accessing the REST API and getting a category model from the server:
+`UStoreProvider.api.categories.getCategory(categoryID)`
 
-How to access the state:  
-`UStoreProvider.state.get()`  
-You can read about working with the state [here](https://github.com/XMPieLab/uStore-NG/wiki/Accessing-uStore-data-model)  
+Full usage of this library is explained in each of the above listed services.
 
-How to access the custom state:  
 
 
