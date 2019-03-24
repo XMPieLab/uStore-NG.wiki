@@ -5,7 +5,38 @@ Components of the application can be found in the **components** or **core-compo
 After starting the local node server for development using the npm start command (with the `server` parameter), use the [React extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) for developers tool (available for Chrome) in order to inspect the desired area of the application to determine where the specific code lies.
 
 Let’s add welcome text to the Homepage that will appear at the top of the page under the Header: 
+![Homepage](https://user-images.githubusercontent.com/7942533/54876307-8474b980-4e16-11e9-82bc-896df047116c.png)
 
+Using the React extension in the browser we can see the structure of the code:
+![React Extension for Chrome](https://user-images.githubusercontent.com/7942533/54876309-8c345e00-4e16-11e9-8b37-f9a23a3effe2.png)
+
+Inside the Homepage resides the Layout Component, which is a wrapper component that holds a Header component, a main-content div and a Footer component, and wraps all pages in the application. The main-content div holds the code of the children of the Layout Component, which in this case are two divs - promotion-wrapper and middle-section. Let’s add our welcome text just before the promotion-wrapper div.
+
+1. Navigate to _src\routes\Home.js_, and add the following code with `welcome-text` inside the return statement:
+
+```javascript
+…
+return (
+      <Layout {...this.props} className="home">
+        <div className="welcome-text">Welcome to the online store</div>
+        <div className="promotion-wrapper">
+…
+```
+
+Navigate to _src/routes/Home.scss_, and add the following class style:
+
+```css
+…
+.home{
+  .welcome-text{
+    margin: 0 auto;
+    width: 800px;
+    font-size: 60px;
+    color: skyblue;
+  }
+…
+```
+Check the browser to see whether the text has been added to the Homepage just before the promotion banner area.
 
 
 ## Training video 
