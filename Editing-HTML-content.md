@@ -12,7 +12,7 @@ Using the React extension in the browser we can see the structure of the code:
 
 Inside the Homepage resides the Layout Component, which is a wrapper component that holds a Header component, a main-content div and a Footer component, and wraps all pages in the application. The main-content div holds the code of the children of the Layout Component, which in this case are two divs - promotion-wrapper and middle-section. Let’s add our welcome text just before the promotion-wrapper div.
 
-1. Navigate to _src\routes\Home.js_, and add the following code with `welcome-text` inside the return statement:
+1. Navigate to _src\routes\Home.js_, and add the following `welcome-text` code inside the return statement:
 
 ```javascript
 …
@@ -23,7 +23,7 @@ return (
 …
 ```
 
-2. Navigate to _src/routes/Home.scss_, and add the following class style:
+2. Navigate to _src/routes/Home.scss_, and add the following `.welcome-text` class style inside the `.home` class:
 
 ```css
 …
