@@ -4,8 +4,7 @@ The uStore library provides the following services:
 * Use uStore data objects through the state object. See [uStore data model](https://github.com/XMPieLab/uStore-NG/wiki/Accessing-uStore-data)
 * Set and Get custom data throughout the application. See [Managing custom state](https://github.com/XMPieLab/uStore-NG/wiki/Managing-custom-state)  
 
-### Usage
-Import the (@ustore/core) library and the UStoreProvider object as follows:  
+Import the (@ustore/core) library and the **UStoreProvider** object as follows:  
 `import {UStoreProvider} from '@ustore/core'`
 
 ### Example usage
