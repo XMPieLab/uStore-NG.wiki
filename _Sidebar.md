@@ -22,7 +22,7 @@
 
 ### Coding a theme
 **[[uStore library]]**  
-**[[Accessing uStore data model]]**  
+**[[Accessing uStore data]]**  
 **[[Managing custom state]]**  
 **[[Working with REST API]]**  
 **[[Working with localization]]**  
