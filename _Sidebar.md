@@ -18,7 +18,7 @@
 **[[Adding assets]]**    
 **[[Adding a component]]**    
 **[[Customizing a skin]]**  
-**[[Modifying and Adding css variables]]**  
+**[[Modifying CSS variables]]**  
 **[[Editing fonts]]**  
 
 ### Coding a theme
