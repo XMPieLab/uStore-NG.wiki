@@ -12,7 +12,7 @@ const category = UStoreProvider.api.categories.getCategory(categoryID)
 
 All functions are asynchronous, so you can use the [async/await](https://javascript.info/async-await) practice in order to make the functions synchronous.  
 The `UStoreProvider.api` exposes JavaScript functions that are equivalent to the APIs in the uStore server.  
-Get the latest API from **{ustore-server}/ustorerestapi**.  
+Get the latest API from **{ustore-server}/uStoreRestAPI**.  
 
 ## Fetch data before page load  
 To load data when the page loads we use the **getInitialProps**, which is an async static method.   
