@@ -50,7 +50,7 @@ All pages in the application receives by default the [state](https://github.com/
  
 3. Create a new file in the **src/routes** folder and name it **ContactUs.scss**. 
 4. Add to it the following content:  
-```javascript
+```
 .contact-us{
     .main-content{
         width: 1160px;
