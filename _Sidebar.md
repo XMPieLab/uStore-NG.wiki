@@ -13,10 +13,10 @@
 **[[Publishing the theme]]**
 
 ### Editing static content
-**[[Editing HTML content]]** 
-**[[Adding a new page]]**    
-**[[Adding assets]]**  
-**[[Adding a component]]**  
+**[[Editing HTML content]]**   
+**[[Adding a new page]]**      
+**[[Adding assets]]**    
+**[[Adding a component]]**    
 **[[Customizing a skin]]**  
 **[[Modifying and Adding css variables]]**  
 **[[Editing fonts]]**  
