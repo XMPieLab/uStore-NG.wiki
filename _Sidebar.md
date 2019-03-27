@@ -27,7 +27,7 @@
 **[[Accessing uStore data]]**  
 **[[Managing custom state]]**   
 **[[Working with localization]]**  
-**[[Supplementary services]]**  
+**[[General services]]**  
 
 **[[Adding external package]]**  
 **[[Theme tips and tricks]]**
