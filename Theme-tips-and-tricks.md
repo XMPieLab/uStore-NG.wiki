@@ -53,4 +53,6 @@ return (
 …
 
 ```
-If the user’s first name is too long, it will truncate.
+If the user’s first name is too long, it will truncate:
+
+![Line ellipsis in user first name](https://user-images.githubusercontent.com/7942533/55061666-f6e6d300-507c-11e9-9583-b2894c256e59.png)
