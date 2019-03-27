@@ -36,7 +36,7 @@ export default withRouter(withState(Search))
 **Notice** that this component is also uses the withState HOC explained in the [accessing uStore data](https://github.com/XMPieLab/uStore-NG/wiki/Accessing-uStore-data) section.
 
 ## Line ellipsis
-When developing new sections in the application, new text is often added. The text may be longer than its designated space in the UI. In this case, it is possible to limit the text length so that it will appear cut and show 3 dots at the end denoting that the full text is not shown (ellipsis). 
+When developing new sections in the application, new text is often added. The text may be longer than its designated space in the UI. In this case, it is possible to limit the text length so that it will appear cut and show 3 dots at the end denoting that the full text is not shown ([ellipsis](https://en.wikipedia.org/wiki/Ellipsis)). 
 To limit the text of a single line, simply add the className truncate to the element containing the text. 
 Example for the use of this class can be seen in the **src\components\Layout\Header\SignOut.js** component:
 ```javascript
