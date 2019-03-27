@@ -12,7 +12,7 @@ All assets of the application are placed in the **src/assets** folder. The asset
 }
 ```
 
-In order for Webpack to load the image correctly, the image source is added with a require function. Also, the given path is constructed using the assets service (see **$assets** notation), which ensures the asset is accessible in all working, development and production environments. Read more about theme services.    
+In order for Webpack to load the image correctly, the image source is added with a require function. Also, the given path is constructed using the assets alias name (see **$assets** notation in the path), which ensures the asset is accessible in all working, development and production environments. Read more about alias names for theme folders in [Theme file structure](https://github.com/XMPieLab/uStore-NG/wiki/Theme-file-structure) section.    
 
 2. For visibility, add the following style in the **ContactUs.scss** file:
 ``` 
