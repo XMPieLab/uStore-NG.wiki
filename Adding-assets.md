@@ -1,7 +1,7 @@
 All assets of the application are placed in the **src/assets** folder. The assets folder contains fonts files and images. You can add more assets to the folder and access them from the application components and pages. 
 
 ### Add a new asset
-1. In the code of the **ContactUs.js** page the we’ve previously created, let’s add the following code just before the closing </Layout> tag:
+1. In the code of the **ContactUs.js** page the we’ve [previously created](https://github.com/XMPieLab/uStore-NG/wiki/Adding-a-new-page), let’s add the following code just before the closing </Layout> tag:
 ```javascript
      …
     </div>
