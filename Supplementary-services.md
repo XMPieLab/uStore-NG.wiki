@@ -33,5 +33,5 @@ contextService.getValue(“id”)
 ```
 
 The following is the return value of the above example:
- 
+ ![image](https://user-images.githubusercontent.com/4184783/55060690-acfced80-507a-11e9-827c-45fa850d86e9.png)
 
