@@ -1,4 +1,4 @@
-### Making sure the data in the Redux state is ready  
+## Making sure the data in the Redux state is ready  
 The population of the Redux state upon the first loading of the application happens a-synchronously, so occasionally when accessing data from the state or the custom state, the data is not available yet, and the component rendering may fail. Note that while developing the theme it can work properly; however, when publishing the theme it may fail on the production environment. Therefore, it is important to write safer code and make sure the data already exists in the state and is ready for use.   
 
 For example, if adding a welcome message with the name of the current user, you can add the following code to the Homepage:
@@ -16,10 +16,10 @@ Notice that existence of the currentUser in the state is being verified before a
 
 
 
-### Using urlGenerator in a component
+## Using urlGenerator in a component
 The urlGenerator service helps to construct the internal application URL for the requested page. This service accesses the Redux state in order to know the current culture of the application. Therefore, if you add a code that requires using the urlGenerator, always place this code inside the component code and not outside, so that the data in the state will be available for the urlGenerator when needed.
 
-### withRouter
+## withRouter
 It is occasionally needed to extract information from the URL of the application, such as query params, current page, etc. The components and pages in the theme can use the [withRouter](https://github.com/zeit/next.js/#using-a-higher-order-component) HOC from next/Router, which makes the router object available in the component scope via its props. See the use of this HOC in the **src\components\Layout\Header\Search.js** component, when the router from the props is used for getting the relative URL (asPath parameter) and extracting the search term from the query params:  
 ```javascript
 …
@@ -33,9 +33,9 @@ setSearchValue() {
 export default withRouter(withState(Search))
 ```
 
-**Notice** that this component is also uses the [withState](https://github.com/XMPieLab/uStore-NG/wiki/Accessing-uStore-data) HOC explained in a different section.
+**Notice** that this component is also uses the withState HOC explained in the [accessing uStore data](https://github.com/XMPieLab/uStore-NG/wiki/Accessing-uStore-data) section.
 
-### Line ellipsis
+## Line ellipsis
 When developing new sections in the application, new text is often added. The text may be longer than its designated space in the UI. In this case, it is possible to limit the text length so that it will appear cut and show 3 dots at the end denoting that the full text is not shown (ellipsis). 
 To limit the text of a single line, simply add the className truncate to the element containing the text. 
 Example for the use of this class can be seen in the **src\components\Layout\Header\SignOut.js** component:
