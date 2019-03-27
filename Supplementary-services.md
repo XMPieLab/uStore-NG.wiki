@@ -4,7 +4,7 @@ All services are located under the **ustore-internal** folder. You should not ma
 
 ### Services 
 **themeContext** – Exposes the theme’s current state:  
-*   Language code – Language code as shown in the URL (i.e. en-US).    
+*   languageCode – Language code as shown in the URL (i.e. en-US).    
 *   storeFriendlyID – Friendly ID of the current store.    
 *   storeID – GUID of the current store.  
 *   page – The current displayed page, i.e Home, Category, Cart.  
