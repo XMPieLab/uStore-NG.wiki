@@ -3,7 +3,8 @@ You can also add styles to the component. It is recommended to place styles in a
  
 ### Passing Redux state to the component
 Usually, a React component can get the relevant data from the state as props passed from the parent component. For encapsulation and easy reuse of the components, it is recommended to pass only data that is used inside the component and not the entire state. 
-Having said that, sometimes there is a need to have the entire state or large parts of it available. For various reasons it may not be convenient to pass it from the parent, for example if the component is nested low in the component tree. In that case you can wrap the component with a HOC (Higher Order Component) called withState, which takes care of passing the entire state to the component. 
+
+Having said that, sometimes there is a need to have the entire state or large parts of it available. For various reasons it may not be convenient to pass it from the parent, for example if the component is nested low in the component tree. In that case you can wrap the component with a HOC (Higher Order Component) called **withState**, which takes care of passing the entire state to the component. 
 For example, open the Price component from **src/components/Layout/Price.js**. Note that the last row the export declaration is wrapped:
 ```javascript
 export default withState(Price)
