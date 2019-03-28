@@ -28,7 +28,9 @@ We’ve used the internal function t(), which gets as a parameter the localizati
     "Header.Contact_us":"Contact Us en-US"
 }`
 
-The localization file is constructed from a json object that has key-value pairs, a localization key and its translation. Repeat this for every localization file in each culture that the theme should support.  
+The localization file is constructed from a json object that has key-value pairs - a localization key and its translation. Repeat this for every localization file in each culture that the theme should support.  
+
+**NOTE**: The localization key can hold any text legal in json, it is recommended to keep the notation of the prefix Page/Component name, then a dot and a unique identifier for the text.
 
 5. Check in the browser that the text has changed to “Contact Us en-US”. 
 Before publishing the theme, don’t forget that the correct translation should be supplied as the value of the key in this json object, and should be filled for all cultures relevant for this theme in the appropriate localization files. The localization files should be part of the theme so they can be published with the theme package.
