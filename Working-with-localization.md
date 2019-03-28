@@ -101,5 +101,6 @@ const localizations = {
 Don’t forget, before publishing the theme, that the correct translation should be supplied as the value of the key in this json object in the **src\localizations\bg-BG.json** file. The localization files should be part of the theme in order to be published with the theme package.
 
 
+### Training video 
 
-[![Campus video](https://github.com/XMPieLab/uStore-NG/blob/master/video-thumbs/5-localization.jpg)](http://campus.xmpie.com/DocVideo.aspx?id=efe4d182-1c95-4de5-99fa-47a7a8fc12ce&auth=141093255143083172124203047114141045211239079076)
+For a fully demonstrated example, please go to [XMPie's campus](http://campus.xmpie.com) and watch the **'Localizing Theme text'** video on the [uStore NG Themes](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) section in the XMPie StoreFlow Training page.
