@@ -64,7 +64,7 @@ Add the culture to the theme:
 ```
 We’ve used the internal function `t()`, which gets as a parameter the localization key for the requested string to translate.
 
-3.	Create a json file under **src\localizations**, similar to the other culture files. The file’s name should be the culture code of this culture that can be found in the Presets -> Localization section in the backoffice, in this example - **bg-BG.json**. Place the following lines in the file:
+3.	Create a json file under **src\localizations**, similar to the other culture files. The file’s name should be the culture code of this culture that can be found in the Presets > Localization window in the backoffice, in this example - **bg-BG.json**. Place the following lines in the file:
 
 ```javascript
 {
