@@ -65,8 +65,6 @@ The React areas in the application and their style are entirely controlled by th
 
 Notice that while developing the new areas of the theme, changes that you make to variables cannot be seen in legacy pages in the development environment. They will be visible only when you publish the theme and assign it to a store.
 
-## Training video 
+### Training video 
 
-The following Campus video demonstrates how to setup your development environment for creating or modifying uStore NG Themes:
-
-[![Campus video](https://github.com/XMPieLab/uStore-NG/blob/master/video-thumbs/3-dev-env.jpg)]( http://campus.xmpie.com/DocVideo.aspx?id=d683f807-d187-4857-abed-992910ca5556&auth=047204182033124170054225018055007092027161211206)
+For a fully demonstrated example, please go to [XMPie's campus](http://campus.xmpie.com) and watch the **'Setting up the development environment'** video on the [uStore NG Themes](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) section in the XMPie StoreFlow Training page.
