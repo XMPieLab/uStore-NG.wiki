@@ -108,8 +108,6 @@ If you now check the browser, you will see in the Header that a Contact Us link 
 
 Click the link to redirect the application to the route given in the Link tag above.
 
-## Training video 
+### Training video 
 
-The following Campus video demonstrates how to add a new page into the uStore NG AquaBlue Theme:
-
-[![Campus video](https://github.com/XMPieLab/uStore-NG/blob/master/video-thumbs/6-add-file.jpg)]( http://campus.xmpie.com/DocVideo.aspx?id=70ed3ab2-524c-46a6-adf5-92e5609db0d0&auth=150166233033074084205045182049015213158005052083)
+For a fully demonstrated example, please go to [XMPie's campus](http://campus.xmpie.com) and watch the **'Adding additional pages'** video on the [uStore NG Themes](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) section in the XMPie StoreFlow Training page.
