@@ -64,7 +64,7 @@ Add the culture to the theme:
 ```
 We’ve used the internal function `t()`, which gets as a parameter the localization key for the requested string to translate.
 
-3.	Create a json file under **src\localizations**, similar to the other culture files. The name of the file should be the culture code of this culture that can be found in the Presets > Localization window in the backoffice. In this example the file name should be **bg-BG.json**. Place the following lines in the file and save it:
+3.	Create a json file under **src\localizations**, similar to the other culture files. The name of the file should be the culture code of this culture that can be found in the **Presets > Localization** window in the backoffice. In this example the file name should be **bg-BG.json**. Place the following lines in the file and save it:
 
 `{
     "Header.Contact_us":"Contact Us bg-BG"
