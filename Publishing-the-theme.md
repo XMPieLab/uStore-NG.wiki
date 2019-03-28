@@ -34,8 +34,6 @@ To assign a theme to a store do the following:
 
 3. Click the Preview button to see the store with its new UI.
 
-## Training video
+### Training video 
 
-The following Campus video demonstrates how to publish and use a new uStore NG Theme:
-
-[![Campus video](https://github.com/XMPieLab/uStore-NG/blob/master/video-thumbs/7-publishing.jpg)]( http://campus.xmpie.com/DocVideo.aspx?id=144f6ef6-56b1-4893-9767-9da7007365bb&auth=167126127137078053026026249050225135217114105044)
+For a fully demonstrated example, please go to [XMPie's campus](http://campus.xmpie.com) and watch the **'Publishing your new Theme'** video on the [uStore NG Themes](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) section in the XMPie StoreFlow Training page.
