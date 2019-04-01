@@ -6,13 +6,13 @@ Here are a few common changes you might find useful:
 
 **Replacing an SVG icons**  
 To replace an svg icon, locate the parent element of the svg element and record its class, e.g. .profile, .cart, .search, .back-block, .arrows.  
-Use the snippet below. The class you recorded is referred as main-class in it.
+Use the snippet below, and replace the first class with the the required area from the list above, for which you'd like to change the icon. For example for changing the cart icon:
 
 ```
-.main-class .icon-image {
+.cart .icon-image {
    display: none;
 }
-.main-class .icon-holder {
+.cart .icon-holder {
    background-image: url("../assets/<image-file>");
 }
 ```
