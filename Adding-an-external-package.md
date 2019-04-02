@@ -7,14 +7,14 @@ Adding an external package or library is done similarly to adding a package to a
 
 Installation of an external package can be done with npm (the theme supports it by default). This is the recommended option to use. 
 
-Let's add a welcome notification which pops up when a user logs into the store. The suitable library for this is [react-toastify](https://github.com/fkhadra/react-toastify). Following the installation instructions, we’ll install the component using:
+Let's add a welcome notification which pops up when a user logs into the store. The suitable library for this is [react-toastify](https://github.com/fkhadra/react-toastify). Following the installation instructions, we’ll install the package using:
 
 `npm install react-toastify`
 
-The component should be installed without errors. 
+The package should be installed without errors. 
 
 Now let's add the code from the library documentation to the homepage. 
-Open the **src/routes/Home.js** file and add an import function to these files:
+Open the **src/routes/Home.js** file and add an import statement to these files:
 
 ```javascript
 import { ToastContainer, toast } from 'react-toastify';
@@ -33,7 +33,7 @@ render () {
 …
 ```
 
-Add a function called `notify` (with some options according to the documentation):
+Add a function called `notify`. You may add additional settings as described in the documentation, such as position, autoClose, etc.
 
 ```javascript
 notify = () => toast.info("Welcome to the online store", {
@@ -43,7 +43,7 @@ notify = () => toast.info("Welcome to the online store", {
   });
 ```
 
-Then, in `componentDidMount`, add a call for the function:
+Then, in `componentDidMount` function add a call to the `notify` function:
 
 ```javascript
 componentDidMount () {
