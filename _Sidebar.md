@@ -29,5 +29,5 @@
 **[[Working with localization]]**  
 **[[General services]]**  
 
-**[[Adding external package]]**  
+**[[Adding an external package]]**  
 **[[Theme tips and tricks]]**
