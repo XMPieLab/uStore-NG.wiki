@@ -21,7 +21,7 @@ import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 ```
 
-In the same file, add in the `render` function the `ToastContainer` component:
+In the same file, add into the `render` function the `ToastContainer` component:
 
 ```javascript
 render () {
