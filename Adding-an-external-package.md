@@ -54,7 +54,7 @@ componentDidMount () {
 
 Take a look at your browser to see the result. When the homepage loads, the notification pops up at the top and disappears after 3 seconds:
 
-![Homepage with notification](https://user-images.githubusercontent.com/7942533/55155495-29b5c780-5160-11e9-8dcd-6b39ab630b17.png)
+![Homepage with notification](https://user-images.githubusercontent.com/12481103/55386130-7e2dbe00-5537-11e9-8ade-605318499dfe.png)
 
 ### Training video 
 
