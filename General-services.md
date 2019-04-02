@@ -29,7 +29,7 @@ The **'get'** function of this service can receive two parameters: **'page'** (m
 The second parameter is the id of the page, and in this example it’s the category id.   
 If you wish to get the id of the current page, do so by using the themeContext service:  
 ```javascript
-contextService.getValue(“id”)
+contextService.getValue("id")
 ```
 
 The following is the return value of the above example:
