@@ -16,7 +16,7 @@ Notice that existence of the currentUser in the state is being verified before a
 
 ## Adding a link using Link component
 
-When adding a link in the code that directs to an internal page in the theme (for example when clicking a button or a link), it should be added using the Link component from [next-routes library](https://github.com/fridays/next-routes). See how it is done in the theme - the Link component is imported using the alias name $routes:
+When adding a link in the code that directs to an internal page in the theme (for example when clicking a button or a link), the link should be added using the Link component from [next-routes library](https://github.com/fridays/next-routes). See how it is done in the theme - the Link component is imported using the alias name $routes:
 
 ```javascript
 import {Link} from '$routes'
