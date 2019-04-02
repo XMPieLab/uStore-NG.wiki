@@ -28,6 +28,5 @@
 **[[Managing custom state]]**   
 **[[Working with localization]]**  
 **[[General services]]**  
-
 **[[Adding an external package]]**  
 **[[Theme tips and tricks]]**
