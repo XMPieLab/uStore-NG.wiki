@@ -49,7 +49,7 @@ Then, in `componentDidMount` function add a call to the `notify` function:
 componentDidMount () {
 …
     this.notify()
-  }
+}
 ```
 
 Take a look at your browser to see the result. When the homepage loads, the notification pops up at the top and disappears after 3 seconds:
