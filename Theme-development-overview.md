@@ -17,7 +17,7 @@ in future versions more pages will support the uStore NG technology.
 ### uStore NG technology
 Before you start developing a theme you'll need to understand basic concepts:  
 1. How to set up your environment for theme development. See [[Getting started]]  
-2. Locating files and components you would like to edit. See [[file structure]]  
+2. Locating files and components you would like to edit. See [[Theme file structure]]  
 3. Editing static content.  See **Editing static content** on the right menu.  
 4. Coding dynamic content and changing storefront behavior. See [[Coding a theme]] on the right menu.  
 5. Reading and writing uStore data using REST API. See [[Working with REST API]]  
