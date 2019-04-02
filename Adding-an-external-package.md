@@ -1,11 +1,11 @@
-Adding an external package or library is done similarly to any other React project. An external package/library can be, for example, one of the following: 
+Adding an external package or library is done similarly to adding a package to any other React project. An external package/library can be, for example, one of the following: 
 
 * React compliant library or framework
 * JavaScript code wrapped with React
 * JavaScript library that can be imported into a React project
 * CSS only library 
 
-Installation of an external component can be done with npm (the theme supports it by default). This is the recommended option to use. 
+Installation of an external package can be done with npm (the theme supports it by default). This is the recommended option to use. 
 
 Let's add a welcome notification which pops up when a user logs into the store. The suitable library for this is [react-toastify](https://github.com/fkhadra/react-toastify). Following the installation instructions, we’ll install the component using:
 
