@@ -16,19 +16,21 @@ Notice that existence of the currentUser in the state is being verified before a
 
 ## Adding a link using Link component
 
-When adding a link in the code that directs to an internal page in the theme (for example when clicking a button or a link), the link should be added using the Link component from [next-routes library](https://github.com/fridays/next-routes). See how it is done in the theme - the Link component is imported using the alias name $routes:
+When adding a link in the code that directs to an internal page in the theme (for example when clicking a button or a link), the link should be added using the Link component from [next-routes library](https://github.com/fridays/next-routes). The Link component is imported into the theme using the alias name $routes:
 
 ```javascript
 import {Link} from '$routes'
 ```
 
-Then it can be used in the code as shown in the section of adding a link to the new page in [Adding a new page](https://github.com/XMPieLab/uStore-NG/wiki/Adding-a-new-page) section:
+It can then be used in the code as follows:
 
 ```javascript
 <Link to={urlGenerator.get({page:'contact-us'})}>
    <a>CONTACT US</a>
 </Link>
 ```
+
+For a detailed example, see "Adding a link to the new page" in [Adding a new page](https://github.com/XMPieLab/uStore-NG/wiki/Adding-a-new-page).
 
 Use the Link component to wrap a regular anchor tag, along with the urlGenerator service that supplies the route to direct to, as described in [Supplementary services](https://github.com/XMPieLab/uStore-NG/wiki/Supplementary-services). The reason for using this component is to enable next Router to take care of the url when needed under the theme scope in all environments. If directing to an external site, a regular anchor tag with href can be used.
 
