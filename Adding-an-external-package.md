@@ -13,7 +13,8 @@ Let's add a welcome notification which pops up when a user logs into the store. 
 
 The component should be installed without errors. 
 
-Now let's add the code from the library documentation to the homepage. Open file **src/routes/Home.js** and add an import function for these files:
+Now let's add the code from the library documentation to the homepage. 
+Open the **src/routes/Home.js** file and add an import function for these files:
 
 ```javascript
 import { ToastContainer, toast } from 'react-toastify';
