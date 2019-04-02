@@ -43,7 +43,7 @@ notify = () => toast.info("Welcome to the online store", {
   });
 ```
 
-Then in `componentDidMount` add the call for the function:
+Then, in `componentDidMount`, add a call for the function:
 
 ```javascript
 componentDidMount () {
