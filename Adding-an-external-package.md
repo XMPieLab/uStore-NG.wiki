@@ -2,7 +2,7 @@ Adding an external package or library is done similarly to any other React proje
 
 * React compliant library or framework
 * JavaScript code wrapped with React
-* JavaScript library that can be imported to a React project
+* JavaScript library that can be imported into a React project
 * CSS only library 
 
 Installation of an external component can be done with npm (the theme supports it by default), and this is the recommended option to use. 
