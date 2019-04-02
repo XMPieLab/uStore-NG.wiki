@@ -32,7 +32,7 @@ It can then be used in the code as follows:
 
 For a detailed example, see "Adding a link to the new page" in [Adding a new page](https://github.com/XMPieLab/uStore-NG/wiki/Adding-a-new-page).
 
-Use the Link component to wrap a regular anchor tag, along with the urlGenerator service that supplies the route to direct to, as described in [Supplementary services](https://github.com/XMPieLab/uStore-NG/wiki/Supplementary-services). The reason for using this component is to enable next Router to take care of the url when needed under the theme scope in all environments. If directing to an external site, a regular anchor tag with href can be used.
+Use the Link component to wrap a regular anchor tag, along with the urlGenerator service that supplies the route to direct to, as described in [General services](https://github.com/XMPieLab/uStore-NG/wiki/General-services). The reason for using the Link component is to enable the next Router to handle the URL in the theme application in all environments. If directing to an external site, a regular anchor tag with href can be used.
 
 ## Using urlGenerator in a component
 The urlGenerator service helps to construct the internal application URL for the requested page. This service accesses the Redux state in order to know the current culture of the application. Therefore, if you add a code that requires using the urlGenerator, always place this code inside the component code and not outside, so that the data in the state will be available for the urlGenerator when needed.
