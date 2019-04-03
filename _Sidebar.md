@@ -3,7 +3,7 @@
 ## Theme customization  
 **[[Theme customization overview]]**  
 **[[Editing CSS variables]]**  
-**[[Editing CSS]]**  
+**[[Editing the CSS]]**  
 **[[Migration from Legacy to NG]]**
 
 ## Theme Development
