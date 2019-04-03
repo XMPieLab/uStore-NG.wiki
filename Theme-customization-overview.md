@@ -8,7 +8,7 @@ uStore NG introduces a new store type - uStore NG - which comes with a new homep
 These pages are built using a new frontend technology based on React.js.  
 All other pages (such as customization, cart, checkout) have a header and footer in the new frontend technology, and an iFrame that shows the main content in the old ASP.net technology. More pages will be converted to the new technology in the coming versions.
 
-The HTML and CSS of the React.js technology are controlled by the theme, whereas the CSS of the ASP.net content is controlled by the skin, as you know it from previous versions of uStore. The skin files are embedded within the theme. 
+The HTML and CSS built with the React.js technology are controlled by the theme, whereas the CSS of the ASP.net content is controlled by the skin, as you know it from previous versions of uStore. The skin files are embedded within the theme. 
 [Read more](https://github.com/XMPieLab/uStore-NG/wiki/Theme-file-structure).
 
 To enable easy editing of the CSS of both the theme and the skin, uStore introduces CSS variables, which affect UI elements throughout the uStore, and a CSS editor within the WYSIWYG theme editor.  
@@ -19,11 +19,10 @@ Unlike previous versions, you must not edit the CSS directly in uStore's file sy
 Learn about the theme editor in the [online help](https://help.xmpie.com/uStore/v.10.0/Help/en/StoreSetup/Customizing_a_Theme.htm)  
 
 ## CSS variables
-uStore NG comes with a set of CSS variables that affect various UI element throughout uStore.  
-These variables include ability to change a font, logo, button color and corner radius, text color and more.  
-Most of the CSS variables are controlled by the easy to use dials of the theme editor.  
-The other few can be set in the Variables CSS section in the theme editor.  
-Refer to [[Editing CSS variables]] for a full list of variables.  
+uStore NG provides a set of CSS variables that affect various UI elements throughout uStore.  
+These variables have the ability to change the font, logo, button color, corner radius, text color, and more.  
+Most of the CSS variables can be controlled by the dials of the theme editor. Others can be set in the Variables CSS panel of the editor.  
+For a full list of variables see to [[Editing CSS variables]] .  
 
 ## Editing CSS
 With the theme editor you can now edit CSS easily.  
