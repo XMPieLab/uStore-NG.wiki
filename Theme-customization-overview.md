@@ -7,12 +7,12 @@ Theme customization of one store does not affect the customization of another st
 uStore NG introduces a new store type - uStore NG - which comes with a new homepage, category page, header and footer.  These pages are built using a new frontend technology based on React.js.  
 All other pages (such as customization, cart, checkout) have a header and footer in the new frontend technology, and an iFrame that shows the main content in the old ASP.net technology. More pages will be converted to the new technology in the coming versions.
 
-The HTML and CSS built with the React.js technology are controlled by the theme, whereas the CSS of the ASP.net content is controlled by the skin, as you know it from previous versions of uStore. The skin files are embedded within the theme. 
+The HTML and CSS built with the React.js technology are controlled by the theme, whereas the CSS of the ASP.net content is controlled by the skin, as was the case in previous versions of uStore. The skin files are embedded within the theme. 
 [Read more](https://github.com/XMPieLab/uStore-NG/wiki/Theme-file-structure).
 
 To enable easy editing of the CSS of both the theme and the skin, uStore introduces the following:
-* CSS variables, which affect UI elements throughout the uStore.
-* CSS editor within the WYSIWYG theme editor.
+* CSS variables which affect UI elements throughout the uStore
+* CSS editor within the WYSIWYG theme editor
 
 ## Using the WYSIWYG theme editor  
 uStore NG stores come with a WYSIWYG editor that enables you to customize the theme's look & feel within minutes.  
