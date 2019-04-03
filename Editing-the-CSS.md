@@ -4,7 +4,7 @@ To further customize the UI, use the "Custom CSS" panel within the theme editor.
 
 The following is an example of how to replace SVG icons.
 
-To replace an svg icon, locate the required area of the svg element using the browser's developer tools and record the class of its parent element, e.g. **.profile, .cart, .search, .back-block, .arrows**.  
+To replace an SVG icon, locate the required area of the SVG element using the browser's developer tools and record the class of its parent element, e.g. **.profile, .cart, .search, .back-block, .arrows**.  
 Use the snippet below, and replace the first class in both rules (in this example **.cart**) with the recorded class from the list above, for which you'd like to change the icon. 
 
 **Examples**
