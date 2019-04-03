@@ -1,5 +1,5 @@
 uStore NG comes with a theme editor that allows customization of common UI elements.  
-To control the UI even further, you can use the Custom CSS tab within the theme editor.  
+To further control the UI, you can use the "Custom CSS" panel within the theme editor.  
 
 
 Here are a few common changes you might find useful:
