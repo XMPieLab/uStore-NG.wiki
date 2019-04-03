@@ -4,12 +4,14 @@ You can customize the theme to suit your branding guidelines by replacing the lo
 Theme customization of one store does not affect the customization of another store, even if they share the same theme.  
 
 ## uStore NG HTML structure  
-uStore 10 introduces a new store type - uStore NG - which comes with a new homepage, category page, header and footer.  
+uStore NG introduces a new store type - uStore NG - which comes with a new homepage, category page, header and footer.  
 These pages are built using a new frontend technology based on React.js.  
-All other pages (such as customization, cart, checkout) have a header and footer in the new frontend technology, and an iFrame that shows the main content in the old ASP.net technology. More pages will be converted to the new technology in following versions.  
+All other pages (such as customization, cart, checkout) have a header and footer in the new frontend technology, and an iFrame that shows the main content in the old ASP.net technology. More pages will be converted to the new technology in the coming versions.
 
-The HTML and CSS of the React.js technology are controlled by the theme.  
-The CSS of the ASP.net content is controlled by the skin, as you know it from previous versions of uStore. The skin files are embedded within the theme. Read more in [[Theme file structure]].  
+The HTML and CSS of the React.js technology are controlled by the theme, whereas the CSS of the ASP.net content is controlled by the skin, as you know it from previous versions of uStore. The skin files are embedded within the theme. Read more in [[Theme file structure]].  
+
+[Read more](https://github.com/XMPieLab/uStore-NG/wiki/Theme-file-structure).
+
 To make it easy to edit both the theme's and the skin's CSS, uStore introduces CSS variables that affect UI elements throughout all the pages of uStore, and a CSS editor within the WYSIWYG theme editor.  
 
 ## Using the WYSIWYG theme editor  
