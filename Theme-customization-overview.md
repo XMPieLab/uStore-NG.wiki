@@ -11,7 +11,9 @@ All other pages (such as customization, cart, checkout) have a header and footer
 The HTML and CSS built with the React.js technology are controlled by the theme, whereas the CSS of the ASP.net content is controlled by the skin, as you know it from previous versions of uStore. The skin files are embedded within the theme. 
 [Read more](https://github.com/XMPieLab/uStore-NG/wiki/Theme-file-structure).
 
-To enable easy editing of the CSS of both the theme and the skin, uStore introduces CSS variables, which affect UI elements throughout the uStore, and a CSS editor within the WYSIWYG theme editor.  
+To enable easy editing of the CSS of both the theme and the skin, uStore introduces the following:
+* CSS variables, which affect UI elements throughout the uStore.
+* CSS editor within the WYSIWYG theme editor.
 
 ## Using the WYSIWYG theme editor  
 uStore NG stores come with a WYSIWYG editor that enables you to customize the theme's look & feel within minutes.  
@@ -21,18 +23,17 @@ Learn about the theme editor in the [online help](https://help.xmpie.com/uStore/
 ## CSS variables
 uStore NG provides a set of CSS variables that affect various UI elements throughout uStore.  
 These variables have the ability to change the font, logo, button color, corner radius, text color, and more.  
-Most of the CSS variables can be controlled by the dials of the theme editor. Others can be set in the Variables CSS panel of the editor.  
-For a full list of variables see to [[Editing CSS variables]] .  
+Most of the CSS variables can be controlled by the dials and controls of the theme editor. Others can be set in the Variables CSS panel of the editor. For a full list of variables see [[Editing CSS variables]].  
 
 ## Editing CSS
-With the theme editor you can now edit CSS easily.  
-Just add the css classes you need in the Custom CSS section of the theme editor.  
+You can easily edit the CSS from the theme editor.  
+Simply add the CSS classes you need in the Custom CSS panel of the editor.  
 
-## CSS Precedence
-As you can see there are a few levels of theme customization.  
-This is the CSS precedence of these edits, the higher level overrides the lower levels:
+## CSS precedence
+You've probably noticed that there are several levels of theme customization. In other words, multiple CSS rules can target the same HTML elements, and those CSS rules set some of the same CSS properties. So which CSS rules take precedence?
+The following is the CSS precedence. The higher level overrides the lower levels:
 1. Custom CSS
 2. Variables CSS
-3. Changes in theme editor dials
+3. Changes via the theme editor's dials and controls
 4. Theme's default CSS
 
