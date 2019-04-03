@@ -14,7 +14,7 @@ To enable easy editing of the CSS of both the theme and the skin, uStore introdu
 * CSS variables which affect UI elements throughout the uStore
 * CSS editor within the WYSIWYG theme editor
 
-## Using the WYSIWYG theme editor  
+## WYSIWYG theme editor  
 uStore NG stores come with a WYSIWYG editor that enables you to customize the theme's look & feel within minutes.  
 Unlike previous versions, you must not edit the CSS directly in uStore's file system. You can now do it all via the WYSIWYG theme editor.  
 Learn about the theme editor in the [online help](https://help.xmpie.com/uStore/v.10.0/Help/en/StoreSetup/Customizing_a_Theme.htm)  
