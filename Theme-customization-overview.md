@@ -1,6 +1,6 @@
 ##  Theme customization
 Each uStore NG store comes with a default theme, AquaBlue.
-You can customize the theme to suit your branding by replacing the logo, banner image, colors, fonts, and more.  
+You can customize the theme to suit your branding guidelines by replacing the logo, banner image, colors, fonts, and more.  
 Theme customization of one store does not affect the customization of another store, even if they share the same theme.  
 
 ## uStore NG HTML structure  
