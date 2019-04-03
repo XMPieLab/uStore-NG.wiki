@@ -22,11 +22,11 @@ Learn about the theme editor in the [online help](https://help.xmpie.com/uStore/
 ## CSS variables
 uStore NG provides a set of CSS variables that affect various UI elements throughout uStore.  
 These variables have the ability to change the font, logo, button color, corner radius, text color, and more.  
-Most of the CSS variables can be controlled by the dials and controls of the theme editor. Others can be set in the Variables CSS panel of the editor. For a full list of variables see [[Editing CSS variables]].  
+Most of the CSS variables can be controlled by the dials and controls of the theme editor. Others can be set in the "Variables CSS" panel of the editor. For a full list of variables see [[Editing CSS variables]].  
 
 ## CSS editor
 You can easily edit the CSS from the theme editor.  
-Simply add the CSS classes you need in the Custom CSS panel of the editor.  
+Simply add the CSS classes you need in the "Custom CSS" panel of the editor.  
 
 ## CSS precedence
 You've probably noticed that there are several levels of theme customization. In other words, multiple CSS rules can target the same HTML elements, and those CSS rules set some of the same CSS properties. So which CSS rules take precedence?
