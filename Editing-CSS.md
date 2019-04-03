@@ -1,14 +1,13 @@
 uStore NG comes with a theme editor that enables customization of common UI elements.  
-To further control the UI, you can use the "Custom CSS" panel within the theme editor.  
+To further customize the UI, use the "Custom CSS" panel within the theme editor.  
 
 
-Here are a few common changes you may find useful:
+The following is an example of how to replace SVG icons.
 
-**Replacing SVG icons**  
 To replace an svg icon, locate the required area of the svg element using the browser's developer tools and record the class of its parent element, e.g. **.profile, .cart, .search, .back-block, .arrows**.  
 Use the snippet below, and replace the first class in both rules (in this example **.cart**) with the recorded class from the list above, for which you'd like to change the icon. 
 
-Examples
+**Examples**
 
 Changing the cart icon:
 
