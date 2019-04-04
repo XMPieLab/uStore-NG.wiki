@@ -1,17 +1,15 @@
-uStore NG is a technology that allows customizing the content and behavior of the storefront.  
-These are defined by a theme which contains HTML, code and CSS.  
-Here are a few examples for the use of theme editing:  
-1. Adding product images with links to the homepage.  
-2. Creating a new FAQ page.
-3. Adding micro animations using external packages.
-4. Adding contact us form on the footer.
-5. And more...
+uStore NG is a technology that enables customization of the content and behavior of the Storefront.  
+Customization is defined by a theme which contains HTML, code and CSS.  
+Here are a few examples of what you can do:
+1. Add product images with links to the homepage.  
+2. Create a new FAQ page.
+3. Add micro animations using external packages.
+4. Add a "Contact us" form at the footer.
 
 ### What can you customize?  
-uStore NG technology is present in a few pages and components in uStore:  
-Homepage, header, footer and Category page.  
+uStore NG technology is present in a few pages and components of uStore: Homepage, header, footer and Category page.  
 These pages can be customized with the theme technology.  
-The rest of the pages present a header and footer and the body content runs the older aspx technology within an iFrame.  
+All other pages present a header and footer and the body content runs the older aspx technology within an iFrame.  
 in future versions more pages will support the uStore NG technology.  
 
 ### uStore NG technology
