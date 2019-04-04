@@ -2,11 +2,11 @@ This section will teach you how to set up the theme development environment and 
 Note that this technology can be used in stores from version 10 and above.
 
 ## Prerequisites
-**Environment prerequisites:**
+**Environment prerequisites**
 * A local machine with the latest Node.js installed (comes with the npm installation)
 * An Integrated Development Environment (IDE) for theme editing, such as Visual Studio Code, or Notepad++ with Command Prompt.
 
-**uStore prerequisites:**
+**uStore prerequisites**
 * A uStore server version 10 and above which you can access over HTTP from your local machine.
 * An online NG store (i.e. test store) available on uStore Back Office. The store should have at least one product category with at least one online product.
 * A uStore user who has permissions to access the test store.
