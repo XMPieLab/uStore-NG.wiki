@@ -13,7 +13,7 @@ Note that this technology can be used in stores from version 10 and above.
 * (Optional) Credentials of a uStore user who has permissions to access uStore Back Office. This will enable you to download the initial theme package and upload the developed theme back to the server.
 
 ## Setting up the environment
-1. Open uStore Back Office and go to *Presets > Theme Management*.
+1. Open uStore Back Office and go to **Presets > Theme Management**.
 2. Download XMPie’s **AquaBlue** theme to your local machine and extract the folder. 
 3. Open the theme folder in an IDE, open the terminal and change the folder to **src** as follows:
 
