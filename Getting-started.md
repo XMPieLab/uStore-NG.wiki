@@ -1,5 +1,5 @@
 This section will teach you how to set up the theme development environment and some theme technology basics, so you can start developing a theme using the new technology. 
-Note that this technology can be used in stores from version 10.0 and above.
+Note that this technology can be used in stores built in version 10.0 and above.
 
 ## Prerequisites
 **Environment prerequisites**
