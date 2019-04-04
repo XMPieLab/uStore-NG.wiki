@@ -1,5 +1,5 @@
 uStore NG is a technology that enables you to customize the content and behavior of the Storefront.  
-Customization is defined by a theme which contains HTML, code and CSS.  
+Customization is defined by a theme, which contains HTML, code and a CSS.  
 Here are a few examples of what you can do with theme development:
 1. Add product images with links to the homepage.  
 2. Create a new FAQ page.
