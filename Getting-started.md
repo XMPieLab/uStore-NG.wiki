@@ -1,4 +1,5 @@
-This section will teach you how to set up the theme development environment, and some theme technology basics. This will allow you to start developing a theme using the new uStore theme technology. This technology can be used in a stores from version 10 and above.
+This section will teach you how to set up the theme development environment and some theme technology basics. This will allow you to start developing a theme using the new uStore theme technology. 
+Note that uStore NG technology can be used in stores from version 10 and above.
 
 ## Prerequisites
 **Environment prerequisites:**
