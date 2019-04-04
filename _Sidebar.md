@@ -6,7 +6,7 @@
 **[[Editing the CSS]]**  
 **[[Migration from Legacy to NG]]**
 
-## Theme Development
+## Theme development
 **[[Theme development overview]]**  
 **[[Getting started]]**   
 **[[Theme file structure]]**  
