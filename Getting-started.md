@@ -68,4 +68,4 @@ Notice that while developing the new areas of the theme, changes that you make t
 
 ### Training video 
 
-For a detailed example, watch the [Setting up the development environment](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) videwo (under uStore NG) in the XMPie Campus.
+For a detailed example, watch the [Setting up the development environment](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) videwo (under uStore NG Themes) in the XMPie Campus.
