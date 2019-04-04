@@ -41,7 +41,7 @@ Note that this technology can be used in stores from version 10 and above.
 
    where the parameters are: 
 
-   `storeID` – The ID of your test store. The store ID can be found in the store list in uStore Backoffice.
+   `storeID` – The ID of your test store. The store ID can be found in the store list in uStore Back Office.
 
    `devMode` – Denotes that the environment is set to development.
 
@@ -51,14 +51,14 @@ Note that this technology can be used in stores from version 10 and above.
 
 7. Log in to the store and check that the homepage is up and running.
 8. Develop the theme on the local environment as any other React project.
-9. When development is completed, create a theme package and upload it to the uStore Backoffice, as described in [Publishing the Theme](https://github.com/XMPieLab/uStore-NG/wiki/Publishing-the-theme).
+9. When development is completed, create a theme package and upload it to the uStore Back Office, as described in [Publishing the Theme](https://github.com/XMPieLab/uStore-NG/wiki/Publishing-the-theme).
 
 ## Theme technology basics
 The theme application is constructed of several areas, each built using a different technology.
 
-* The new areas of the application are the Home page, Category page, Header and Footer, which are written in ReactJS technology. They have a modern UI and a responsive layout.
+* The new areas of the application are the homepage, category page, header and footer, which are written in ReactJS technology. They have a modern UI and a responsive layout.
 
-* The remaining areas are legacy pages, written in ASPX and .NET technology. Their style is controlled by the legacy skin, adapted to work in the theme technology. The skin has a mobile version and is also supported in mobile devices in most areas of the application. 
+* The remaining areas are legacy pages, written in ASPX and .NET technology. Their style is controlled by the legacy skin, adapted to work with the theme technology. The skin has a mobile version and is also supported in mobile devices in most areas of the application. 
 
 The legacy pages are hosted inside an iframe in the new React pages, so in fact routing is carried out using the React/Next.js routing mechanism to enable a natural flow of navigation in the store. The new React code includes a page with an iframe for each of the legacy pages, referred to as “hybrid” pages.
 
