@@ -15,6 +15,6 @@ All other pages (such as cart, checkout) have a header and footer in the new fro
 Before you start developing a theme you'll need to understand basic concepts:  
 1. Setting up your environment for theme development. See [[Getting started]]  
 2. Locating the files and components you'd like to edit. See [[Theme file structure]]  
-3. Editing static content. See **Editing static content** on the right menu.  
-4. Coding dynamic content and changing Storefront behavior. See [[Coding a theme]] on the right menu.  
+3. Editing static content. See the **Editing static content** section.  
+4. Coding dynamic content and changing Storefront behavior. See the **Coding a Theme** section.  
 5. Reading and writing uStore data using REST API. See [[Working with REST API]]  
