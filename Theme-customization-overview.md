@@ -5,7 +5,7 @@ Theme customization of one store does not affect the customization of another st
 
 ## uStore NG HTML structure  
 uStore NG introduces a new store type - uStore NG - which comes with a new homepage, category page, header and footer.  These pages are built using a new frontend technology based on React.js.  
-All other pages (such as customization, cart, checkout) have a header and footer in the new frontend technology, and an iFrame that shows the main content in the old ASP.net technology. More pages will be converted to the new technology in the coming versions.
+All other pages (such as cart, checkout) have a header and footer in the new frontend technology, and an iFrame that shows the main content in the old ASP.net technology. More pages will be converted to the new technology in the coming versions.
 
 The HTML and CSS built with the React.js technology are controlled by the theme, whereas the CSS of the ASP.net content is controlled by the skin, as was the case in previous versions of uStore. The skin files are embedded within the theme. 
 [Read more](https://github.com/XMPieLab/uStore-NG/wiki/Theme-file-structure).
