@@ -27,7 +27,7 @@ Note that this technology can be used in stores from version 10 and above.
 
    All node packages will be installed without errors. You can ignore any warnings.
 
-5. Start the application on the local node server, giving the uStore server URL as the parameter where the test store is located and the API calls are being called to. In the terminal type:
+5. Start the application on the local node server, giving the uStore server URL as the parameter where the test store is located and the API calls are directed to. In the terminal type:
 
    `npm start -- server=<uStoreServerUrl>`
 
