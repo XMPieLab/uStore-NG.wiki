@@ -7,7 +7,7 @@ Here are a few examples of what you can achieve with theme development:
 4. Add a "Contact us" form at the footer.
 
 ### What can you customize?  
-uStore NG technology is present in a few pages and components of uStore: homepage, category page, header and footer.  
+uStore NG technology is present in a few pages and components of the Storefront: homepage, category page, header and footer.  
 These pages can be customized with the new theme technology.  
 All other pages (such as cart, checkout) have a header and footer in the new frontend technology, and an iFrame that shows the main content in the old ASP.net technology. More pages will be converted to the new technology in the coming versions.  
 
