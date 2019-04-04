@@ -50,7 +50,7 @@ Note that this technology can be used in stores from version 10 and above.
    **NOTE**: These parameters should always be present in the URL before logging into the store, in order to have a working development environment. Add them again if you are redirected to the login page during theme development as they will be removed from the URL.
 
 7. Log in to the store and check that the homepage is up and running.
-8. Develop the theme on the local environment as any other React project.
+8. Develop the theme on the local environment as you would any other React project.
 9. When development is completed, create a theme package and upload it to the uStore Back Office, as described in [Publishing the Theme](https://github.com/XMPieLab/uStore-NG/wiki/Publishing-the-theme).
 
 ## Theme technology basics
