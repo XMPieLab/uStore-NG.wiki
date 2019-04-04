@@ -1,5 +1,5 @@
 ## Backward compatibility
-When you upgrade uStore to version 10, all existing stores are set by default to the Legacy mode.  
+When you upgrade uStore to version 10, all existing stores receive by default the Legacy mode.  
 This ensures full backward compatibility, as your stores are still running on the Legacy technology.  
 Custom skins, JavaScript and custom plugins will all work with Legacy mode stores.
 
