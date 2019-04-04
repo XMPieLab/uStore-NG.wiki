@@ -1,7 +1,7 @@
 ## Backward compatibility
 When you upgrade uStore to version 10, all existing stores receive by default the Legacy mode.  
 This ensures full backward compatibility, as these stores are still running on the Legacy technology.  
-Custom skins, JavaScript and custom plugins will all work with Legacy mode stores.
+Custom skins, JavaScripts and custom plugins will all work with Legacy mode stores.
 
 ## Migrating a store to uStore NG  
 Migration of a Legacy store to a uStore NG store requires the following actions:
