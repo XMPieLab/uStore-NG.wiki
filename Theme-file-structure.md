@@ -1,4 +1,4 @@
-After downloading a theme and extracting the theme package, the following file structure is presented under the root:
+Once a them has been downloaded and extracted, the following file structure is presented under the root:
 
 * **skin folder** – Files of uStore’s legacy skin, adapted to support the new uStore theme engine. These files and images are used in the uStore legacy pages, which are contained in an iframe inside the React application theme. 
 
