@@ -1,6 +1,6 @@
 Once a them has been downloaded and extracted, the following file structure is presented under the root:
 
-* **skin folder** – Files of uStore’s legacy skin, adapted to support the new uStore theme engine. These files and images are used in the uStore legacy pages, which are contained in an iframe inside the React application theme. 
+* **skin folder** – uStore’s legacy skin files, which have been adapted to support the new uStore theme engine. These files and images are used in the uStore legacy pages, which are contained in an iframe inside the React application theme. 
 
    Note that custom skins prior to uStore version 10 are not supported. All skins must be recreated on top of the out-of-the-box skin files supplied with the theme, in order to maintain functionality of variables modified through the [Theme Customization](https://github.com/XMPieLab/uStore-NG/wiki/Theme-customization-overview) editor.
 
