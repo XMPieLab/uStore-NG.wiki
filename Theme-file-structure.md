@@ -19,7 +19,7 @@ This folder contains React components with layout, logic, style and asset files,
 
    * All configuration files contained in the root folder. 
 
-* **assets** – The assets of the application, such as fonts and images. The initial images are the default ones used in the application.
+* **assets** – Assets of the application, such as fonts and images. The initial images are the default ones used in the application.
 
 * **components** – Most of the React code that describes the UI of the application. Its structure is hierarchical with sub folders that denote the application’s different areas (such as header). It contains React components (.js files) and their matching style files (.scss files).
 
