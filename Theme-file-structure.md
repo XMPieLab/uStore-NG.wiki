@@ -4,7 +4,7 @@ Once a them has been downloaded and extracted, the following file structure is p
 
    Note that custom skins prior to uStore v.10.0 are not supported. All skins must be recreated on top of the out-of-the-box skin files supplied with the theme, in order to maintain functionality of variables modified through the [Theme Customization](https://github.com/XMPieLab/uStore-NG/wiki/Theme-customization-overview) editor.
 
-* **src folder** – The main source code folder for the React application. See more below.
+* **src folder** – The main source code folder for the React application. 
 
 * **config.json** – The config file of the theme which contains information regarding the theme. Do not modify or remove this file.
 
