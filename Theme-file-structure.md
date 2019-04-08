@@ -11,7 +11,7 @@ Once a them has been downloaded and extracted, the following file structure is p
 * **thumbnail.png** – The theme’s thumbnail, which is displayed in the uStore Back Office application when uploading the theme or when assigning it to a store. If the default thumbnail is replaced, the file name should be kept as is.
 
 ## src folder
-This folder contains React components with layout and logic, style and asset files, which together control the UI of the new areas of the application. The src folder structure holds the entire React application and contains other areas that are either environment specific (React/Next.js) or uStore specific.
+This folder contains React components with layout, logic, style and asset files, which together control the UI of the new areas of the application. The src folder structure holds the entire React application and contains other areas that are either environment specific (React/Next.js) or uStore specific.
 
 * **Environment-specific** – These files and folders should not be modified or removed.
 
