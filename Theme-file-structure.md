@@ -2,13 +2,13 @@ Once a them has been downloaded and extracted, the following file structure is p
 
 * **skin folder** – uStore’s legacy skin files, which have been adapted to support the new uStore theme engine. These files and images are used in the uStore legacy pages, which are contained in an iframe inside the React application theme. 
 
-   Note that custom skins prior to uStore version 10 are not supported. All skins must be recreated on top of the out-of-the-box skin files supplied with the theme, in order to maintain functionality of variables modified through the [Theme Customization](https://github.com/XMPieLab/uStore-NG/wiki/Theme-customization-overview) editor.
+   Note that custom skins prior to uStore v.10.0 are not supported. All skins must be recreated on top of the out-of-the-box skin files supplied with the theme, in order to maintain functionality of variables modified through the [Theme Customization](https://github.com/XMPieLab/uStore-NG/wiki/Theme-customization-overview) editor.
 
 * **src folder** – The main source code folder for the React application. See more below.
 
-* **config.json** – The config file of the theme which contains information regarding the theme. Don’t modify or remove this file.
+* **config.json** – The config file of the theme which contains information regarding the theme. Do not modify or remove this file.
 
-* **thumbnail.png** – The theme’s thumbnail, which is displayed in the uStore Backoffice application when uploading the theme or when selecting it for a store. If the default thumbnail is replaced, the file name should be kept as is.
+* **thumbnail.png** – The theme’s thumbnail, which is displayed in the uStore Back Office application when uploading the theme or when assigning it to a store. If the default thumbnail is replaced, the file name should be kept as is.
 
 ## src folder
 This folder contains React components with layout and logic, style and asset files, which together control the UI of the new areas of the application. The src folder structure holds the entire React application and contains other areas that are either environment specific (React/Next.js) or uStore specific.
@@ -21,19 +21,19 @@ This folder contains React components with layout and logic, style and asset fil
 
 * **assets** – Holds the assets of the application, such as fonts and images. The initial images are the default ones used in the application.
 
-* **components** – Contains most of the React code that describes the UI of the application. Its structure is hierarchal with sub folders that denote the application’s different areas (such as Header), and contain React components (.js files) and their matching style files (.scss files).
+* **components** – Contains most of the React code that describes the UI of the application. Its structure is hierarchical with sub folders that denote the application’s different areas (such as header). It contains React components (.js files) and their matching style files (.scss files).
 
-* **core-components** – Contains components which are common to the entire React application, and often repeated in more than one place. Their matching style files (.scss files) are also contained in the folder.
+* **core-components** – Contains components which are common to the entire React application, and are often repeated in more than one place. Their matching style files (.scss files) are also contained in the folder.
 
-* **localization** – Contains the localization files for each of the out-of-the-box cultures provided with uStore installation. For more details on how to use and modify these files, see [localizations](https://github.com/XMPieLab/uStore-NG/wiki/Working-with-localization).
+* **localization** – Contains the localization files for each of the out-of-the-box cultures provided with uStore. For details on how to use and modify these files, see [localizations](https://github.com/XMPieLab/uStore-NG/wiki/Working-with-localization).
 
 * **routes** – Contains React components which behave as pages in the application, i.e. they can be accessed through a specific route (URL) in the application.
 
-* **services** – contains the theme service that initiate the custom state of the theme. It is possible to add custom services to this folder.
+* **services** – Contains the theme service that initiates the custom state of the theme. It is possible to add custom services to this folder.
 
 * **styles** – Contains style files.
 
-* **ustore-internal** – Contains [general services](https://github.com/XMPieLab/uStore-NG/wiki/General-services) and specific behavior, which is internally used in the application. This folder and its content should not be modified or removed.
+* **ustore-internal** – Contains [general services](https://github.com/XMPieLab/uStore-NG/wiki/General-services) and specific behavior, which is internally used in the application. Do not modify or remove this folder nor its content.
 
 ## Alias names for theme folders
 Several folders in the theme have alias names: **$assets**, **$core-components**, **$themelocalization**, **$routes**, **$themeservices** (services folder), **$styles**, **$ustoreinternal**. By using these alias names we ensure that the folder is accessible in all working environments (development and production). The path to these folders should be constructed using these alias names. 
