@@ -25,7 +25,7 @@ This folder contains React components with layout, logic, style and asset files,
 
 * **core-components** – Components which are common to the entire React application and are often repeated in more than one place. Their matching style files (.scss files) are also contained in the folder.
 
-* **localization** – Localization files for each of the out-of-the-box cultures provided with uStore. For details on how to use and modify these files, see [localizations](https://github.com/XMPieLab/uStore-NG/wiki/Working-with-localization).
+* **localization** – Localization files for each of the out-of-the-box cultures provided with uStore. For details on how to use and modify these files, see [Working with localizations](https://github.com/XMPieLab/uStore-NG/wiki/Working-with-localization).
 
 * **routes** – React components which behave as pages in the application, i.e. they can be accessed through a specific route (URL) in the application.
 
