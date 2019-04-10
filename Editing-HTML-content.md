@@ -43,3 +43,5 @@ Check the browser to see that the text has been added to the homepage just befor
 ### Training video 
 
 For a detailed example, please go to [XMPie's campus](http://campus.xmpie.com) and watch the **'Adding HTML content to a Theme page'** video on the [uStore NG Themes](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) section in the XMPie StoreFlow Training page.
+
+For a detailed example, watch the [Adding HTML content to a Theme page](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) video (under **uStore NG Themes**) on the XMPie Campus.
