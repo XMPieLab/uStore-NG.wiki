@@ -77,7 +77,7 @@ ContactUs,
 ```   
 
 ### Add a link to the new page  
-Now that the ContactUs page is ready, let’s add a link to it from another page.
+Now that the "Contact us" page is ready, let’s add a link to it from another page.
 1. Open the component or page in the application where you’d like to place the link.
 2. Add a link to the new page as, in the following example: 
 In **src\components\Layout\Header\index.js**, add a div with a link has immediately after the className=”right-icons” div:
