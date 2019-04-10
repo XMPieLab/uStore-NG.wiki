@@ -60,12 +60,12 @@ All pages in the application receive by default the [state](https://github.com/X
 }
 ```
 
-5. Import the **ContactUs.scss** into the **ContactUs.js** file:
+5. Import the **ContactUs.scss** file into the **ContactUs.js** file:
 ```javascript
 import './ContactUs.scss'
 ```
 
-6. Open the **src\routes\index.scss** file, and add the following:  
+6. Open the **src\routes\index.scss** file and add the following:  
 ```javascript
 …
 import ContactUs from './ContactUs'
