@@ -8,3 +8,5 @@ Read more in [[Theme customization overview]]
 2. Content and behavior customization by editing HTML and code development.  
 Read more in [[Theme development overview]]
 
+## Training Videos
+For a video tutorial of theme customization and development, watch the [uStore NG Themes](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) video series on the XMPie Campus.
