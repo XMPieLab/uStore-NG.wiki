@@ -1,4 +1,4 @@
-uStore theme is a localized application which supports all cultures that are available for the Storefront. The translation of texts in an NG store are either of dynamic text per store (e.g. category names, products names) or theme static text, which is identical in all themes. All out-of-the-box texts in the system are saved in the DB and retrieved from the server upon loading of the application.   
+uStore themes can be localized to support all cultures that are available for the Storefront. The translation of texts in an NG store are either of dynamic text per store (e.g. category names, products names) or theme static text, which is identical in all themes. All out-of-the-box texts in the system are saved in the DB and retrieved from the server upon loading of the application.   
 
 **Note:** When developing a localized theme, add all the required cultures to a test store in the Backoffice, so you can select them in the Storefront and test the translated texts.  
 
@@ -6,8 +6,8 @@ uStore theme is a localized application which supports all cultures that are ava
 It is possible to add new texts in the theme for newly developed areas. First you need to prepare the infrastructure for translating the text using the existing localization mechanism. After adding the support for text translation, the texts appear with the default “[no localization]” text, which denotes that the translation is not available yet. Once the text is translated and added to the theme, the correct translation appears according to the selected culture.  
 
 Let’s look at this process using an example from the **ContactUs** page we’ve [ added previously](https://github.com/XMPieLab/uStore-NG/wiki/Adding-a-new-page).
-1. Open the src\components\Layout\Header\index.js file and locate the link you’ve already added (CONTACT US). 
-2. Change the CONTACT US text to:
+1. Open the src\components\Layout\Header\index.js file and locate the link you’ve already added (Contact Us). 
+2. Change the Contact Us text to:
 
 ```javascript
 <div className="right-icons">
@@ -19,9 +19,9 @@ Let’s look at this process using an example from the **ContactUs** page we’v
 …
 ```
 
-We’ve used the internal function t(), which gets as a parameter the localization key for the requested string to translate.  
+We’ve used the internal function **t()**, which gets as a parameter the localization key for the string to be translated.  
 
-3. Check in the browser that this text (in the English culture) has changed to `“[no localization]”`.  
+3. Check in your browser that this text (in the English culture) has changed to `“[no localization]”`.  
 4. Open the **src\localizations\en-US.json** file (this is the localization file for en-US) and add in the curly brackets the following line:
 
 `{
