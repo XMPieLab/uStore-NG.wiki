@@ -10,6 +10,7 @@ Import the (@ustore/core) library and the **UStoreProvider** object as follows:
 
 ### Example usage
 The following is an example of accessing the REST API and getting a category model from the server:  
+
 `UStoreProvider.api.categories.getCategory(categoryID)`    
 
 Full usage of this library is explained in each of the above listed services.
