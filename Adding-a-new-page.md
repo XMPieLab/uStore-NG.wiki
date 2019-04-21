@@ -102,13 +102,13 @@ import {Router, Link} from '$routes'
 The link component expects the attribute with the value of the URL to the required route.   
 Read more about the link component in the [next-routes](https://github.com/fridays/next-routes) page.    
 
-The route to a specific page in the application can be automatically generated using the **urlGenerator** uStore service, which is already supplied with the theme. The page name to supply is the compatible name of the page in kebab-case (in this example - contact-us will lead to the page named ContactUs in file ContactUs.js). You can read more about the **urlGenerator** service and its capabilities in [Supplementary services](https://github.com/XMPieLab/uStore-NG/wiki/Supplementary-services) section.
+The route to a specific page in the application can be automatically generated using the **urlGenerator** uStore service, which is supplied with the theme. The page name to supply is the compatible name of the page in kebab-case (in this example - contact-us will lead to the page named ContactUs in the ContactUs.js file). You can read more about the **urlGenerator** service and its capabilities in [Supplementary services](https://github.com/XMPieLab/uStore-NG/wiki/Supplementary-services).
 
-If you now check the browser, you will see in the Header that a "Contact us" link has been added to the header strip: 
+If you now check your browser, you will see in the header that a "Contact us" link has been added to the header strip: 
  
 ![image](https://user-images.githubusercontent.com/4184783/55028840-645d1a00-5011-11e9-9eea-2db0d4fae437.png)
 
-Click the link to redirect the application to the route given in the Link tag above.
+Click the link to redirect the application to the route given in the link tag above.
 
 ### Training video 
 
