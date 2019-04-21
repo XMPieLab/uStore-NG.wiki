@@ -23,14 +23,15 @@ A **page** contains multiple components, and it is the first HTML that is served
 
 The method of data retrieval differs between a page and a component.  
 
-If you wish to access uStore data, you should first decide whether to access it from a page or from a component.  
-If you wish to access data from a page (located under the routes folder), you will be able to access the data automatically, as follows:  
+If you wish to access uStore data, you should first decide whether to access it from a page or from a component. 
+ 
+If you wish to access data from a page (located under the **routes** folder), you will be able to access the data automatically, as follows:  
 
 ```javascript 
 const { state: {currentStore, currentUser}} = this.props
 ```
 
-If you wish to access the data from a **component**, you have two options. You can either pass props from the parent component, which may already have the data. However, if the required component is a child component located down the components tree, and you don’t want to pass the data through the entire tree, you can use the **withState** [HOC](https://reactjs.org/docs/higher-order-components.html).
+If you wish to access the data from a **component**, you have two options. You can pass props from the parent component, which may already have the data. However, if the required component is a child component located down the components tree, and you don’t want to pass the data through the entire tree, you can use the **withState** [HOC](https://reactjs.org/docs/higher-order-components.html).
 
 ### Example of state retrieval
 In order to retrieve the state object inside the component:
