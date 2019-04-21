@@ -35,12 +35,12 @@ If you wish to access the data from a **component**, you have two options. You c
 
 ### Example of state retrieval
 In order to retrieve the state object inside the component:
-* If component is [class component ](https://reactjs.org/docs/components-and-props.html) : 
+* If the component is a [class component ](https://reactjs.org/docs/components-and-props.html): 
 ```javascript 
 const {state} = this.props
 ```
 
-* If component is [functional component](https://reactjs.org/docs/components-and-props.html):
+* If thw component is a [functional component](https://reactjs.org/docs/components-and-props.html):
 ```javascript 
 const Price = ({props, state}) => {}
 ```
