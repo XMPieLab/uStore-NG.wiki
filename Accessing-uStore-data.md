@@ -23,9 +23,9 @@ A **page** contains multiple components, and it is the first HTML that is served
 
 The method of data retrieval differs between a page and a component.  
 
-If you wish to access uStore data, you should first decide whether to access it from a page or from a component. 
+If you wish to access uStore data, first decide whether to access it from a page or from a component. 
  
-If you wish to access data from a page (located under the **routes** folder), you will be able to access the data automatically, as follows:  
+If you wish to access data from a page (located under the **routes** folder), you will be able to access it automatically, as follows:  
 
 ```javascript 
 const { state: {currentStore, currentUser}} = this.props
