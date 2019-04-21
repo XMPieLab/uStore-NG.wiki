@@ -1,6 +1,6 @@
-As described in the [uStore library](https://github.com/XMPieLab/uStore-NG/wiki/uStore-library) page, you can manage the **custom state** that will be preserved throughout the application.   
-Through the **custom state** you can save data in one page and use it in another page.   
-You can set/get data from the custom state through the **UStoreProvider** object.
+As mentioned in the [uStore library](https://github.com/XMPieLab/uStore-NG/wiki/uStore-library) page, you can manage the **custom state** that will be preserved throughout the application.   
+
+Using the **custom state** you can save data in one page and use it in another page. You can set/get data from the custom state through the **UStoreProvider** object.
 
 ### Usage 
 To use the custom state, import the **UStoreProvider** object:
