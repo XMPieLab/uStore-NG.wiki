@@ -82,7 +82,7 @@ Now that the "Contact us" page is ready, let’s add a link to it from another p
 1. Open the component or page in the application where you’d like to place the link.
 2. Add a link to the new page as in the following example: 
 
-In **src\components\Layout\Header\index.js**, add a div with a link has immediately after the className=”right-icons” div:
+In **src\components\Layout\Header\index.js**, add a div with a link immediately after the className=”right-icons” div:
 ```javascript
 <div className="right-icons">
   <div style={{marginRight: '20px', width: '90px'}}>
@@ -93,13 +93,13 @@ In **src\components\Layout\Header\index.js**, add a div with a link has immediat
 …
 ```
 
-A Link is a component which is used to redirect to an internal route in the application.  
+A link is a component which is used to redirect to an internal route in the application.  
 It is imported into the theme from the **$routes** path. The following is the import which already exists in the **index.js** component:
 ```javascript
 import {Router, Link} from '$routes'
 ```
 
-The Link component expects the attribute with the value of the URL to the required route.   
+The link component expects the attribute with the value of the URL to the required route.   
 Read more about the Link component in the [next-routes](https://github.com/fridays/next-routes) page.    
 
 The route to a specific page in the application can be automatically generated using the **urlGenerator** uStore service, which is already supplied with the theme. The page name to supply is the compatible name of the page in kebab-case (in this example - contact-us will lead to the page named ContactUs in file ContactUs.js). You can read more about the **urlGenerator** service and its capabilities in [Supplementary services](https://github.com/XMPieLab/uStore-NG/wiki/Supplementary-services) section.
