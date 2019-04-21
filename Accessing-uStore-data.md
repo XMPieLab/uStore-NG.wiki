@@ -17,7 +17,7 @@ You can access all data models in the state by installing and opening the Redux 
 
 ![redux chrome extension](https://user-images.githubusercontent.com/4184783/54881501-5fee0100-4e59-11e9-9f1f-8a2fdd59d889.png)
 
-### Pages vs. Components
+### Pages vs. components
 **Pages** and **components** are the application’s building blocks. 
 A **page** contains multiple components, and it is the first HTML that is served from the server upon the initial load of the application. A **component** is a [React component](https://reactjs.org/docs/react-component.html) that defines UI and logic.   
 
