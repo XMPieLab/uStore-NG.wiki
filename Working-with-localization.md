@@ -1,6 +1,6 @@
 uStore theme is a localized application which supports all cultures that are available for the Storefront. The translation of texts in an NG store are either of dynamic text per store (e.g. category names, products names) or theme static text, which is identical in all themes. All out-of-the-box texts in the system are saved in the DB and retrieved from the server upon loading of the application.   
 
-**Note:** When developing a localized theme, add all the required cultures to a test store in the Back Office, so you can select them in the Storefront and test the translated texts.  
+**Note:** When developing a localized theme, add all the required cultures to a test store in the Backoffice, so you can select them in the Storefront and test the translated texts.  
 
 ### Add theme support for an out-of-the-box culture
 It is possible to add new texts in the theme for newly developed areas. First you need to prepare the infrastructure for translating the text using the existing localization mechanism. After adding the support for text translation, the texts appear with the default “[no localization]” text, which denotes that the translation is not available yet. Once the text is translated and added to the theme, the correct translation appears according to the selected culture.  
