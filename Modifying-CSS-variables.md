@@ -6,7 +6,7 @@ Some variable values are can be modified in the UI of the editor, while others c
 
 When developing a theme, you can change not only the values of the variables but also add variables and modify their name and use.  
 
-**Note**: Changes to the values of the variables cannot be seen in the hybrid pages during development (see Theme technology basics section in [Getting Started](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started)). [Theme technology basics](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#theme-technology-basics))
+**Note**: Changes to the values of the variables cannot be seen in the hybrid pages during development. See [Theme technology basics](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#theme-technology-basics).
 
 ### Modify theme variables
 You can change the default value of a CSS variable, and then preview all places in which the variable is used throughout the application.  
