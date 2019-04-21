@@ -1,6 +1,6 @@
 uStore NG provides an API platform that enables you to access uStore data directly from the uStore server. In addition, uStore library provides easy access, using JavaScript, to the APIs. This capability allows you to manage data and display it in the Storefront.  
  
-### Import:  
+### Import  
 ```javascript
 import {UStoreProvider} from '@ustore/core'
 ```
@@ -11,6 +11,7 @@ const category = UStoreProvider.api.categories.getCategory(categoryID)
 ```
 
 All functions are asynchronous, so you can use the [async/await](https://javascript.info/async-await) practice in order to make the functions synchronous. The `UStoreProvider.api` exposes JavaScript functions that are equivalent to the APIs in the uStore server.  
+
 Get the latest API from **{ustore-server}/uStoreRestAPI**.  
 
 ## Fetch data before page load  
