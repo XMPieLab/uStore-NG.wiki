@@ -16,8 +16,10 @@ Get the latest API from **{ustore-server}/uStoreRestAPI**.
 
 ## Fetch data before page load  
 To load data when the page loads we use **getInitialProps**, which is an async static method.   
-It can asynchronously fetch data from any API (uStore and external APIs), and its returning values will populate the [custom state](https://github.com/XMPieLab/uStore-NG/wiki/Managing-custom-state).  
-You can use **getInitialProps** only for pages that reside in the src/routes folder (not in the components folder).  
+It can asynchronously fetch data from any API (uStore and external APIs), and its returning values will populate the [custom state](https://github.com/XMPieLab/uStore-NG/wiki/Managing-custom-state). 
+ 
+You can use **getInitialProps** only for pages that reside in the **src/routes** folder (not in the **components** folder).  
+
 Let’s look at the category page:  
 ```javascript
 Category.getInitialProps = async (ctx) => {
