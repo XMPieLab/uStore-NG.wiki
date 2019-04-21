@@ -1,5 +1,3 @@
-Coming soon
-
 
 ### Training video 
 
