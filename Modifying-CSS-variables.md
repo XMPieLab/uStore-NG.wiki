@@ -1,7 +1,7 @@
 uStore NG uses [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/var) to control the look of recurring UI elements, such as buttons.  
  
 The Theme Customization editor, which is a WYSIWYG editor, lets you edit the values of the theme variables per store.   
-Some variable values are exposed for modification in the UI of the editor, while others can be modified manually in the **“Variables CSS”** panel of the editor. See [Editing CSS Variables](https://github.com/XMPieLab/uStore-NG/wiki/Editing-CSS-Variables) page for a full list of existing variables in the system.   
+Some variable values are can be modified in the UI of the editor, while others can be modified manually in the **“Variables CSS”** panel of the editor. See [Editing CSS Variables](https://github.com/XMPieLab/uStore-NG/wiki/Editing-CSS-Variables) page for a full list of existing variables in the system.   
 
 When developing a theme, you can change not only the values of the variables but also add variables and modify their name and use.  
 
