@@ -46,6 +46,7 @@ export default ContactUs
 ```
 
 You may have noticed that the code uses the _Layout_ component supplied with the theme, which receives the props of the component, passed using the spread operator. The purpose of the _Layout_ component is to wrap the content of the new page with the _header_ and _footer_ which are used in all other pages of the application. 
+
 All pages in the application receive by default the [state](https://github.com/XMPieLab/uStore-NG/wiki/Accessing-uStore-data) object in the form of the props supplied to the page component. The props from the state should be passed to the _Layout_ component in full in order to be able to load data, such as store categories displayed in the header.
  
 3. Create a new file in the **src/routes** folder and name it **ContactUs.scss** 
