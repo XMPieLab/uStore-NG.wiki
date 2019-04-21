@@ -41,9 +41,8 @@ Category.getInitialProps = async (ctx) => {
 ```
 
 You can see that the **getInitialProps** function gets data from the API (or from an external server) and returns an object. This object is populated to the [custom state](https://github.com/XMPieLab/uStore-NG/wiki/Managing-custom-state).   
- 
 
-### The custom state will now look as follows (can have additional data):
+The custom state will now look as follows (can have additional data):
 ```javascript
 customState={
    categoryFeaturedProducts:'...',
