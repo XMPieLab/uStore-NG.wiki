@@ -1,4 +1,4 @@
-uStore NG provides an API platform that enables you to access uStore data directly from the uStore server. In addition, one of uStore’s library capabilities is enabling easy access, using JavaScript, to the APIs. This capability allows you to manage data and display it in the storefront.  
+uStore NG provides an API platform that enables you to access uStore data directly from the uStore server. In addition, uStore library provides easy access, using JavaScript, to the APIs. This capability allows you to manage data and display it in the Storefront.  
  
 ### Import:  
 ```javascript
