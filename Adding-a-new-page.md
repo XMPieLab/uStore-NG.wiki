@@ -112,7 +112,10 @@ Click the link to redirect the application to the route given in the link tag ab
 
 ### Training video 
 
-For a detailed example, watch the [XMPie's campus](http://campus.xmpie.com) and watch the **'Adding additional pages'** video on the [uStore NG Themes](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) video s(under **uStore NG Themes**) on the XMPie Campus.
+For a detailed example, watch the [Adding additional pages](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) video (under **uStore NG Themes**) on the XMPie Campus.
+
+
+[XMPie's campus](http://campus.xmpie.com) and watch the **'Adding additional pages'** video on the [uStore NG Themes](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) video s(under **uStore NG Themes**) on the XMPie Campus.
 
 
 For a detailed example, watch the [Adding HTML content to a Theme page](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) video (under **uStore NG Themes**) on the XMPie Campus.
