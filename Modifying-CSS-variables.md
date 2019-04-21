@@ -22,7 +22,8 @@ The new value now becomes the default one and will affect all areas in the appli
 **Note:** Do not change the name of an existing variable. If needed, add a new variable.  
 
 ### Add a new theme variable
-You can add new variables to the system, whose values can be modified manually in the **“Variables CSS”** panel of the Theme Customization editor per store.
+You can add new variables to the system, whose values can be manually modified, per store, in the **“Variables CSS”** panel of the Theme Customization editor.
+
 Open the **src/styles/variables.scss** file and add the new variable name with its value. For example, to set the color of all titles in the application to navy using a variable, add a new variable named text-color-title:    
 
 ``` --text-color-title: navy; ```  
