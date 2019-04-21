@@ -11,7 +11,7 @@ When developing a theme, you can change not only the values of the variables but
 ### Modify theme variables
 You can change the default value of a CSS variable, and then preview all places in which the variable is used throughout the application.  
 
-If the variable is exposed for modification in the UI of the Theme Customization editor, upon publishing the theme and assigning it to a store the new value becomes the default one in the editor. You can change the value per store.  
+If the variable can be modified in the UI of the Theme Customization editor, then upon publishing the theme and assigning it to a store the new value becomes the default one in the editor. You can change the value per store.  
  
 The **src/styles/variables.scss** file contains all existing variables in the system, and their default values. Search for the required variable and change its value. For example, change the color of the primary button to red as follows:  
 
