@@ -23,6 +23,6 @@ In order for Webpack to load the image correctly, the image source is added with
 }
 ```  
 
-If you now check the **ContactUs **page in the browser, you will see that the image has been added to the page. The displayed image is **banner_image.png** which comes with the theme, however you can place any other image in the assets folder and reference it in the src attribute.  
+If you now check the **ContactUs** page in your browser, you will see that the image has been added to the page. The displayed image is **banner_image.png**, which comes with the theme, however you can place any other image in the assets folder and reference it in the src attribute.  
 
 **Note:** The logo image is part of the theme, but because it’s a common asset for both the React pages and the legacy login page, it is not recommended to change it during theme development. Instead, change the logo per store in the Theme Customization editor in the Backoffice. If you change the theme’s default logo, make sure to keep the original name and format - logo.png.
