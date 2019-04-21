@@ -100,7 +100,7 @@ import {Router, Link} from '$routes'
 ```
 
 The link component expects the attribute with the value of the URL to the required route.   
-Read more about the Link component in the [next-routes](https://github.com/fridays/next-routes) page.    
+Read more about the link component in the [next-routes](https://github.com/fridays/next-routes) page.    
 
 The route to a specific page in the application can be automatically generated using the **urlGenerator** uStore service, which is already supplied with the theme. The page name to supply is the compatible name of the page in kebab-case (in this example - contact-us will lead to the page named ContactUs in file ContactUs.js). You can read more about the **urlGenerator** service and its capabilities in [Supplementary services](https://github.com/XMPieLab/uStore-NG/wiki/Supplementary-services) section.
 
