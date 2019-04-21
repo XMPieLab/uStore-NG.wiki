@@ -9,7 +9,7 @@ Import the (@ustore/core) library and the **UStoreProvider** object as follows:
 
 `import {UStoreProvider} from '@ustore/core'`
 
-### Example usage
+### Usage example
 The following is an example of accessing the REST API and getting a category model from the server:  
 
 `UStoreProvider.api.categories.getCategory(categoryID)`    
