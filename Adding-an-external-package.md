@@ -1,4 +1,4 @@
-Adding an external package or library is done similarly to adding a package to any other React project. An external package/library can be, for example, one of the following: 
+Adding an external package or library is similar to adding a package to any other React project. An external package/library can be, for example, one of the following: 
 
 * React compliant library or framework
 * JavaScript code wrapped with React
