@@ -1,4 +1,4 @@
-As part of your theme development process, and in order to make development easier, you are given access to services that provided by uStore.  
+As part of your theme development process, and in order to make development easier, you are given access to services provided by uStore.  
 
 All services are located under the **ustore-internal** folder. You should not make any changes to the content of this folder. Make sure to use the service without touching the code.
 
