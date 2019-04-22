@@ -1,4 +1,4 @@
-uStore themes can be localized to support all cultures that are available for the Storefront. The translation of texts in an NG store are either of dynamic text per store (e.g. category names, products names) or theme static text, which is identical in all themes. All out-of-the-box texts in the system are saved in the DB and retrieved from the server upon loading of the application.   
+uStore themes can be localized to support all cultures that are available for the Storefront. The translation of texts in an NG store is either of dynamic text per store (e.g. category names, products names) or theme static text, which is identical in all themes. All out-of-the-box texts in the system are saved in the DB and retrieved from the server upon loading of the application.   
 
 **Note:** When developing a localized theme, add all the required cultures to a test store in the Backoffice, so you can select them in the Storefront and test the translated texts.  
 
