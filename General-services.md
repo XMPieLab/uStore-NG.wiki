@@ -7,7 +7,7 @@ All services are located under the **ustore-internal** folder. You should not ma
 *   languageCode – Language code as shown in the URL (i.e. en-US).    
 *   storeFriendlyID – Friendly ID of the current store.    
 *   storeID – GUID of the current store.  
-*   page – The current displayed page, i.e Home, Category, Cart.  
+*   page – Currently displayed page, i.e Home, Category, Cart.  
 *   classicUrl – URL of uStore legacy store.  
 *   securityToken - Token used for the API calls.  
 
