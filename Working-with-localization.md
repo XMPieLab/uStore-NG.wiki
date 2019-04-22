@@ -6,7 +6,7 @@ uStore themes can be localized to support all cultures that are available for th
 It is possible to add text to the theme for newly developed areas. First you need to prepare the infrastructure for translating the text using the existing localization mechanism. After adding the support for text translation, the text appears with the default “[no localization]”, which denotes that the translation is not available yet. Once the text is translated and added to the theme, the correct translation appears according to the selected culture.  
 
 Let’s look at this process using an example from the **ContactUs** page we’ve [previously added](https://github.com/XMPieLab/uStore-NG/wiki/Adding-a-new-page).
-1. Open the src\components\Layout\Header\index.js file and locate the link you’ve already added (Contact Us). 
+1. Open the **src\components\Layout\Header\index.js** file and locate the link you’ve already added (Contact Us). 
 2. Change the Contact Us text to:
 
 ```javascript
