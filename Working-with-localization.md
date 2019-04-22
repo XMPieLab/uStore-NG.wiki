@@ -28,31 +28,32 @@ We’ve used the internal function **t()**, which gets as a parameter the locali
     "Header.Contact_us":"Contact Us en-US"
 }`
 
-The localization file is constructed from a json object that has key-value pairs - a localization key and its translation. Repeat this for every localization file in each culture that the theme should support.  
+The localization file is constructed of a json object that has key-value pairs - a localization key and its translation. Repeat this for every localization file in each culture that you wish the theme to support.  
 
-**NOTE**: The localization key can hold any text legal in json, it is recommended to keep the notation of the prefix Page/Component name, then a dot and a unique identifier for the text.
+**NOTE**: The localization key can hold any text which is legal in json. It is recommended to keep the notation of the prefix Page/Component name, followed by a dot and a unique identifier for the text.
 
-5. Check in the browser that the text has changed to “Contact Us en-US”. 
+5. Check in your browser that the text has changed to “Contact Us en-US”. 
+
 Before publishing the theme, don’t forget that the correct translation should be supplied as the value of the key in this json object, and should be filled for all cultures relevant for this theme in the appropriate localization files. The localization files should be part of the theme so they can be published with the theme package.
 
-### Add theme support for a custom culture
-In case a theme should support a culture which is not one of uStore’s out-of-the-box cultures, it is possible to add the culture to the theme and then add customized localization keys and texts to the newly developed areas of the application.  
+### Add theme support to a custom culture
+In case a theme should support a culture which is not one of uStore’s out-of-the-box cultures, it is possible to add the culture to the theme and then add customized localization keys and text to the newly developed areas of the application.  
 
-If there are no new texts, there is no need to add the culture to the theme at all, since the store administrator can add the translated texts to existing localization keys from the Back Office. The localization infrastructure of the theme then takes care of fetching the translations from the DB.  
+If there is no new text, there is no need to add the culture to the theme, since the store administrator can add the translated text to existing localization keys from the Backoffice. The localization infrastructure of the theme then takes care of fetching the translations from the DB.  
 
-When adding a new culture to a theme, you must make sure that the required culture is defined in the Back Office and assigned to the store.    
+When adding a new culture to a theme, you must make sure that the required culture is defined in the Backoffice and assigned to the store.    
 
 If the culture is not defined for the store, follow these steps:
-1.	In uStore Back Office go to **Presets > Localizations**, click **New** and add the required culture. For example Bulgarian-Bulgaria. 
-2.	In the **Cultures Sections** window, click **Resources** and click **Save** and **Back**. (You can also reach this window by clicking the **Translate** icon in the **Localization – Culture List** window.)
-3.	Open your test store and then go to **Store Setup > Appearance** tab and add the culture.
+1.	In uStore Backoffice go to **Presets > Localizations**, click **New** and add the required culture. For example Bulgarian-Bulgaria. 
+2.	In the **Cultures Sections** window, click **Resources > Save** and then **Back**. (You can also reach this window by clicking the **Translate** icon in the **Localization – Culture List** window.)
+3.	Open your test store and go to **Store Setup > Appearance** tab and add the culture.
 4.	Click **Save** and **Place Online**.  
 
-Now the culture is available in the store. When previewing the store (from the Back Office or in a development environment), you will see that the culture has been added to the Culture drop-down list located in the store’s header, and is available for selection. If you select the culture, you can see that the static text which has no translation shows the default `“[no localization]”` text.  
+Now the culture is available in the store. When previewing the store (from the Backoffice or in a development environment), you will see that the culture has been added to the Culture dropdown list located in the store’s header, and is available for selection. If you select the culture, you can see that the static text which has no translation shows the default `“[no localization]”` text.  
 
 Add the culture to the theme: 
-1.	Open the **src\components\Layout\Header\index.js** file and locate the link you’ve already added (CONTACT US). 
-2.	Change the `CONTACT US` text to:
+1.	Open the **src\components\Layout\Header\index.js** file and locate the link you’ve already added (Contact Us). 
+2.	Change the `Contact Us` text to:
 ```javascript
 <div className="right-icons">
   <div style={{marginRight: '20px', width: '90px'}}>
@@ -64,7 +65,7 @@ Add the culture to the theme:
 ```
 We’ve used the internal function `t()`, which gets as a parameter the localization key for the requested string to translate.
 
-3.	Create a json file under **src\localizations**, similar to the other culture files. The name of the file should be the culture code of this culture that can be found in the **Presets > Localization** window in the backoffice. In this example the file name should be **bg-BG.json**. Place the following lines in the file and save it:
+3.	Create a json file under **src\localizations**, similar to the other culture files. The name of the file should be the culture code of this culture that can be found in the **Presets > Localization** window in the Backoffice. In this example the file name should be **bg-BG.json**. Place the following lines in the file and save it:
 
 `{
     "Header.Contact_us":"Contact Us bg-BG"
