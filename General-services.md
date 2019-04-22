@@ -24,7 +24,7 @@ For example:
 <Link to={urlGenerator.get({page:'category', id:12})}>	
 ```
 	
-The **'get'** function of this service can receive two parameters: **'page'** (mandatory) and **'id'** (optional). The page parameter is the page name. The page name must be in kebab-case (i.e. _products-list_), as opposed to the page’s name in the routes folder, which uses Pascal case (i.e. _ProductsList_).  
+The **get** function of this service can receive two parameters: **'page'** (mandatory) and **'id'** (optional). The page parameter is the page name. The page name must be in kebab-case (i.e. _products-list_), as opposed to the page’s name in the routes folder, which uses Pascal case (i.e. _ProductsList_).  
 
 The second parameter is the id of the page, and in this example it’s the category id.   
 If you wish to get the id of the current page, do so by using the themeContext service:  
