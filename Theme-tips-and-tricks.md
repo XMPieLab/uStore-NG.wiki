@@ -1,5 +1,5 @@
 ## Making sure the data in the Redux state is ready  
-Upon the first loading of the application the population of the Redux state happens a-synchronously, so occasionally when accessing data from the state or the custom state, the data is not available yet, and the component rendering may fail. Note that while developing the theme it can work properly; however, when publishing the theme it may fail on the production environment. Therefore, it is important to write safer code and make sure the data already exists in the state and is ready for use.   
+Upon the first loading of the application, the population of the Redux state takes place a-synchronously. As a result, when accessing data from the state or the custom state, the data may not yet be available, thus component rendering may fail. Note that while developing the theme it can work properly; however, when publishing the theme it may fail on the production environment. Therefore, it is important to write safer code and make sure the data already exists in the state and is ready for use.   
 
 For example, if adding a welcome message with the name of the current user, you can add the following code to the Homepage:
 ```javascript
