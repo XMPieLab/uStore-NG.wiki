@@ -22,7 +22,7 @@ Let’s look at this process using an example from the **ContactUs** page we’v
 We’ve used the internal function **t()**, which gets as a parameter the localization key for the string to be translated.  
 
 3. Check in your browser that this text (in the English culture) has changed to `“[no localization]”`.  
-4. Open the **src\localizations\en-US.json** file (this is the localization file for en-US) and add in the curly brackets the following line:
+4. Open the **src\localizations\en-US.json** file (the localization file for en-US) and add in the curly brackets the following line:
 
 `{
     "Header.Contact_us":"Contact Us en-US"
