@@ -1,7 +1,7 @@
 ## Making sure the data in the Redux state is ready  
 Upon the first loading of the application, the population of the Redux state takes place a-synchronously. As a result, when accessing data from the state or the custom state, the data may not yet be available, thus component rendering may fail. Note that while developing the theme it can work properly; however, when publishing the theme it may fail on the production environment. Therefore, it is important to write safer code and make sure the data already exists in the state and is ready for use.   
 
-For example, if adding a welcome message with the name of the current user, you can add the following code to the Homepage:
+For example, if you add a welcome message with the name of the current user, you can add the following code to the homepage:
 ```javascript
 …
 return (
@@ -12,11 +12,11 @@ return (
         <div className="promotion-wrapper">
 …
 ```
-Notice that existence of the currentUser in the state is being verified before accessing it’s FirstName property.  
+Notice that the existence of the currentUser in the state is verified before accessing it’s FirstName property.  
 
-## Adding a link using Link component
+## Adding a link using the link component
 
-When adding a link in the code that directs to an internal page in the theme (for example when clicking a button or a link), the link should be added using the Link component from [next-routes library](https://github.com/fridays/next-routes). The Link component is imported into the theme using the alias name $routes:
+When adding a link in the code that directs to an internal page in the theme (for example when clicking a button or a link), the link should be added using the link component from [next-routes library](https://github.com/fridays/next-routes). The Link component is imported into the theme using the alias name **$routes**:
 
 ```javascript
 import {Link} from '$routes'
@@ -32,7 +32,7 @@ It can then be used in the code as follows:
 
 For a detailed example, see "Adding a link to the new page" in [Adding a new page](https://github.com/XMPieLab/uStore-NG/wiki/Adding-a-new-page).
 
-Use the Link component to wrap a regular anchor tag, along with the urlGenerator service that supplies the route to direct to, as described in [General services](https://github.com/XMPieLab/uStore-NG/wiki/General-services). The reason for using the Link component is to enable the next Router to handle the URL in the theme application in all environments. If directing to an external site, a regular anchor tag with href can be used.
+Use the link component to wrap a regular anchor tag, along with the urlGenerator service that supplies the route to direct to, as described in [General services](https://github.com/XMPieLab/uStore-NG/wiki/General-services). The reason for using the Link component is to enable the next Router to handle the URL in the theme application in all environments. If directing to an external site, a regular anchor tag with href can be used.
 
 ## Using urlGenerator in a component
 The urlGenerator service helps to construct the internal application URL for the requested page. This service accesses the Redux state in order to know the current culture of the application. Therefore, if you add a code that requires using the urlGenerator, always place this code inside the component code and not outside, so that the data in the state will be available for the urlGenerator when needed.
