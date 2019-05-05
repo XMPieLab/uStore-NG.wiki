@@ -45,7 +45,7 @@ Note that this technology can be used in stores built in version 10.0 and above.
 
    `devMode` – Denotes that the environment is set to development.
 
-   `devthemename` – The name of the theme that was originally downloaded (the value is case-sensitive so look for the value in the config.json).
+   `devthemename` – The name of the theme that was originally downloaded (the value is case-sensitive so look for the value in the config.json file under "name" key).
 
    **NOTE**: These parameters should always be present in the URL before logging into the store, in order to have a working development environment. Add them again if you are redirected to the login page during theme development as they will be removed from the URL.
 
