@@ -16,4 +16,4 @@ changes are made in <files>
 
 **This theme is compatible with uStore version:** 10.0
 
-**Download the full theme here:** [themeDevWebinar.zip](https://github.com/XMPieLab/uStore-NG/blob/master/CommunityThemes/themeDevWebinar.zip)
+**Download the full theme here:** [themeDevWebinar.zip](https://github.com/XMPieLab/uStore-NG/raw/master/CommunityThemes/themeDevWebinar.zip)
