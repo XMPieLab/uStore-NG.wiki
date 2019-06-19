@@ -31,5 +31,5 @@
 **[[Adding an external package]]**  
 **[[Theme tips and tricks]]**
 
-### Community Themes and Snippets
+### Themes and Snippets
 **[[Overview]]**
