@@ -32,4 +32,4 @@
 **[[Theme tips and tricks]]**
 
 ### Themes and Snippets
-**[Overview](Themes and Snippets Overview)**
+**[Overview](https://github.com/XMPieLab/uStore-NG/wiki/Themes-and-Snippets-Overview)**
