@@ -30,3 +30,5 @@
 **[[General services]]**  
 **[[Adding an external package]]**  
 **[[Theme tips and tricks]]**
+
+### Community Themes and Snippets
