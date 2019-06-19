@@ -11,7 +11,7 @@ This is the Banco De Euro theme as was shown on the [uStore NG Theme Development
 
 3. Adding carousel downloaded from the internet and replace the promotion area
 
-3. Display certain banners according to data from the server
+3. Display certain banners according to user group the user is connect to. Using dynamic data from the server
 
 4. Adding html to the footer
 
