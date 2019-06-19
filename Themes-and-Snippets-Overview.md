@@ -1,7 +1,7 @@
 Welcome to the community repository of uStore NG themes and snippets.  
 In this repository you'll find full themes with UX and UI changes, as well as snippets and code samples that will demonstrate how to customize a theme.
 
-## list of themes and snippets
+## List of themes and snippets
 1. [Banco De Euro theme](https://github.com/XMPieLab/uStore-NG/wiki/Banco-De-Euro-Theme)
 <br>
   
