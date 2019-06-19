@@ -17,6 +17,6 @@ This is the Banco De Euro theme as was shown on the [uStore NG Theme Development
 
 4. Adding a new Policy page and linking to it from the footer
 
-**This theme is compatible with uStore version:** 10.0+
+**This theme is compatible with uStore version:** 10.0
 
 **Download the full theme here:** [BancoDeEuroTheme.zip](https://github.com/XMPieLab/uStore-NG/files/3306147/BancoDeEuroTheme.zip)
