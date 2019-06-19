@@ -1,6 +1,14 @@
-welcome
+Welcome to the community repository of uStore NG themes and snippets.  
+In this repository you'll find full themes with UX and UI changes, as well as snippets and code samples that will demonstrate how to customize a theme.
 
-list of themes and snippets:
+## list of themes and snippets
 1. [Banco De Euro theme](https://github.com/XMPieLab/uStore-NG/wiki/Banco-De-Euro-Theme)
-
-disclaimer
+<br>
+  
+## Disclaimer
+Note that this repository of themes and snippets is provided by XMPie users and customers. While some XMPie employees may contribute to this repository, it should be noted that:
+* The code samples are not officially written, provided, tested, or supported by XMPie
+* The views and comments expressed are those of the author and not XMPie.
+* The examples are provided "as is" without warranty of any kind, either express or implied. Every care has been taken to test the code samples, however there may be technical inaccuracies or typographical errors. The author assumes no responsibility for errors or omissions. Nor is any liability assumed for damages resulting from the use of the information contained herein.
+* You should first test code samples on a test store or development server before using the code on your production server(s).
+* You should understand what the code is doing so that you can adjust it for your environment and maintain it as new XMPie product versions are released.
