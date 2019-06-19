@@ -32,4 +32,4 @@
 **[[Theme tips and tricks]]**
 
 ### Themes and Snippets
-**[[Overview]]**
+**[Overview](Themes and Snippets Overview)**
