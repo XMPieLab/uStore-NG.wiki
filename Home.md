@@ -10,3 +10,7 @@ Read more in [[Theme development overview]]
 
 ## Training Videos
 For a video tutorial of theme customization and development, watch the [uStore NG Themes](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) video series on the XMPie Campus.
+
+## Sample themes and snippets
+The quickest way to start is to take a look at what other did and learn for existing code samples.  
+For that we have the [Themes and Snippets Repository](https://github.com/XMPieLab/uStore-NG/wiki/Themes-and-Snippets-Overview).
