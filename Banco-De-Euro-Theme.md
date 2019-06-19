@@ -6,13 +6,16 @@ This is the Banco De Euro theme as was shown on the [uStore NG Theme Development
   
 **Content:**
 1. **Images added to the homepage**  
-changes are made in <files>
-2. **Link to category page**  
-changes are made in <files>
-3. **Links added to the footer**  
-changes are made in <files>
-4. **A new Policy page and linking to it**  
-changes are made in <files>
+
+2. **Route to category page on pressing on one of the added images above**  
+
+3. **Adding carousel downloaded from the internet and replace the promotion area**
+
+3. **Display certain banners according to data from the server**  
+
+4. **Adding html to the footer**
+
+4. **Adding a new Policy page and linking to it from the footer** 
 
 **This theme is compatible with uStore version:** 10.0+
 
