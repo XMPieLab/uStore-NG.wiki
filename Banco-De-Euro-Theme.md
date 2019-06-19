@@ -16,4 +16,4 @@ changes are made in <files>
 
 **This theme is compatible with uStore version:** 10.0
 
-**Download the full theme here:** [themeDevWebinar.zip](https://github.com/XMPieLab/uStore-NG/files/3306147/BancoDeEuroTheme.zip)
+**Download the full theme here:** [BancoDeEuroTheme.zip](https://github.com/XMPieLab/uStore-NG/files/3306147/BancoDeEuroTheme.zip)
