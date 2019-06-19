@@ -32,5 +32,4 @@
 **[[Theme tips and tricks]]**
 
 ### Themes and Snippets
-**[Overview](https://github.com/XMPieLab/uStore-NG/wiki/Themes-and-Snippets-Overview)**  
-**[[Banco De Euro Theme]]**
+**[Start here](https://github.com/XMPieLab/uStore-NG/wiki/Themes-and-Snippets-Overview)**
