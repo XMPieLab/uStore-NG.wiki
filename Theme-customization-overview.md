@@ -30,7 +30,7 @@ Simply add the CSS classes you need in the "Custom CSS" panel of the editor.
 
 ## CSS precedence
 You've probably noticed that there are several levels of theme customization. In other words, multiple CSS rules can target the same HTML elements, and those CSS rules set some of the same CSS properties. So which CSS rules take precedence?
-The following is the CSS precedence. The higher level overrides the lower levels:
+The following is the CSS precedence. The higher level (1 is the highest) overrides the lower levels:
 1. Custom CSS
 2. Variables CSS
 3. Changes via the theme editor's dials and controls
