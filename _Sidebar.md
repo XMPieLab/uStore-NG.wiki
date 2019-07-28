@@ -11,7 +11,6 @@
 **[[Getting started]]**   
 **[[Theme file structure]]**  
 **[[Publishing the theme]]**
-**[[Upgrading a Custom Theme]]**
 
 ### Editing static content
 **[[Editing HTML content]]**   
