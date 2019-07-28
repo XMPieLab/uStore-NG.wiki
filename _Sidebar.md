@@ -11,6 +11,7 @@
 **[[Getting started]]**   
 **[[Theme file structure]]**  
 **[[Publishing the theme]]**
+
 **[Upgrading a Custom Theme](https://github.com/XMPieLab/uStore-NG/wiki/Upgrading-a-Custom-Theme)**
 
 ### Editing static content
