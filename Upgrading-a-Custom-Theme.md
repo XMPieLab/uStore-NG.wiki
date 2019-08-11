@@ -1,6 +1,6 @@
-When upgrading your uStore server to a new version, you can still use your own custom theme in your live stores, because the new uStore versions are backwards compatible. 
-However, if you’d like to enjoy the latest version’s features, enhancements and bug fixes, it is advisable to upgrade your own custom theme to the latest version of uStore.
-There are two optional ways in order to achieve the upgrade, that should be performed after the uStore server was upgraded to the latest version. First you should Download the out of the box theme from the uStore server as described in Getting started-> Setting up the environment section (add link), extract it to a folder named themeName_latest.
+When upgrading your uStore server to a new version, you can continue using your custom themes in your live stores since the new uStore versions are backward compatible. 
+However, if you’d like to benefit from the version's latest features, enhancements and bug fixes, it is advisable to upgrade your custom themes to uStore's latest version.
+There are two optional ways in order to achieve the upgrade, that should be performed after the uStore server was upgraded to the latest version. First you should Download the out-of-the-box theme from the uStore server as described in Getting started-> Setting up the environment section (add link), extract it to a folder named themeName_latest.
 Now you can choose from either:
 1.	Update the latest version theme with the changes from your custom theme and create a new theme suitable for the latest version.
 
