@@ -3,7 +3,7 @@ However, if you’d like to benefit from the version's latest features, enhancem
 
 
 The upgrade should be performed after the uStore server has been upgraded to the latest version. 
-First, download the out-of-the-box theme from the uStore server, as described in [Getting Started > Setting up the environment](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#setting-up-the-environment), and extract it to a folder named themeName_latest.
+First, download the out-of-the-box theme from the uStore server, as described in [Getting Started > Setting up the environment](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#setting-up-the-environment), and extract it to a folder named **themeName_latest**.
 Then, choose one of the following options:
 1.	Update the latest version theme with the changes from your custom theme and create a new theme suitable for the latest version.
 
