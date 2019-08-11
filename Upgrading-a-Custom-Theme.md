@@ -1,4 +1,4 @@
-When upgrading your uStore server to a new version, you can continue using your custom themes in your live stores since the new uStore versions are backward compatible. 
+When upgrading the uStore server to a new version, you can continue using your custom themes in your live stores since the new uStore versions are backward compatible. 
 However, if you’d like to benefit from the version's latest features, enhancements and bug fixes, it is advisable to upgrade your custom themes to uStore's latest version.
 
 
