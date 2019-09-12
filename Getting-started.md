@@ -37,13 +37,13 @@ Note that this technology can be used in stores built in version 10.0 and above.
 
 6. Open a browser and in the address line type the following URL: 
 
-   `http://localhost:5000/ustore?storeid=<storeID>&devMode=true&devthemename=<themeName>`
+   `http://localhost:5000/ustore?storeid=<storeID>&devmode=true&devthemename=<themeName>`
 
    where the parameters are: 
 
    `storeID` – The ID of your test store. The store ID can be found in the store list in uStore Back Office.
 
-   `devMode` – Denotes that the environment is set to development.
+   `devmode` – Denotes that the environment is set to development.
 
    `devthemename` – The name of the theme that was originally downloaded (the value is case-sensitive so look for the value in the config.json file under "name" key).
 
