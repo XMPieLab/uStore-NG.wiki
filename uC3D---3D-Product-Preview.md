@@ -40,6 +40,20 @@ JSON is a format similar to XML. In uC3D it tells uStore how to render the 3D mo
     "addSurroundingLights": false
 }
 ```
+**materialName** - A name of a material of the 3D model you want to control. "default" denotes the first material found in the model. The name is case sensitive.   
+**mapFileIndex** - The position of the page that is composed by InDesign/XLIM that contains the design to be used for the material. 1 denotes the first page.  
+**<advancedMaps>** - more pages in InDesign/XLIM that can control a lot of aspects dynamically. See below.  
+**default3dCharacteristics** - the default material characteristics to load for this material, denoted by the name of the record in Presets > Global Configuration > 3D Characteristics table. These characteristics are applied first, and then may be overridden by other configurations.  
+**materialSelection** - names of Dials that can affect the characteristics of the material. The selected value of such dial is then searched as the name in Presets > Global Configuration > 3D Characteristics table, and the corresponding properties are applied on the model.  
+**<staticAttributes>** - attributes that affect the characteristics of the material statically (as opposed to dynamically from InDesign/XLIM)  
+**runAnimation** - if the 3D model contains an animation (like folding and unfolding), should uStore play this animation. Gets true or false.  
+**sceneBackground** - background color behind the 3D model in hex color code.  
+**tilt** - tilting the model around the x,y or z axis. Useful when the model is "lying down".   
+**rotationSpeed** - The speed of the rotation around the Z axis. 0 denotes no rotation. accepted values are integers between 1 to 6 which represent slow to fast speeds.  
+**lightingColor** - The color of the ambient light in hex color code.  
+**lightingBrightness** - the brightness of the ambient light. Accepted values are decimals between 0 for dim to 2 for bright light.  
+**addSurroundingLights** - add spot lights around the 3D model. true or false.  
+
 
 **advancedMaps**:  
 ```
