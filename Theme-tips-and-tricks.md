@@ -94,4 +94,4 @@ function IndexPage() {
 
 export default IndexPage
 ```
-For more information regarding Head component, read the following [documentation](https://github.com/zeit/next.js/#populating-head).  
+For more information regarding the **Head** component, read the following [documentation](https://github.com/zeit/next.js/#populating-head).  
