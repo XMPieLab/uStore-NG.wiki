@@ -74,3 +74,25 @@ return (
 If the user’s first name is too long, it will truncate:
 
 ![Line ellipsis in user first name](https://user-images.githubusercontent.com/7942533/55061666-f6e6d300-507c-11e9-9583-b2894c256e59.png)
+
+## Populating `<head>`
+If you want to populate the head tag, use the 'next/head' and do the following: 
+```javascript
+…
+import Head from 'next/head'
+
+function IndexPage() {
+  return (
+    <div>
+      <Head>
+        <title>My page title</title>
+        <meta name="viewport" content="initial-scale=1.0, width=device-width" />
+      </Head>
+      <p>Hello world!</p>
+    </div>
+  )
+}
+
+export default IndexPage
+…
+```
