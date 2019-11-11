@@ -159,3 +159,6 @@ Sets the encoding used to map the environment to the 3D model. Accepted values a
 3201 = RGBADepthPacking
 ```
 3001 (sRGBEncoding) is the default encoding.
+
+# Tutorial videos and samples
+Several tutorial videos with resource files to download and try are available for registered XMPie customers at [campus.xmpie.com](http://campus.xmpie.com/s/3d)
