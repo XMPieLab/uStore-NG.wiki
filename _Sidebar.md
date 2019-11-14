@@ -36,4 +36,4 @@
 **[Start here](https://github.com/XMPieLab/uStore-NG/wiki/Themes-and-Snippets-Overview)**
 
 ### 3D Visualization
-**[3D Product Configuration]https://github.com/XMPieLab/uStore-NG/wiki/uC3D-%E2%80%90-3D-Product-Preview**
+**[3D Product Configuration](https://github.com/XMPieLab/uStore-NG/wiki/uC3D-%E2%80%90-3D-Product-Preview)**
