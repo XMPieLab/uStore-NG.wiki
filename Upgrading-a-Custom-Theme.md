@@ -19,7 +19,6 @@ After upgrading your custom theme to version 12.1, you should install nodeJS ver
 
 nodeJS installation can be downloaded from the [nodeJS website](https://nodejs.org/).
 
- 
- 
 
+ 
 After all changes are updated in the theme, check the updated theme in your development environment. Open the updated theme folder in an IDE and continue as described in [Getting Started > Setting up the environment](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#setting-up-the-environment).
