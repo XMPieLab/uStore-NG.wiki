@@ -12,7 +12,7 @@ Notes:
 * If you detect changes in the package.json file, copy them as well and then run npm install on the theme project, as described in [Getting Started > Setting up the environment](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#setting-up-the-environment).
 * The config.json file of the upgraded theme includes the theme version. Changes in the config.json file must be copied to the custom theme as well. 
 
-## When upgrading to uStore 12.1 
+### When upgrading to uStore 12.1 
 
 After upgrading your custom theme to version 12.1, you should install nodeJS version 12. Without nodeJS upgrade, the theme will not start, and an error message will be displayed explaining the nodeJS version mismatch.  
 (uStore versions 10.0 to 12.0 are compatible with nodeJS 10, however version 12.1 onward requires nodeJS version 12 and above.)  
