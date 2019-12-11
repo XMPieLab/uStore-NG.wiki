@@ -19,6 +19,7 @@ After upgrading your custom theme to version 12.1, you should install nodeJS ver
 
 nodeJS installation can be downloaded from the [nodeJS website](https://nodejs.org/).
 
+After installing nodeJS, you may need to rebuild your node-sass package. You can do this by running 'npm rebuild node-sass'.
 ### 
 ### 
 ### 
