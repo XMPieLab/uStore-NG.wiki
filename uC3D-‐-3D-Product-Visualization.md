@@ -1,5 +1,5 @@
 # What is uC3D?
-uC3D (stands for "You See 3D", duh) is a technology that renders variable data print ready designs on top of 3D models.  
+uC3D (stands for "You See 3D") is a technology that renders variable data print ready designs on top of 3D models.  
 It allows you to present the finished product to your customer as it would look in real life.  
 
 # Where do I start?  
