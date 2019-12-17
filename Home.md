@@ -1,4 +1,4 @@
-# uStore NG  Theme customization & Development 
+# uStore NG  Theme customization & development 
 
 uStore NG is a new platform and technology for Web-to-Print, embedded in XMPie uStore v10 or higher.  
 
