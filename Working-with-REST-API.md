@@ -1,4 +1,6 @@
 uStore NG provides an API platform that enables you to access uStore data directly from the uStore server. In addition, uStore library provides easy access, using JavaScript, to the APIs. This capability allows you to manage data and display it in the Storefront.  
+
+To get to the API documentation go to http://<uStoreServer>/ustorerestapi
  
 ### Import  
 ```javascript
