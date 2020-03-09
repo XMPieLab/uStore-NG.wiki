@@ -70,6 +70,7 @@ A few variables control the color of texts. They vary from darker tones to light
 --text-size-fineprint – The size of small text
 
 **More variables**  
+--favicon-url (v12.2 and up) - Sets the favicon (the icon that is displayed on the browser's tab and bookmark). Upload a png image (32px X 32px is recommended) via the theme editor's assets tab and point to it, e.g. --favicon-url:"assets/icon.png"  
 --category-image-height – The height of the div containing the category image  
 --form-input-border-radius – The corner radius of form input controls, e.g. textbox, dropdown  
 --table-scrollbar-color  
