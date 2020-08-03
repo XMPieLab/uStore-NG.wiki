@@ -47,6 +47,11 @@ Image boxes are the boxes that contain product images.
 --image-box-border-color – The border color of an image box  
 --image-box-padding – The padding of the div which contains the image  
 
+**Product image variables**
+These variables affect the image of a static product (in the future more products).  
+--image-border-width - the width of the border around the image. e.g. 1px
+--image-border-color - the color of the border around the image. e.g. #d6d6d6
+
 **Text variables**  
 A few variables control the color of texts. They vary from darker tones to lighter ones.  
 --text-color-heading - The color of text in headings (e.g. H1, H2) in the body of the site (not in the header)  
