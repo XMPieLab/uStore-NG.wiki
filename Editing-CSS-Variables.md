@@ -48,7 +48,7 @@ Image boxes are the boxes that contain product images.
 --image-box-padding – The padding of the div which contains the image  
 
 **Product image variables**  
-These variables affect the image of a static product (in the future more products).  
+These variables affect the images of a static product in a single page mode (in the future more products). Applicable from v13.
 --image-border-width - the width of the border around the image. e.g. 1px
 --image-border-color - the color of the border around the image. e.g. #d6d6d6
 
