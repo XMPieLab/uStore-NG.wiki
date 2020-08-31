@@ -1,4 +1,3 @@
-# Different homepage banners for mobile and desktop
 The homepage banner can be set in the theme editor (Store Settings > Customize Theme) and it will be used for desktop and mobile.  
 Being responsive it will have a fixed height (that you can change) and the width will shrink as you get to a smaller screen size, losing details in the sides of the image.  
 If these details are important, you may want to use different images for different screen sizes, especially for desktop and mobile.  
