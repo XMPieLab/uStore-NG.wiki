@@ -88,12 +88,16 @@ In **src\components\Layout\Header\index.js**, add a div with a link immediately 
 ```javascript
 <div className="right-icons">
   <div style={{marginRight: '20px', width: '90px'}}>
-    <Link to={urlGenerator.get({page:'contact-us'})}>
+    <Link to={urlGenerator.get({page:'contact-us', subfolder:'pages'})}>
       <a>CONTACT US</a>
     </Link>
   </div>
 …
 ```
+
+This will create a link to /pages/contact-us.  
+Note that if the page does not require log in, it must be in a subfolder named "pages".  
+If the page requires log in, you can change the folder name or omit it.  
 
 A link is a component which is used to redirect to an internal route in the application.  
 It is imported into the theme from the **$routes** path. The following is the import which already exists in the **index.js** component:
@@ -111,6 +115,10 @@ If you now check your browser, you will see in the header that a "Contact us" li
 ![image](https://user-images.githubusercontent.com/4184783/55028840-645d1a00-5011-11e9-9eea-2db0d4fae437.png)
 
 Click the link to redirect the application to the route given in the link tag above.
+
+### Configuring the page to not require login
+In order to create a page which does not require login
+There are 2 places that require change
 
 ### Training video 
 
