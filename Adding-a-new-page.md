@@ -116,9 +116,7 @@ If you now check your browser, you will see in the header that a "Contact us" li
 
 Click the link to redirect the application to the route given in the link tag above.
 
-### Configuring the page to not require login
-In order to create a page which does not require login
-There are 2 places that require change
+
 
 ### Training video 
 
