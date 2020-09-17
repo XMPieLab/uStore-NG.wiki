@@ -1,4 +1,6 @@
-Adding a new page to a store is a common request and can be easily done using the theme engine.
+A new page can be easily added to a store using the theme engine.  
+The page can be added to a B2B (since version 10.0) or B2C store (since version 13.1).  
+In a B2C store you'd be able to decide whether the new page requires to log in.  
 Pages in the theme can be constructed from a class component or a functional component. Choose the appropriate [component type](https://reactjs.org/docs/components-and-props.html) according to the capabilities that you wish the component to have.  
 
 Let’s create a new “Contact us” page for the theme and add a link to it from another page in the application.  
