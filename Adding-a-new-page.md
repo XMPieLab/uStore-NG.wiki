@@ -110,7 +110,7 @@ This will create a link to /pages/contact-us.
 Note that if the page does not require log in, it must be in a subfolder named "pages".  
 If the page requires log in, you can omit it.  
 
-###Configuring the page to not require login
+### Configuring the page to not require login
 In order to create a page which does not require login you will need to add the following code to the **config.json** file:
 ```javascript
 "customConfigurations": {
