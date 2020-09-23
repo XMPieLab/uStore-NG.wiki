@@ -83,11 +83,11 @@ ContactUs,
 In order to support pages that does not require login, an additional change is required:
 In **src\pages\generic.js** file, go to the render method and change the following command from this:
 ```javascript
-    const pageComponentName = this.getPageComponentName(ctx.page)
+const pageComponentName = this.getPageComponentName(ctx.page)
 ```
 To this:
 ```javascript
-    const pageComponentName = this.getPageComponentName(ctx.page === 'pages' ? ctx.id : ctx.page)
+const pageComponentName = this.getPageComponentName(ctx.page === 'pages' ? ctx.id : ctx.page)
 ```
 
 ### Add a link to the new page  
