@@ -79,6 +79,17 @@ ContactUs,
 }
 ```   
 
+### Supporting pages that does not require login
+In order to support pages that does not require login, an additional change is required:
+In src\pages\generic.js file, go to the render method and change the following command from this:
+```javascript
+    const pageComponentName = this.getPageComponentName(ctx.page)
+```
+To this:
+```javascript
+    const pageComponentName = this.getPageComponentName(ctx.page === 'pages' ? ctx.id : ctx.page)
+```
+
 ### Add a link to the new page  
 Now that the "Contact us" page is ready, let’s add a link to it from another page.
 1. Open the component or page in the application where you’d like to place the link.
@@ -88,7 +99,7 @@ In **src\components\Layout\Header\index.js**, add a div with a link immediately 
 ```javascript
 <div className="right-icons">
   <div style={{marginRight: '20px', width: '90px'}}>
-    <Link to={urlGenerator.get({page:'contact-us', subfolder:'pages'})}>
+    <Link to={urlGenerator.get({page:'pages', id:'contact-us'})}>
       <a>CONTACT US</a>
     </Link>
   </div>
@@ -97,7 +108,22 @@ In **src\components\Layout\Header\index.js**, add a div with a link immediately 
 
 This will create a link to /pages/contact-us.  
 Note that if the page does not require log in, it must be in a subfolder named "pages".  
-If the page requires log in, you can change the folder name or omit it.  
+If the page requires log in, you can omit it.  
+
+###Configuring the page to not require login
+In order to create a page which does not require login you will need to add the following code to the config.json file:
+```javascript
+"customConfigurations": {
+    "nonSecuredPages": [
+      {
+        "url": "/pages/contact-us"
+      },
+    ]
+  },
+```
+
+Without this definition, the page will be accessible only to logged in users.
+
 
 A link is a component which is used to redirect to an internal route in the application.  
 It is imported into the theme from the **$routes** path. The following is the import which already exists in the **index.js** component:
