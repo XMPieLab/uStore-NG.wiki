@@ -79,8 +79,8 @@ ContactUs,
 }
 ```   
 
-### Supporting pages that does not require login
-In order to support pages that does not require login, an additional change is required:
+### Supporting custom pages that do not require login in a B2C storefront
+In order to support custom pages that do not require login, an additional change is required:
 In **src\pages\generic.js** file, go to the render method and change the following command from this:
 ```javascript
 const pageComponentName = this.getPageComponentName(ctx.page)
@@ -110,8 +110,8 @@ This will create a link to /pages/contact-us.
 Note that if the page does not require log in, it must be in a subfolder named "pages".  
 If the page requires log in, you can omit it.  
 
-### Configuring the page to not require login
-In order to create a page which does not require login you will need to add the following code to the **config.json** file:
+### Configuring a custom page to not require login in a B2C storefront
+In order to create a page in a B2C storefront which does not require login, you will need to add the following code to the **config.json** file:
 ```javascript
 "customConfigurations": {
     "nonSecuredPages": [
@@ -122,7 +122,7 @@ In order to create a page which does not require login you will need to add the 
   },
 ```
 
-Without this definition, the page will be accessible only to logged in users.
+Without this definition, the page will be accessible only to logged in users even though the store type is B2C. (All pages in a B2B store are accessible only to logged in users.)
 
 
 A link is a component which is used to redirect to an internal route in the application.  
