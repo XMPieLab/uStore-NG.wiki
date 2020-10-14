@@ -90,6 +90,20 @@ To this:
 const pageComponentName = this.getPageComponentName(ctx.page === 'pages' ? ctx.id : ctx.page)
 ```
 
+### Configuring a custom page to not require login in a B2C storefront
+In order to create a page in a B2C storefront which does not require login, you will need to add the following code to the **config.json** file:
+```javascript
+"customConfigurations": {
+    "nonSecuredPages": [
+      {
+        "url": "/pages/contact-us"
+      },
+    ]
+  },
+```
+
+Without this definition, the page will be accessible only to logged in users even though the store type is B2C. (All pages in a B2B store are accessible only to logged in users.)
+
 ### Add a link to the new page  
 Now that the "Contact us" page is ready, let’s add a link to it from another page.
 1. Open the component or page in the application where you’d like to place the link.
@@ -109,21 +123,6 @@ In **src\components\Layout\Header\index.js**, add a div with a link immediately 
 This will create a link to /pages/contact-us.  
 Note that if the page does not require log in, it must be in a subfolder named "pages".  
 If the page requires log in, you can omit it.  
-
-### Configuring a custom page to not require login in a B2C storefront
-In order to create a page in a B2C storefront which does not require login, you will need to add the following code to the **config.json** file:
-```javascript
-"customConfigurations": {
-    "nonSecuredPages": [
-      {
-        "url": "/pages/contact-us"
-      },
-    ]
-  },
-```
-
-Without this definition, the page will be accessible only to logged in users even though the store type is B2C. (All pages in a B2B store are accessible only to logged in users.)
-
 
 A link is a component which is used to redirect to an internal route in the application.  
 It is imported into the theme from the **$routes** path. The following is the import which already exists in the **index.js** component:
