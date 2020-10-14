@@ -146,4 +146,4 @@ Click the link to redirect the application to the route given in the link tag ab
 
 ### Training video 
 
-For a detailed example, watch the [Adding additional pages](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) video (under **uStore NG Themes**) on the XMPie Campus.
+For a detailed example, watch the [Adding additional pages](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=70ed3ab2-524c-46a6-adf5-92e5609db0d0) video (under **uStore NG Themes**) on the XMPie Campus.
