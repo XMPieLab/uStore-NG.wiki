@@ -97,7 +97,7 @@ In order to create a page in a B2C storefront which does not require login, you 
     "nonSecuredPages": [
       {
         "url": "/pages/contact-us"
-      },
+      }
     ]
   },
 ```
