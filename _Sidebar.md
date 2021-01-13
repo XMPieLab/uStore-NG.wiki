@@ -24,7 +24,7 @@
 
 ### Coding a theme
 **[[uStore library]]**  
-**[[Working with REST API]]** 
+**[[Working with REST API]]**  
 **[[Accessing uStore data]]**  
 **[[Managing custom state]]**   
 **[[Working with localizations]]**  
