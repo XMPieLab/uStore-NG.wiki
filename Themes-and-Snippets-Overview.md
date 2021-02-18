@@ -8,6 +8,7 @@ In this repository you'll find full themes with UX and UI customization, as well
 
 * [Banco De Euro theme](https://github.com/XMPieLab/uStore-NG/wiki/Banco-De-Euro-Theme)
 * [Piece of Cake theme](https://github.com/xmpie-users/uStore-js/wiki/A-Piece-of-Cake-store-theme)
+* [AquaBlue With Footer](https://github.com/xmpie-users/uStore-js/wiki/AquaBlue-With-Footer)
 
 <br>
   
