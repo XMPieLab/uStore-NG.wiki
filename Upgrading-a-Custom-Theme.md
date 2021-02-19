@@ -24,3 +24,7 @@ After installing nodeJS, you may need to rebuild your node-sass package. You can
 ### 
 ### 
 After all changes are updated in the theme, check the updated theme in your development environment. Open the updated theme folder in an IDE and continue as described in [Getting Started > Setting up the environment](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#setting-up-the-environment).
+
+### Training video 
+
+For a detailed example, watch the [Upgrading custom themes](https://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=c5e382d8-dbf4-4a1c-b5ec-eda0f8c5a3d5) video on XMPie Campus.
