@@ -168,6 +168,8 @@ To add the localizationKey to the uStore Localization database, follow these ste
 9. Repeat steps 4-8 for any other languages you will use in uStore admin.
 10. Repeat steps 1-9 for any additional localizationKeys that you add to the config.json file.
 
+NOTE: If the localizationKey field is defined, the displayName or displayText field is ignored and a value is queried from the database. If the localizationKey is not found in the database for the culture used by uStore admin, "[no localization]" will be displayed instead.
+
 # Accessing the CSS Variables in your theme code
 
 If the control is setting a value that you want to use in your CSS files, you can use them easily in the usual way for CSS variables:
