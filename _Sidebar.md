@@ -30,6 +30,7 @@
 **[[Working with localizations]]**  
 **[[General services]]**  
 **[[Adding an external package]]**  
+**[[Customizing the Theme Editor]]**
 **[[Theme tips and tricks]]**
 
 ### Themes and Snippets
