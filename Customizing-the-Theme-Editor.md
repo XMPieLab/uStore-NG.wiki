@@ -205,7 +205,7 @@ Note that there are additional parameters that can be used with the getVariableV
 
 **isImageURL** - (boolean) True or false, is the value an image? Images uploaded with the image-uploader control type will be stored in the assets folder, and setting this parameter to true will correctly apply the required path to the image.
 
-**isURL** - (boolean) True or flase, is the value a URL? When set to true, the function will check for local paths (for example: /product/10 or /group/2 ) and apply the correct prefix for the current theme, store id and culture.
+**isURL** - (boolean) True or false, is the value a URL? When set to true, the function will check for local paths (for example: /product/10 or /category/2 ) and apply the correct prefix for the current theme, store id and culture.
 
 A small code sample showing several examples is below:
 
