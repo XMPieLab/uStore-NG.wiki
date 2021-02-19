@@ -6,7 +6,7 @@ Once a them has been downloaded and extracted, the following file structure is p
 
 * **src folder** – The main source code folder for the React application. 
 
-* **config.json** – The config file of the theme which contains information regarding the theme. Do not modify or remove this file.
+* **config.json** – The config file of the theme which contains information regarding the theme. For more information refer to [Customizing the Theme Editor](https://github.com/XMPieLab/uStore-NG/wiki/Customizing-the-Theme-Editor)
 
 * **thumbnail.png** – The theme’s thumbnail, which is displayed in the uStore Back Office application when uploading the theme or when assigning it to a store. If the default thumbnail is replaced, the file name should be kept as is.
 
