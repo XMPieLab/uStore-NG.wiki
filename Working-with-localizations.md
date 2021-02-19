@@ -104,4 +104,4 @@ Don’t forget, before publishing the theme, that the correct translation should
 
 ### Training video 
 
-For a detailed example, watch the [Localizing Theme text](http://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=5c602f6c-c6a2-487e-ac55-be9b04bfcedf) video (under **uStore NG Themes**) on the XMPie Campus.
+For a detailed example, watch the [Localizing Theme text](https://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=efe4d182-1c95-4de5-99fa-47a7a8fc12ce) video on XMPie Campus.
