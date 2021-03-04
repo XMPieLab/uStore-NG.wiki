@@ -12,17 +12,19 @@ Notes:
 * If you detect changes in the package.json file, copy them as well and then run npm install on the theme project, as described in [Getting Started > Setting up the environment](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#setting-up-the-environment).
 * The config.json file of the upgraded theme includes the theme version. Changes in the config.json file must be copied to the custom theme as well. 
 
-### When upgrading to uStore 12.1 
+### Upgrading the Node.js version
 
-After upgrading your custom theme to version 12.1, you should install nodeJS version 12. Without nodeJS upgrade, the theme will not start, and an error message will be displayed explaining the nodeJS version mismatch.  
-(uStore versions 10.0 to 12.0 are compatible with nodeJS 10, however version 12.1 onward requires nodeJS version 12 and above.)  
+uStore theme development requires a specific version of Node.js to be installed on your development computer: 
 
-nodeJS installation can be downloaded from the [nodeJS website](https://nodejs.org/).
+* uStore v10 to v12 requires Node.js version 10.x. (Any other Node.js version is not supported.)
+* uStore v12.1 and later requires Node.js 12.x. (Any other Node.js version is not supported.)
 
-After installing nodeJS, you may need to rebuild your node-sass package. You can do this by running 'npm rebuild node-sass'.
-### 
-### 
-### 
+If you are upgrading your theme from a version before uStore v12.1 to v12.1 or later, then after upgrading your custom theme as described above, you should install Node.js version 12. Without the Node.js upgrade, the theme will not start, and an error message will be displayed explaining the Node.js version mismatch.  
+
+Node.js installers can be downloaded from the [Node.js website](https://nodejs.org/).
+
+After installing Node.js, you may need to rebuild your node-sass package. You can do this by running 'npm rebuild node-sass'.
+
 After all changes are updated in the theme, check the updated theme in your development environment. Open the updated theme folder in an IDE and continue as described in [Getting Started > Setting up the environment](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#setting-up-the-environment).
 
 ### Training video 
