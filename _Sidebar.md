@@ -21,6 +21,7 @@
 **[[Customizing a skin]]**  
 **[[Modifying CSS variables]]**  
 **[[Editing fonts]]**  
+**[[Adding JavaScript]]**  
 
 ### Coding a theme
 **[[uStore library]]**  
