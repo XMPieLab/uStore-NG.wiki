@@ -167,6 +167,7 @@ To add the localizationKey to the uStore Localization database, follow these ste
 8. Next to CultureID, select one of the languages you will use in uStore Admin. Enter the localized text for the Section Name, or Control Name in that language, and click Save.
 9. Repeat steps 4-8 for any other languages you will use in uStore admin.
 10. Repeat steps 1-9 for any additional localizationKeys that you add to the config.json file.
+11. After adding all the localizationKeys into the database via the uStore admin backoffice, you need to restart IIS to force uStore admin to re-read the  localization. To do this, either reboot the uStore server, or run "iisreset" command in a cmd window on the server.
 
 NOTE: If the localizationKey field is defined, the displayName or displayText field is ignored and a value is queried from the database. If the localizationKey is not found in the database for the culture used by uStore admin, "[no localization]" will be displayed instead.
 
