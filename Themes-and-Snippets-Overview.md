@@ -4,13 +4,15 @@ In this repository you'll find full themes with UX and UI customization, as well
 ## Snippets
 * [Different homepage banners for mobile and desktop](Different-homepage-banners-for-mobile-and-desktop)
 
-## Sample Theme
+## Sample Themes
 
 * [Banco De Euro theme](https://github.com/XMPieLab/uStore-NG/wiki/Banco-De-Euro-Theme)
 * [Piece of Cake theme](https://github.com/xmpie-users/uStore-js/wiki/A-Piece-of-Cake-store-theme)
 * [AquaBlue With Footer](https://github.com/xmpie-users/uStore-js/wiki/AquaBlue-With-Footer)
 
-<br>
+## Themes for sale
+* XMPie Professional Services team has crated several unique and beautiful uStore NG themes which are offered for sale via [XMPie Marketplace.](https://marketplace.xmpie.com/collections/ustore-themes)
+* Each of the PS themes include a form for a newsletter subscription. It was intended that the customer would create a URL to receive the form posts, but in order to make it easier for customers, the PS team also created [this small solution](https://app.box.com/s/ibbqb3vwrctw9kayxelntr421gwtvcpo) to store the subscription information to a uStore database table. Instructions on how to setup the solution are included in the download.
   
 ## Disclaimer
 Note that this repository of themes and snippets is provided by XMPie users and customers. While some XMPie employees may contribute to this repository, it should be noted that:
