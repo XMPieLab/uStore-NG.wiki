@@ -6,7 +6,7 @@ To create a theme package follow these steps:
 
    `Ctrl-C` (type y if needed to approve termination)
 
-   `npm run publish -- name=<themeName> displayName='<displayName>'`
+   `npm run publish -- name=<themeName> displayName="<displayName>"`
 
    Where the parameters are: 
 
