@@ -18,6 +18,7 @@ uStore theme development requires a specific version of Node.js to be installed 
 
 * uStore v10 to v12 requires Node.js version 10.x. (Any other Node.js version is not supported.)
 * uStore v12.1 and later requires Node.js 12.x. (Any other Node.js version is not supported.)
+* If you have upgraded to version 13.4 with patch 1961 and higher or version 14.0 and later, it required node.js 16.3.1 (Any other Node.js version is not supported.)
 
 If you are upgrading your theme from a version before uStore v12.1 to v12.1 or later, then after upgrading your custom theme as described above, you should install Node.js version 12. Without the Node.js upgrade, the theme will not start, and an error message will be displayed explaining the Node.js version mismatch.  
 
