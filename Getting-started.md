@@ -6,7 +6,7 @@ Note that this technology can be used in stores built in version 10.0 and above.
 * A local machine with the Node.js installed.
   * For uStore v10 through v12.0, Node.js [version 10.x](https://nodejs.org/dist/latest-v10.x/) is mandatory.
   * For uStore v12.1 through v13.4, Node.js [version 12.x](https://nodejs.org/dist/latest-v12.x/) is mandatory.
-  * For uStore v14 or later, Node.js [version 16.x](https://nodejs.org/dist/latest-v16.x/) is mandatory.
+  * For uStore v14 or later, Node.js [version 16.3](https://nodejs.org/dist/latest-v16.x/) is mandatory.
 * An Integrated Development Environment (IDE) for theme editing, such as Visual Studio Code, or Notepad++ with Command Prompt.
 
 **uStore prerequisites**
