@@ -1,5 +1,5 @@
 # Tax Webhook
-The following activity diagram shows uStore's communication with the tax webhook.
+The following activity diagram shows uStore's communication with the tax webhook.  
 ...
 
 ## HTTP request to the webhook
