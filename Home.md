@@ -1,9 +1,9 @@
 # uStore NG
 
-uStore NG brings a highly customizabe look and feel.  
+uStore NG brings a highly customizabe storefront look and feel.  
 
 ### uStore NG Themes
-uStore NG theme technology allows tailoting the UI and bahavior to your business requirements using React code.  
+uStore NG theme technology allows tailoring the UI and bahavior to your business requirements using React code.  
 Learn more about **[[uStore NG Themes]]**  
   
 ### uStore NG Extensibility
