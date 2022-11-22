@@ -15,6 +15,7 @@ uStore sends data to the webhook from the stored procedure in JSON format, in th
 The request should have the following headers:  
 * **Content-Type**: application/json
 * **X-Signature**: hashing of the request body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm)
+
 If you have discount information for the order, it is added to the body of the request as follows:
 
 ```
