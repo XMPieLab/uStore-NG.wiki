@@ -19,6 +19,7 @@ which weren't published by XMPie for bug fixes/ versions' upgrade of uStore,
 it's recommended to maintain your own revision build number in the Theme, 
 see query parameter logic "rand" in "...\src\pages\_document.js" file
 
+
 ### Upgrading the Node.js version
 
 uStore theme development requires a specific version of Node.js to be installed on your development computer: 
