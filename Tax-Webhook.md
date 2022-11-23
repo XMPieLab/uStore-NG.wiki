@@ -5,7 +5,8 @@ When the taxation is more complex, you can integrate an external tax service usi
 The webhook gets the order data and returns the correct tax.  
 
 Read more:
-[Tax webhook setup in uStore](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=Presets%2FAdding_a_Tax_Webhook.htm).
+[Adding a tax webhook in uStore](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=Presets%2FAdding_a_Tax_Webhook.htm).
+[Tax webhook sample application](https://downloads.xmpie.net/uStore/uStore15.1_SDK-IOHGRES/SDK/Tax%20Webhok%20Sample%20Application.pdf).
   
 
   
