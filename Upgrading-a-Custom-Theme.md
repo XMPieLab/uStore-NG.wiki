@@ -12,6 +12,13 @@ Notes:
 * If you detect changes in the package.json file, copy them as well and then run npm install on the theme project, as described in [Getting Started > Setting up the environment](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#setting-up-the-environment).
 * The config.json file of the upgraded theme includes the theme version. Changes in the config.json file must be copied to the custom theme as well. 
 
+### Preventing Caching in version 15.1 (patch 3004 and higher)
+
+In case you are upgrading your Custom Theme due to an internal revision changes, 
+which weren't published by XMPie for bug fixes/ versions' upgrade of uStore, 
+it's recommended to maintain your own revision build number in the Theme, 
+see query parameter logic "rand" in "...\src\pages\_document.js" file
+
 ### Upgrading the Node.js version
 
 uStore theme development requires a specific version of Node.js to be installed on your development computer: 
