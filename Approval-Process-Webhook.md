@@ -32,4 +32,16 @@ The response should have the following headers:
 }
 ```
 
+## Error handling
+Error messages can be propagated from the approval process service or the webhook back to uStore. You should return in the response a status code **400 (BadRequest)** and pass the error message in the body as follows:
+```
+{ 
+    "message": "...error message text..." 
+}
+```
+
+## Hashing the body
+uStore hashes the body of the request and sends it in the **X-Signature** header, and expects the webhook to do the same for the body of the response.  
+The hashing is done with the **signatureKey **using **SHA-512** algorithm.
+
 
