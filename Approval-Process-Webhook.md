@@ -51,6 +51,6 @@ Error messages can be propagated from the approval process service or the webhoo
 
 ## Hashing the body
 uStore hashes the body of the request and sends it in the **X-Signature** header, and expects the webhook to do the same for the body of the response.  
-The hashing is done with the **signatureKey **using **SHA-512** algorithm.
+The hashing is done with the **signatureKey** using **SHA-512** algorithm.
 
 
