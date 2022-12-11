@@ -2,4 +2,8 @@
 
 The following activity diagram shows uStore's communication with the approval process webhook.  
 
-![](![](https://github.com/XMPieLab/uStore-NG/blob/master/wiki-images/ApprovalProcess.png))
+![](https://github.com/XMPieLab/uStore-NG/blob/master/wiki-images/ApprovalProcess.png)
+
+
+
+
