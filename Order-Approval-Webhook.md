@@ -12,7 +12,7 @@ Read more:
 
 The following activity diagram shows uStore's communication with the approval process webhook.  
 
-![](https://github.com/XMPieLab/uStore-NG/blob/master/wiki-images/ApprovalProcess.png)
+![](https://github.com/XMPieLab/uStore-NG/blob/master/wiki-images/OrderApprovalDiagram.png)
 
 ## HTTP request to the webhook
 uStore sends data to the webhook from the stored procedure in JSON format, in the body of the HTTP POST request.  
