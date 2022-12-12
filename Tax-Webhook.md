@@ -6,7 +6,8 @@ The webhook gets the order data and returns the correct tax.
 
 Read more:  
 [Adding a tax webhook in uStore](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=Presets%2FAdding_a_Tax_Webhook.htm)  
-[Tax webhook sample application](https://downloads.xmpie.net/uStore/uStore15.1_SDK-IOHGRES/SDK/Tax%20Webhok%20Sample%20Application.pdf)  
+[Tax webhook sample application](https://downloads.xmpie.net/uStore/uStore15.1_SDK-IOHGRES/SDK/SampleExternalServiceAPI.zip)
+[Tax webhook sample application documentation](https://downloads.xmpie.net/uStore/uStore15.1_SDK-IOHGRES/SDK/Tax%20Webhok%20Sample%20Application.pdf)  
   
 The following activity diagram shows uStore's communication with the tax webhook.  
   
