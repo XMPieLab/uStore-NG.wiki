@@ -113,7 +113,7 @@ The request should have the following headers:
          "OrderProduct":{ 
             "@id":"127", 
             "@creationDate":"2022-11-23T11:56:25.927", 
-            "@OutputToken":"3B037BDC-2B70-4C56-86E4-6286CD65C1FC", 
+            "@OutputToken":"3G027ADC-2K70-4C96-83E4-6486CA65C8FH", 
             "Quantities":{ 
                "NumberOfRecipients":"1", 
                "NumberOfCopies":"1", 
