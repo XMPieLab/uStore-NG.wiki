@@ -1,8 +1,8 @@
 # Approval Process Webhook
 
-uStore provides an out-of-the-box order approval process, which is suitable for simple order approval use cases.
-When the order approval is more complex, you can integrate an external order approval process service using the approval process webhook.
-The webhook gets the order data and returns the correct approval group.
+uStore provides out-of-the-box order approval methods, which are suitable for specific order approval use cases.
+When the required order approval cannot be fulfilled by the available methods, you can integrate an external service using the approval process webhook.
+The webhook gets the order data and returns the required approval group for the submitted order.
 
 
 Read more:  
