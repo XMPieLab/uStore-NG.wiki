@@ -10,7 +10,7 @@ Read more:
 ////[Order approval sample application](https://downloads.xmpie.net/uStore/uStore15.1_SDK-IOHGRES/SDK/SampleExternalServiceAPI.zip)    
 [Order approval webhook sample application documentation](https://downloads.xmpie.net/uStore/uStore15.1_SDK-IOHGRES/SDK/Tax%20Webhok%20Sample%20Application.pdf)////
 
-The following activity diagram shows uStore's communication with the approval process webhook.  
+The following activity diagram shows uStore's communication with the order approval webhook.  
 
 ![](https://github.com/XMPieLab/uStore-NG/blob/master/wiki-images/OrderApprovalDiagram.png)
 
