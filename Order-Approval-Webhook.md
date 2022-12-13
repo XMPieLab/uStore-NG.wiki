@@ -20,7 +20,7 @@ The request should have the following headers:
 * **Content-Type**: application/json
 * **X-Signature**: hashing of the request body (the body needs to be hashed with the **signatureKey **using **SHA-512** algorithm).
 
-Example of a request body
+**Example of a request body**
 ```
 { 
    "Order":{ 
