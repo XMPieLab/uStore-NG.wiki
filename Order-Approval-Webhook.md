@@ -18,7 +18,7 @@ The following activity diagram shows uStore's communication with the order appro
 uStore sends data to the webhook from the stored procedure in JSON format, in the body of the HTTP POST request.  
 The request should have the following headers:
 * **Content-Type**: application/json
-* **X-Signature**: hashing of the request body (the body needs to be hashed with the **signatureKey **using **SHA-512** algorithm).
+* **X-Signature**: hashing of the request body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm).
 
 **Example of a request body**
 ```
