@@ -36,12 +36,12 @@ The request should have the following headers:
          "Taxes":{ 
             "@RoundingAmount":"0.00", 
             "@Amount":"0.20", 
-            "Tax":{ 
+            "Tax":[ 
                "@Name":"Regular Tax", 
                "@DisplayName":"Display_Regular Tax", 
                "@Percentage":"20.0", 
                "#text":"0.200000" 
-            } 
+            ] 
          }, 
          "CouponDiscount":{ 
             "@CouponID":"0", 
@@ -84,7 +84,7 @@ The request should have the following headers:
          "AddressReference":"test street 46" 
       }, 
       "Deliveries":{ 
-         "Delivery":{ 
+         "Delivery":[ 
             "Method":"Void", 
             "DeliveryProvider":{ 
                "@id":"6", 
@@ -101,16 +101,16 @@ The request should have the following headers:
             }, 
             "ShippingAddress":null, 
             "DeliveryItems":{ 
-               "DeliveryItem":{ 
+               "DeliveryItem":[ 
                   "@id":"156", 
                   "OrderProductId":"127", 
                   "NumberOfUnits":"1" 
-               } 
+               ] 
             } 
-         } 
+         ] 
       }, 
       "OrderProducts":{ 
-         "OrderProduct":{ 
+         "OrderProduct":[ 
             "@id":"127", 
             "@creationDate":"2022-11-23T11:56:25.927", 
             "@OutputToken":"3B537BKC-2B41-4B22-84F4-6296CE65E1FF", 
@@ -133,7 +133,7 @@ The request should have the following headers:
                } 
             }, 
             "Deliveries":{ 
-               "Delivery":{ 
+               "Delivery":[ 
                   "Method":"Void", 
                   "DeliveryProvider":{ 
                      "@id":"6", 
@@ -143,7 +143,7 @@ The request should have the following headers:
                      "@id":"6", 
                      "#text":"Void" 
                   } 
-               } 
+               ] 
             }, 
             "ProductUnit":{ 
                "@id":"1", 
@@ -168,16 +168,16 @@ The request should have the following headers:
             }, 
             "DialValues":null, 
             "PropertyValues":{ 
-               "PropertyValue":{ 
+               "PropertyValue":[ 
                   "Property":{ 
                      "@id":"10054", 
                      "@externalId":"", 
                      "DisplayName":"Base" 
                   }, 
                   "Value":"" 
-               } 
+               ] 
             } 
-         } 
+         ] 
       }, 
       "Clearing":{ 
          "@type":"Invoice", 
@@ -188,7 +188,7 @@ The request should have the following headers:
       "CustomerNoteToApprover":"Please approve the order", 
       "CustomConfig":"true;10065" 
    } 
-} 
+}
 ```
 
 ## HTTP response from the webhook
