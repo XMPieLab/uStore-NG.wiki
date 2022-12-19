@@ -1,7 +1,7 @@
 # Order Approval Webhook
 
 uStore provides out-of-the-box order approval methods, which are suitable for specific order approval use cases.
-When the required order approval cannot be fulfilled by the available methods, you can integrate an external service using the approval process webhook.
+When the required order approval cannot be fulfilled by the available methods, you can integrate an external service using the order approval webhook.
 The webhook gets the order data and returns the required approval group for the submitted order.
 
 
@@ -214,7 +214,7 @@ The response should have the following headers:
 ```
 
 ## Error handling
-Error messages can be propagated from the approval process service or the webhook back to uStore. You should return in the response a status code **400 (BadRequest)** and pass the error message in the body as follows:
+Error messages can be propagated from the order approval service or the webhook back to uStore. You should return in the response a status code **400 (BadRequest)** and pass the error message in the body as follows:
 ```
 { 
     "message": "...error message text..." 
