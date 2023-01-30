@@ -8,7 +8,7 @@ The webhook gets the order data and returns the required approval group for the 
 Read more:  
 [Setting up an order approval process in uStore](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=StoreSetup%2FSetting_Up_an_Order_Approval_Process_for_a_Store.htm)  
 ////[Order approval sample application](https://downloads.xmpie.net/uStore/uStore15.1_SDK-IOHGRES/SDK/SampleExternalServiceAPI.zip)    
-[Order approval webhook sample application documentation](https://downloads.xmpie.net/uStore/uStore15.1_SDK-IOHGRES/SDK/Tax%20Webhok%20Sample%20Application.pdf)////
+[Order approval webhook sample application documentation](https://downloads.xmpie.net/uStore/uStore15.2_SDK-A62GR7/SDK/Order%20Approval%20Webhok%20Sample%20Application.pdf)////
 
 The following activity diagram shows uStore's communication with the order approval webhook.  
 
