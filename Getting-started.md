@@ -40,7 +40,8 @@ Note that this technology can be used in stores built in version 10.0 and above.
 
    The theme will be compiled with no errors.
 
-   **NOTE**: `<uStoreServerUrl>` is the full URL to the server containing the protocol and the external domain or server IP, e.g. http://uStoreServer/  or http://216.58.216.164/. During the development process only, the protocol must be set as "http", therefore, the store should be defined as "Not Secured" (it's recommend to have a staging server or a testing store).
+   **NOTE**: `<uStoreServerUrl>` is the full URL to the server containing the protocol and the external domain or server IP, e.g. http://uStoreServer/  or http://216.58.216.164/. 
+During the development process only, the protocol must be set as "http", therefore, the store should be defined as "Not Secured" (it's recommend to have a staging server or a testing store).
 
 6. Open a browser and in the address line type the following URL: 
 
