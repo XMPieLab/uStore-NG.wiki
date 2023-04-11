@@ -17,10 +17,13 @@ The following activity diagram shows uStore's communication with the manufacture
 uStore sends data to the webhook from the stored procedure in JSON format, in the body of the HTTP POST request.  
 The request should have the following headers:  
 * **Content-Type**: application/json
-* **X-Signature**: hashing of the request body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm)
+* **X-Signature**: hashing of the request body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm)  
+
+Optional headers:  
+* **Accept-Language**: culture code of current culture, i.e. en-US or fr-FR.
 
 ## HTTP response from the webhook
-The webhook returns data with the manufacturer and order ID in JSON format.  
+The webhook returns data with the manufacturer per order item in JSON format.  
 The response should have the following headers:
 * **Content-Type**: application/json
 * **X-Signature**: hashing of the response body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm)
@@ -99,7 +102,7 @@ The response should have the following headers:
 ```
 
 ## Error handling
-Error messages can be propagated from the tax service or the webhook back to uStore.  
+Error messages can be propagated from the webhook back to uStore.  
 You should return in the response a status code **400 (BadRequest)** and pass the error message in the body as follows:  
 ```
 { 
