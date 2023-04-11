@@ -20,7 +20,7 @@ The request should have the following headers:
 * **X-Signature**: hashing of the request body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm)  
 
 Optional headers:  
-* **Accept-Language**: culture code of current culture, i.e. en-US or fr-FR.
+* **Accept-Language**: culture code of current culture, i.e. **en-US** or **fr-FR**.
 
 ## HTTP response from the webhook
 The webhook returns data with the manufacturer per order item in JSON format.  
@@ -108,7 +108,8 @@ You should return in the response a status code **400 (BadRequest)** and pass th
 { 
     "message": "...error message text..." 
 } 
-```
+```  
+The language of the error message may depend on the culture code from the **Accept-Language** header of the webhook HTTP request.
 
 ## Hashing the body
 uStore hashes the body of the request and sends it in the **X-Signature** header, and expects the webhook to do the same for the body of the response.  
