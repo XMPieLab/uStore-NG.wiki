@@ -42,7 +42,7 @@
 
 ## uStore NG Extensibility
 **[[Tax Webhook]]**  
-**[[Order Approval Webhook]]**
+**[[Order Approval Webhook]]**  
 **[[Manufacturer Webhook]]**  
 
 ## 3D Visualization
