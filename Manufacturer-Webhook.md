@@ -33,28 +33,8 @@ The response should have the following headers:
 **Description of a response body**  
 ```
 {
-    "TotalTax": <number>,
-    "Taxes": [
-        {
-            "Name": <string>,
-            "DisplayName": <string>,
-            "Percentage": <number>,
-            "TaxID": <number>,
-            "TaxAmount": <number>
-        }
-    ],
-    "TaxItems": [
-        {
-            "OrderItemID": <number>,
-            "OrderItemTaxes": [
-                {
-                    "TaxID": <number>,
-                    "TaxAmount": <number>
-                }
-            ],
-            "TaxAmount": <number>
-        }
-    ]
+   "3087":"2",
+   "3088":"1"
 }
 ```
   
