@@ -30,13 +30,6 @@ The response should have the following headers:
 * **Content-Type**: application/json
 * **X-Signature**: hashing of the response body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm)
 
-**Example of a response body**  
-```
-{
-   "3087":"2",
-   "3088":"1"
-}
-```
   
 **Example of a request body**  
 ```
@@ -319,6 +312,14 @@ The response should have the following headers:
          ]
       }
    }
+}
+```  
+
+**Example of a response body**  
+```
+{
+   "3087":"2",
+   "3088":"1"
 }
 ```
 
