@@ -30,7 +30,7 @@ The response should have the following headers:
 * **Content-Type**: application/json
 * **X-Signature**: hashing of the response body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm)
 
-**Description of a response body**  
+**Example of a response body**  
 ```
 {
    "3087":"2",
