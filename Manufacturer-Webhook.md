@@ -321,7 +321,9 @@ The response should have the following headers:
    "3087":"2",
    "3088":"1"
 }
-```
+```  
+
+This example shows that the manufacturer which is assigned id=2 is responsible for order item id=3087, and manufacturer which is assigned id=1 is responsible for order item id=3088.
 
 ## Error handling
 Error messages can be propagated from the webhook back to uStore.  
