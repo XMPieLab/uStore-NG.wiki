@@ -22,15 +22,8 @@ The request should have the following headers:
 * **X-Signature**: hashing of the request body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm)  
 
 Optional headers:  
-* **Accept-Language**: culture code of current culture, i.e. **en-US** or **fr-FR**.
+* **Accept-Language**: culture code of current culture, i.e. **en-US** or **fr-FR**.  
 
-## HTTP response from the webhook
-The webhook returns data with the manufacturer per order item in JSON format.  
-The response should have the following headers:
-* **Content-Type**: application/json
-* **X-Signature**: hashing of the response body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm)
-
-  
 **Example of a request body**  
 ```
 {
@@ -314,6 +307,12 @@ The response should have the following headers:
    }
 }
 ```  
+
+## HTTP response from the webhook
+The webhook returns data with the manufacturer per order item in JSON format.  
+The response should have the following headers:
+* **Content-Type**: application/json
+* **X-Signature**: hashing of the response body (the body needs to be hashed with the **signatureKey** using **SHA-512** algorithm)
 
 **Example of a response body**  
 ```
