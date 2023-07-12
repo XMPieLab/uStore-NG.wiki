@@ -17,7 +17,7 @@ To enable easy editing of the CSS of both the theme and the skin, uStore introdu
 ## WYSIWYG theme editor  
 uStore NG stores come with a WYSIWYG editor that enables you to customize the theme's look & feel within minutes.  
 Unlike previous versions, you must not edit the CSS directly in uStore's file system. You can now do it all via the WYSIWYG theme editor.  
-Learn about the theme editor in the [online help](https://help.xmpie.com/uStore/v.10.0/Help/en/StoreSetup/Customizing_a_Theme.htm)  
+Learn about the theme editor in the [online help](https://help.xmpie.com/uStore/v.10.0/Help/en/StoreSetup/Customizing_a_Theme.htm).  
 
 ## CSS variables
 uStore NG provides a set of CSS variables that affect various UI elements throughout uStore.  
@@ -38,4 +38,4 @@ The following is the CSS precedence. The higher level (1 is the highest) overrid
 
 ## Widgets
 Widgets are pieces of code that can be added to specific locations in the theme, to allow the storefront to support new functionality (such as footer, promotional text or banner). You can either develop a widget or purchase it from XMPie Professional Services.  
-Learn about widgets in the [online help](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Managing_Store_Widgets.htm)
+Learn about widgets in the [online help](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Managing_Store_Widgets.htm).
