@@ -8,5 +8,5 @@ Services the widget that matches your requirements, and upload it to uStore. You
 will then designate the location (slot) on the storefront page where the widget will
 appear, followed by some configuration of the widget.
 
-Uploading widgets in uStore
+Uploading widgets in uStore  
 Widget sample application
