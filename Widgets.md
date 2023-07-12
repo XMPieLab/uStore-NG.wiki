@@ -9,5 +9,4 @@ will then designate the location (slot) on the storefront page where the widget 
 appear, followed by some configuration of the widget.
 
 Uploading widgets in uStore
-In the Widgets Management page you can upload widgets, to be then associated with
-the theme in the theme editor. 
+Widget sample application
