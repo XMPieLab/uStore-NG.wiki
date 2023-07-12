@@ -1,0 +1,18 @@
+Widgets are pieces of code that can be added to specific locations in the theme, to allow the storefront to support new functionality.
+
+Up until now, in order to enhance the functionality of the AquaBlue theme, you had
+to create a custom theme. For example, footer, promotional text or banner, could
+only be added by creating a custom theme. The Aqua Blue theme now comes with the
+option to add this information in the form of widgets, to be added to designated
+areas in the store. All you must do is connect a widget to a location and set its
+values.
+
+
+Firstly, you will have to develop (LINK TO GITHUB PAGE) or purchase from XMPie Professional
+Services the widget that matches your requirements, and upload it to uStore. You
+will then designate the location (slot) on the storefront page where the widget will
+appear, followed by some configuration of the widget.
+
+
+In the Widgets Management page you can upload widgets, to be then associated with
+the theme in the theme editor. 
