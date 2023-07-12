@@ -9,5 +9,5 @@ will then designate the location (slot) on the storefront page where the widget 
 appear, followed by some configuration of the widget.
 
 Read more:  
-Uploading widgets in uStore  
+[Uploading widgets in uStore](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=Presets%2FManaging_Store_Widgets.htm)  
 [Widget sample application](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip)
