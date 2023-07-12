@@ -10,4 +10,4 @@ appear, followed by some configuration of the widget.
 
 Read more:  
 Uploading widgets in uStore  
-Widget sample application
+[Widget sample application](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip)
