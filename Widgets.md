@@ -10,4 +10,5 @@ appear, followed by some configuration of the widget.
 
 Read more:  
 [Uploading widgets in uStore](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Managing_Store_Widgets.htm)  
-[Widget sample application](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip)
+
+uStore provides a sample text widget, which you can place in any slot and check its appearance: [Widget sample application](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip)
