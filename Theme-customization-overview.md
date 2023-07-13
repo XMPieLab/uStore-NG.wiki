@@ -38,4 +38,4 @@ The following is the CSS precedence. The higher level (1 is the highest) overrid
 
 ## Widgets
 Widgets are pieces of code that can be added to specific locations in the theme, to allow the storefront to support new functionality (such as footer, promotional text or banner). You can either develop a widget or purchase it from XMPie Professional Services.  
-Learn about widgets in the [online help](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Managing_Store_Widgets.htm).
+Learn about widgets in the [online help](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=Presets%2FManaging_Store_Widgets.htm).
