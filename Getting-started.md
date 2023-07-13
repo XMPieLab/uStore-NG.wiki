@@ -30,7 +30,7 @@ Note that this technology can be used in stores built in version 10.0 and above.
 
    All node packages will be installed without errors. You can ignore any warnings.
    
- If you have upgraded to uStore version 13.4 with patch 1961 and higher or version 14.0 and later, it required node.js 16.3.0 (Any other Node.js version is not supported.) **Also please use the command `npm install --legacy-peer-deps` **
+ If you have upgraded to uStore version 13.4 with patch 1961 and higher or version 14.0 and later, it required node.js 16.3.0 (Any other Node.js version is not supported.) **Also** please use the command `npm install --legacy-peer-deps` 
 
 5. Start the application on the local node server, giving the uStore server URL as the parameter where the test store is located and the API calls are directed to. In the terminal type:
 
