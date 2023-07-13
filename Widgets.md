@@ -8,7 +8,7 @@ Services the widget that matches your requirements, and upload it to uStore. You
 will then designate the location (slot) on the storefront page where the widget will
 appear, followed by some configuration of the widget.
 
+uStore provides a sample text widget, which you can place in any slot and check its appearance: [Widget sample application](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip)  
+
 Read more:  
 [Uploading widgets in uStore](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Managing_Store_Widgets.htm)  
-
-uStore provides a sample text widget, which you can place in any slot and check its appearance: [Widget sample application](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip)
