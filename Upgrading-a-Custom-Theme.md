@@ -7,6 +7,7 @@ First, download the out-of-the-box theme from the uStore server, as described in
 Then, choose one of the following options:
 * Update the new version theme which you've just downloaded with the changes from your custom theme and create a new theme suitable for the new version.
 * Use a file comparison tool (such as Beyond Compare) in order to compare the folder of the new theme files with the folder of your own custom theme. Now just copy all the new files, sections and changes from the new theme to your custom theme, without overriding your own changes. All folders should be copied except for: src/.next, node_modules, out and dist. Deleted files can also be deleted from your custom theme, unless used by your custom theme directly. 
+* In V17, NEXT.JS framework was removed, therefore, it's recommended to create a new Theme, based on the latest code and apply the changes from the custom Theme manually
 
 Notes: 
 * If you detect changes in the package.json file, copy them as well and then run npm install on the theme project, as described in [Getting Started > Setting up the environment](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started#setting-up-the-environment).
@@ -27,6 +28,8 @@ uStore theme development requires a specific version of Node.js to be installed 
 * uStore v10 to v12 requires Node.js version 10.x. (Any other Node.js version is not supported.)
 * uStore v12.1 and later requires Node.js 12.x. (Any other Node.js version is not supported.)
 * If you have upgraded to version 13.4 with patch 1961 and higher or version 14.0 and later, it required node.js 16.3.0 (Any other Node.js version is not supported.)
+* uStore v17.0 and later requires Node.js 18.18. (Any other Node.js version is not supported.)
+
 
 If you are upgrading your theme from a version before uStore v12.1 to v12.1 or later, then after upgrading your custom theme as described above, you should install Node.js version 12. Without the Node.js upgrade, the theme will not start, and an error message will be displayed explaining the Node.js version mismatch.  
 
