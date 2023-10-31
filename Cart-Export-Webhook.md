@@ -5,7 +5,7 @@ The Cart Export webhook provides customers with the ability to export cart item 
 Read more:  
 [Configuring the Export webhook in uStore](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=Configuring_the_Cart_Export_Webhook.htm)  
 [Export webhook sample application](https://downloads.xmpie.net/uStore/uStore17.0_SDK-E22UGN/CartExportWebhookSampleAPI.zip)  
-[Export webhook sample application documentation](https://downloads.xmpie.net/uStore/uStore17.0_SDK-E22UGN/Export%20Webhok%20Sample%20Application.pdf)  
+[Export webhook sample application documentation](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/Cart%20Export%20Webhok%20Sample%20Application.pdf)  
 
 The following diagram shows the Cart Export webhook flow:  
 
