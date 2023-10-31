@@ -1,10 +1,11 @@
-# Overview
+# Overview  
+
 The Cart Export webhook provides customers with the ability to export cart item information to an external service for additional processing (backup, analysis, integration with third systems, etc.). The uStore Connect Enterprise store uses the Cart Export webhook to get a URL to the custom checkout page.   
---------
+
 Read more:  
 [Adding a manufacturer webhook in uStore](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=Adding_a_Manufacturer_Webhook.htm)  
-[Manufacturer webhook sample application](https://downloads.xmpie.net/uStore/uStore15.3_SDK-B82KT4/SDK/ManufacturerSampleAPI.zip)  
-[Manufacturer webhook sample application documentation](https://downloads.xmpie.net/uStore/uStore15.3_SDK-B82KT4/SDK/Manufacturer%20Webhok%20Sample%20Application.pdf)  
+[Export webhook sample application](https://downloads.xmpie.net/uStore/uStore17.0_SDK-E22UGN/CartExportWebhookSampleAPI.zip)  
+[Export webhook sample application documentation](https://downloads.xmpie.net/uStore/uStore17.0_SDK-E22UGN/Export%20Webhok%20Sample%20Application.pdf)  
 
 The following diagram shows the Cart Export webhook flow:  
 
