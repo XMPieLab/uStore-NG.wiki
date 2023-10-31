@@ -10,8 +10,10 @@ The following diagram shows the Cart Export webhook flow:
 
 uStore sends data to the webhook in JSON format and uses the URL from store setup, in the body of the HTTP POST request. 
 The request should have the following headers: 
-* Content-Type: application/json 
-* X-Signature: hashing of the request body (the body needs to be hashed with the signatureKey using SHA-512 algorithm)  
+* **Content-Type:** application/json 
+* **X-Signature:** hashing of the request body (the body needs to be hashed with the signatureKey using SHA-512 algorithm)  
  
 uStore hashes the body of the request and sends it in the X-Signature header, and expects the webhook to do the same for the body of the response.  
 The hashing is done with the signatureKey using SHA-512 algorithm.
+
+## Request body
