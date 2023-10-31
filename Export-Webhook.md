@@ -77,3 +77,21 @@ ValidationTypes:
         ProductOptionsChanged = 13  
 } 
 ```
+
+# HTTP response from the webhook 
+The response should have the following headers: 
+* **Content-Type:** application/json 
+* **X-Signature:** hashing of the response body (the body needs to be hashed with the signatureKey using SHA-512 algorithm)  
+
+## Example of a response body 
+```
+{  
+  "externalID": "",  
+  "externalUrl": "",  
+  "redirectUrl": ""  
+}  
+```
+**ExternalID –** ID from the POST request to match data between the request and the response.  
+**ExternalUrl –** URL that is shown after the shopper clicks the “Export” button.  
+**RedirectUrl –** URL for automatic response from uStore to the checkout page.
+
