@@ -5,4 +5,4 @@ The Cart Export webhook provides customers with the ability to export cart item 
 The following diagram shows the Cart Export webhook flow:
 
 
-![](https://github.com/XMPieLab/uStore-NG/blob/master/wiki-images/Export_webhook_diagram.png.png)
+![](https://github.com/XMPieLab/uStore-NG/blob/master/wiki-images/Export_webhook_diagram.png)
