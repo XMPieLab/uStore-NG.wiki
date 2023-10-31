@@ -17,3 +17,63 @@ uStore hashes the body of the request and sends it in the X-Signature header, an
 The hashing is done with the signatureKey using SHA-512 algorithm.
 
 ## Request body
+```
+{ 
+   "user":{ 
+      "id":"", 
+      "email":"" 
+   }, 
+   "store":{ 
+      "id":"", 
+      "name":"" 
+   }, 
+   "list":{ 
+      "id":"", 
+      "externalID":"", 
+      "modificationDate":"", 
+      "lastExportDate":"""items":[ 
+         { 
+            "ID":"", 
+            "product":{ 
+               "ID":"", 
+               "name":"", 
+               "catalogNumber":"" 
+            }, 
+            "nickname":"", 
+            "quantity":0, 
+            "validations":[ 
+               { 
+                  "type":0, 
+                  "level":0, 
+                  "message":"" 
+               } 
+            ] 
+         } 
+      ] 
+   } 
+} 
+ 
+ValidationLevels:  
+{  
+Warning = 1,  
+Error = 2,  
+}  
+ 
+ 
+ValidationTypes:  
+{  
+        InventoryExceeded = 1,  
+        InventoryOutOfStock = 2,  
+        InventoryDelayed = 3,  
+        ProductNotAvailable = 4,  
+        ProductComponentNotAvailable = 5,  
+        MaxUnitsExceeded = 6,  
+        MinUnitsNotReached = 7,  
+        ProductUnitChanged = 8,  
+        MaxUnitsExceededForOrder = 9,  
+        RecipientListModelInvalid = 10,  
+        DeliveryMethodInvalid = 11,  
+        GdprFilesDeleted = 12,  
+        ProductOptionsChanged = 13  
+} 
+```
