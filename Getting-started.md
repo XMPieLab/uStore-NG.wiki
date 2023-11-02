@@ -9,8 +9,7 @@ Note that this technology can be used in stores built in version 10.0 and above.
   * For uStore v13.4 with patch 1961 and higher or v14 or later, Node.js [version 16.3](https://nodejs.org/dist/v16.3.0/) is mandatory.
   * For uStore v17.0  and higher, Node.js [version 18.18](https://nodejs.org/dist/v18.18.2/) is mandatory.
     Please make sure to set the below checkbox
-
-![NodeDefinition](https://github.com/XMPieLab/uStore-NG/assets/18525400/51e01ca6-2953-4ebe-bcec-317238f84269)
+       ![NodeDefinition](https://github.com/XMPieLab/uStore-NG/assets/18525400/51e01ca6-2953-4ebe-bcec-317238f84269)
  
 * An Integrated Development Environment (IDE) for theme editing, such as Visual Studio Code, or Notepad++ with Command Prompt.
 
