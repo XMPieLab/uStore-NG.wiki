@@ -30,6 +30,7 @@ uStore theme development requires a specific version of Node.js to be installed 
 * If you have upgraded to version 13.4 with patch 1961 and higher or version 14.0 and later, it required node.js 16.3.0 (Any other Node.js version is not supported.)
 * uStore v17.0 and later requires Node.js 18.18. (Any other Node.js version is not supported.)
   Please make sure to define the below checkbox
+
 ![NodeDefinition](https://github.com/XMPieLab/uStore-NG/assets/18525400/51e01ca6-2953-4ebe-bcec-317238f84269)
  
 
