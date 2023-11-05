@@ -6,6 +6,6 @@ These are the available extensibility plugins:
 * [[Order Approval Webhook]] - Code a custom order approval workflow and determine whether an order requires approval and to which approval group to assign it.
 * [[Manufacturer Webhook]] - Set a specific manufacturer for each item in the shopping cart using an external service.
 * [[Widgets]] - Add pieces of code that can be added to specific locations in the theme, to allow the storefront to support new functionality.
-* [[Manufacturer Webhook]] - 
+* [[Cart Export Webhook]] - Export cart item information to an external service for additional processing (backup, analysis, integration with third systems, etc.).
 
 
