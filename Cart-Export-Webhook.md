@@ -23,40 +23,42 @@ The hashing is done with the signatureKey using SHA-512 algorithm.
 
 ## Request body
 ```
-{ 
-   "user":{ 
-      "id":"", 
-      "email":"" 
-   }, 
-   "store":{ 
-      "id":"", 
-      "name":"" 
-   }, 
-   "list":{ 
-      "id":"", 
-      "externalID":"", 
-      "modificationDate":"", 
-      "lastExportDate":"""items":[ 
-         { 
-            "ID":"", 
-            "product":{ 
-               "ID":"", 
-               "name":"", 
-               "catalogNumber":"" 
-            }, 
-            "nickname":"", 
-            "quantity":0, 
-            "validations":[ 
-               { 
-                  "type":0, 
-                  "level":0, 
-                  "message":"" 
-               } 
-            ] 
-         } 
-      ] 
-   } 
-} 
+{
+  "user": {
+    "id": "",
+    "email": ""
+  },
+  "store": {
+    "id": "",
+    "name": ""
+  },
+  "list": {
+    "id": "",
+    "externalID": "",
+    "modificationDate": "",
+    "lastExportDate": "",
+    "items": [
+      {
+        "ID": "",
+        "product": {
+          "ID": "",
+          "name": "",
+          "catalogNumber": ""
+        },
+        "nickname": "",
+        "quantity": 0,
+        "validations": [
+          {
+            "type": 0,
+            "level": 0,
+            "message": ""
+          }
+        ]
+      }
+    ]
+  }
+}
+
  
 ValidationLevels:  
 {  
