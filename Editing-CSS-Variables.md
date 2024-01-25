@@ -79,5 +79,5 @@ A few variables control the color of texts. They vary from darker tones to light
 --category-image-height – The height of the div containing the category image  
 --form-input-border-radius – The corner radius of form input controls, e.g. textbox, dropdown  
 --table-scrollbar-color  
---default-font-weight 
+--default-font-weight  
 --text-color-dropdown-menu – The color of the text and icons in the dropdown menu of uStore Connect Enterprise store lists (e.g. Rename, Duplicate) on mobile
