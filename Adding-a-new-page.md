@@ -7,7 +7,7 @@ Let’s create a new “Contact us” page for the theme and add a link to it fr
 1. Create a new file in the **src/routes** folder and name it **ContactUs.js**. Ensure the file name uses Pascal case format. 
 2. Add the following content to the file:
 ```javascript
-import Layout from '../components/Layout'
+import Layout from '../components/layout'
 
 const ContactUs = (props) => {
     return (
@@ -83,11 +83,11 @@ ContactUs,
 In order to support custom pages that do not require login, an additional change is required:
 In **src\src\generic.js** file, go to the render method and change the following command from this:
 ```javascript
-const pageComponentName = this.getPageComponentName(ctx.page)
+const pageComponentName = camelToPascal(dashToCamel(params.page))
 ```
 To this:
 ```javascript
-const pageComponentName = this.getPageComponentName(ctx.page === 'pages' ? ctx.id : ctx.page)
+const pageComponentName = camelToPascal(dashToCamel(params.page === 'pages'? params.id : params.page))
 ```
 
 ### Configuring a custom page to not require login in a B2C storefront
