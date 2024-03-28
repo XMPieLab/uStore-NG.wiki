@@ -5,8 +5,8 @@ You can add these type of JavaScript libraries to your uStore NG Theme by using 
 ### Process
 
 1. Set up your development environment as [described here.](https://github.com/XMPieLab/uStore-NG/wiki/Getting-started)
-2. Download the 3rd party JavaSscript library and add it to the theme in this folder: /src/ustore-internal/static
-3. To add the library into the &lt;head&gt; tag of every page in the uStore Theme, edit this file: /src/pages/_document.js 
+2. Download the 3rd party JavaScript library and add it to the theme in this folder: /src/ustore-internal/static
+3. To add the library into the &lt;head&gt; tag of every page in the uStore Theme, edit this file: /src/public/index.html 
 4. Test your code while in development mode by running the local webserver.
 5. Publish the new theme as [described here.](https://github.com/XMPieLab/uStore-NG/wiki/Publishing-the-theme)
 
