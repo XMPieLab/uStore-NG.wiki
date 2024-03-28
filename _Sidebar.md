@@ -35,7 +35,8 @@
 **[[General services]]**  
 **[[Adding an external package]]**  
 **[[Customizing the Theme Editor]]**<br />
-**[[Theme tips and tricks]]**
+**[[Theme tips and tricks]]**<br />
+**[uStoreProvider Reference](https://github.com/XMPieLab/uStore-NG/wiki/uStoreProvider-UStoreProvider)**
 
 ### Themes and Snippets
 **[Start here](https://github.com/XMPieLab/uStore-NG/wiki/Themes-and-Snippets-Overview)**
