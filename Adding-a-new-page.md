@@ -81,7 +81,7 @@ ContactUs,
 
 ### Supporting custom pages that do not require login in a B2C storefront
 In order to support custom pages that do not require login, an additional change is required:
-In **src\pages\generic.js** file, go to the render method and change the following command from this:
+In **src\src\generic.js** file, go to the render method and change the following command from this:
 ```javascript
 const pageComponentName = this.getPageComponentName(ctx.page)
 ```
