@@ -57,7 +57,9 @@ During the development process only, the protocol must be set as "http", therefo
 
    `devthemename` – The name of the theme that was originally downloaded (the value is case-sensitive so look for the value in the config.json file under "name" key).
 
-   **NOTE**: These parameters should always be present in the URL before logging into the store, in order to have a working development environment. Add them again if you are redirected to the login page during theme development as they will be removed from the URL.
+   **NOTES**: 
+* The port number has changed from 5000 to 3000 due to intersection with Mac used ports.
+* These parameters should always be present in the URL before logging into the store, in order to have a working development environment. Add them again if you are redirected to the login page during theme development as they will be removed from the URL.
 
 7. Log in to the store and check that the homepage is up and running.
 8. Develop the theme on the local environment as you would any other React project.
