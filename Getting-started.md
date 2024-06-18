@@ -47,7 +47,7 @@ During the development process only, the protocol must be set as "http", therefo
 
 6. Open a browser and in the address line type the following URL: 
 
-   `http://localhost:5000/ustore?storeid=<storeID>&devmode=true&devthemename=<themeName>`
+   `http://localhost:3000/ustore?storeid=<storeID>&devmode=true&devthemename=<themeName>`
 
    where the parameters are: 
 
