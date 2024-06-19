@@ -37,14 +37,14 @@ Note that this technology can be used in stores built in version 10.0 and above.
    `npm install --legacy-peer-deps` 
    This is not required for uStore version 17.0 and later.
 
-5. Start the application on the local node server, giving the uStore server URL as the parameter where the test store is located and the API calls are directed to. In the terminal type:
+5. Start the application on the local node server, giving the uStore server URL as the parameter where the test store is located, and the API calls are directed to. In the terminal type:
 
    `npm start -- server=<uStoreServerUrl>`
 
    The theme will compile and you can browse to the local development server. If there are compilation errors, they will be listed in the terminal.
 
    **NOTE**: `<uStoreServerUrl>` is the full URL to the server containing the protocol and the external domain or server IP, e.g. http://uStoreServer/  or http://216.58.216.164/. 
-During the development process for uStore verions before 17.2, the protocol must be set as "http". Therefore, the store should be defined as "Not Secured" (it's recommend to have a staging server or a testing store). If you are developing themes for v17.2 or later, you can use https, but hybrid pages (where .net components are loaded into an iframe) will not be available.
+During the development process for uStore versions before 17.2, the protocol must be set as "http". Therefore, the store should be defined as "Not Secured" (it's recommend to have a staging server or a testing store). If you are developing themes for v17.2 or later, you can use https, but hybrid pages (where .net components are loaded into an iframe) will not be available.
 
 6. Open a browser and in the address line type the following URL: 
 
