@@ -11,7 +11,7 @@ In this repository you'll find full themes with UX and UI customization, as well
 * [AquaBlue With Footer](https://github.com/xmpie-users/uStore-js/wiki/AquaBlue-With-Footer)
 
 ## Themes for sale
-* XMPie Professional Services team has crated several unique and beautiful uStore NG themes which are offered for sale via [XMPie Marketplace.](https://marketplace.xmpie.com/collections/ustore-themes)
+* XMPie Professional Services team has created several unique and beautiful uStore NG themes which are offered for sale via [XMPie Marketplace.](https://marketplace.xmpie.com/collections/ustore-themes)
 * Each of the PS themes include a form for a newsletter subscription. It was intended that the customer would create a URL to receive the form posts, but in order to make it easier for customers, the PS team also created [this small solution](https://app.box.com/s/ibbqb3vwrctw9kayxelntr421gwtvcpo) to store the subscription information to a uStore database table. Instructions on how to setup the solution are included in the download.
   
 ## Disclaimer
