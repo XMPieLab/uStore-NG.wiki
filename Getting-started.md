@@ -33,21 +33,22 @@ Note that this technology can be used in stores built in version 10.0 and above.
 
    All node packages will be installed without errors. You can ignore any warnings.
    
- If you have upgraded to uStore version 13.4 with patch 1961 and higher or version 14.0 and later, it required node.js 16.3.0 (Any other Node.js version is not supported.) **Also please use the command** `npm install --legacy-peer-deps` 
-<br/>**This is not required for uStore version 17.0 and higher**
+   **NOTE:** If you have uStore version 13.4 with patch 1961 and higher or version 14.x, please use the command:
+   `npm install --legacy-peer-deps` 
+   This is not required for uStore version 17.0 and later.
 
-5. Start the application on the local node server, giving the uStore server URL as the parameter where the test store is located and the API calls are directed to. In the terminal type:
+5. Start the application on the local node server, giving the uStore server URL as the parameter where the test store is located, and the API calls are directed to. In the terminal type:
 
    `npm start -- server=<uStoreServerUrl>`
 
-   The theme will be compiled with no errors.
+   The theme will compile and you can browse to the local development server. If there are compilation errors, they will be listed in the terminal.
 
    **NOTE**: `<uStoreServerUrl>` is the full URL to the server containing the protocol and the external domain or server IP, e.g. http://uStoreServer/  or http://216.58.216.164/. 
-During the development process only, the protocol must be set as "http", therefore, the store should be defined as "Not Secured" (it's recommend to have a staging server or a testing store).
+During the development process for uStore versions before 17.2, the protocol must be set as "http". Therefore, the store should be defined as "Not Secured" (it's recommend to have a staging server or a testing store). If you are developing themes for v17.2 or later, you can use https, but hybrid pages (where .net components are loaded into an iframe) will not be available.
 
 6. Open a browser and in the address line type the following URL: 
 
-   `http://localhost:5000/ustore?storeid=<storeID>&devmode=true&devthemename=<themeName>`
+   `http://localhost:3000/ustore?storeid=<storeID>&devmode=true&devthemename=<themeName>`
 
    where the parameters are: 
 
@@ -57,7 +58,9 @@ During the development process only, the protocol must be set as "http", therefo
 
    `devthemename` – The name of the theme that was originally downloaded (the value is case-sensitive so look for the value in the config.json file under "name" key).
 
-   **NOTE**: These parameters should always be present in the URL before logging into the store, in order to have a working development environment. Add them again if you are redirected to the login page during theme development as they will be removed from the URL.
+   **NOTES**: 
+   * The port number has changed from 5000 to 3000 due to intersection with Mac used ports.
+   * These parameters should always be present in the URL before logging into the store, in order to have a working development environment. Add them again if you are redirected to the login page during theme development as they will be removed from the URL.
 
 7. Log in to the store and check that the homepage is up and running.
 8. Develop the theme on the local environment as you would any other React project.

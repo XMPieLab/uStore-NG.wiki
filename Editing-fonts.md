@@ -26,7 +26,9 @@ The font is now changed for the entire application.
 You can also create a font face for a specific part of the application and reference it by using the CSS `font-family` rule with the font name given in the `font-face` declaration:
 
 ```css
-font-family: 'Amita';
+@font-face {
+  font-family: 'Amita';
+}
 ```
 
 Check your browser to see the font changes in the homepage and categories page.
