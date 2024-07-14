@@ -9,7 +9,7 @@ will then designate the location (slot) on the storefront page where the widget 
 appear, followed by some configuration of the widget.
 
 uStore provides a sample text widget, which you can place in any slot and check its appearance.  
-Download [Widget sample application](https://github.com/XMPieLab/uStore-NG/wiki/widget_project_sample.zip) unzip the file and follow the instructions in the README file.
+Download [Widget sample application](https://github.com/XMPieLab/uStore-NG/wiki/widget_project_sample.zip), unzip the file and follow the instructions in the README file.
 
 Read more:  
 [Uploading widgets in uStore](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=Presets%2FManaging_Store_Widgets.htm)  
