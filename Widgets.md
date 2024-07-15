@@ -11,7 +11,7 @@ appear, followed by some configuration of the widget.
 uStore provides a sample text widget, which you can place in any slot and check its appearance.  
 Download the sample project, unzip the file and follow the instructions in the README file.
 
-[Vesion 16 Widget sample application](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip)
+[Vesrion 16 Widget sample application](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip)
 <br/>
 [Version 17.0+ Widget sample application](https://github.com/XMPieLab/uStore-NG/wiki/widget_project_sample_17.2.zip)
 
