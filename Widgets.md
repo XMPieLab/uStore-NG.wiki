@@ -29,6 +29,10 @@ This widget allows you to inject any HTML and CSS into available widget slots. I
 
 The Homepage banner provides an alternative to the built-in homepage banner provided by the theme and includes a carousel function to support multiple images, text styling and three different animations. When using the Homepage Banner widget, you can simply hide the default banner image with this Custom CSS:
 
+```css
+.promotion-item {display:none;}
+```
+
 ![Alt](https://github.com/XMPieLab/uStore-NG/blob/master/wiki-images/HomePageBannerWidgetSample.jpg "Example use of the Homepage Banner Widget")
 
 #### Downloads: 
