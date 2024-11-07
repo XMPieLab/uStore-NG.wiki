@@ -8,7 +8,7 @@ Note that this technology can be used in stores built in version 10.0 and above.
   * For uStore v12.1 through v13.4, Node.js [version 12.x](https://nodejs.org/dist/latest-v12.x/) is mandatory.
   * For uStore v13.4 with patch 1961 and higher or v14 or later, Node.js [version 16.3](https://nodejs.org/dist/v16.3.0/) is mandatory.
   * For uStore v17.0  and higher, Node.js [version 18.18](https://nodejs.org/dist/v18.18.2/) is mandatory.
-    
+  * For uStore v17.2  and higher, Node.js [version 20.18](https://nodejs.org/dist/v20.18.0/) is mandatory.
  
 * An Integrated Development Environment (IDE) for theme editing, such as Visual Studio Code, or Notepad++ with Command Prompt.
 
