@@ -38,7 +38,7 @@ The Homepage banner provides an alternative to the built-in homepage banner prov
 #### Downloads: 
 
 * [Homepage Banner Widget](https://raw.githubusercontent.com/XMPieLab/uStore-NG/refs/heads/master/widgets/HomePageBanner.zip) - upload to uStore Widget Preset to install and use.
-* Homepage Banner SDK (coming soon)
+* [Homepage Banner SDK](https://raw.githubusercontent.com/XMPieLab/uStore-NG/refs/heads/master/widgets/HomePageBanner_sdk.zip) - download, unzip and refer to readme.md file to customize or develop.
 
 ## Featured Products Widget
 
@@ -49,7 +49,7 @@ This widget allows you to select a product group, or a list of separate products
 #### Downloads: 
 
 * [Featured Products Widget](https://raw.githubusercontent.com/XMPieLab/uStore-NG/refs/heads/master/widgets/FeaturedProducts.zip) - upload to uStore Widget Preset to install and use.
-* Featured Products SDK (coming soon)
+* [Featured Products SDK](https://raw.githubusercontent.com/XMPieLab/uStore-NG/refs/heads/master/widgets/FeaturedProducts_sdk.zip) - download, unzip and refer to readme.md file to customize or develop.
 
 ## Featured Widget
 
@@ -59,7 +59,7 @@ The featured widget can display a carousel of boxes that can display an image an
 
 #### Downloads: 
 * [Featured Widget](https://raw.githubusercontent.com/XMPieLab/uStore-NG/refs/heads/master/widgets/Featured.zip) - upload to uStore Widget Preset to install and use.
-* Featured SDK (coming soon)
+* [Featured SDK](https://raw.githubusercontent.com/XMPieLab/uStore-NG/refs/heads/master/widgets/Featured_sdk.zip) - download, unzip and refer to readme.md file to customize or develop.
 
 # Developing custom widgets
 
