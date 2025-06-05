@@ -12,10 +12,4 @@ There are several [[Beta widgets from XMPie]] that provide commonly requested fe
 
 # Developing custom widgets
 
-In addition to the beta sample widgets provided above, you can purchase custom widgets from XMPie Professional Services or [[Develop you own widget]] that matches your exact requirements. You can then upload your widget to uStore, set the location (slot) on the storefront page where your widget will appear, and enter the required configuration.
-
-Note that the links below are to an SDK or project that is used to create a widget. Download the sample project, unzip the file and follow the instructions in the README.md file.
-
-[Version 16 Widget sample application](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip)
-<br/>
-[Version 17.0+ Widget sample application](https://github.com/XMPieLab/uStore-NG/wiki/widget_project_sample_17.2.zip)
+In addition to the beta sample widgets from XMPie provided above, you can purchase custom widgets from XMPie Professional Services or [[Develop you own widget]] that matches your exact requirements. 
