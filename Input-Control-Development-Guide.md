@@ -1,5 +1,3 @@
-# Developing DUC for uStore NG
-
 ### Prerequisites
 * Use node js version 16 and above.
 
