@@ -33,5 +33,5 @@
 * A DUC should be treated as an independent component and should not expect libraries to be present. Install the packages you need to use.
 * DUC parameters will provide only the data that is related to the DUC and not a global model from uStore.
 * For changes to take effect, you need to call `this.props.onChange(newValue)` or `this.props.onBlue(this.props.id, newValue)` in case of focus lost.
-* The DUC should take into account `readonly`, `required`, `disabled` properties to behave correctly and be influenced by the form.
-* The DUC will accept `uiSchema` and `jsonschema` parameters, that describe the configuration and validation of the DUC by the form. See [json-schema.org](https://json-schema.org/) to understand the format.
+* The DUC should take into account the `readonly`, `required`, `disabled` properties to behave correctly and be influenced by the form.
+* The DUC accepts the `uiSchema` and `jsonschema` parameters, that describe the configuration and validation of the DUC by the form. See [json-schema.org](https://json-schema.org/) to understand the format.
