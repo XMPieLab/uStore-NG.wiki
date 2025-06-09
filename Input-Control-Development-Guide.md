@@ -1,9 +1,8 @@
-### Prerequisites
-* Use node js version 16 and above.
+**Prerequisite:** Use node js version 16 and above.
 
-##To develop a DUC follow these steps
+**To develop a custom input control follow these steps:**
 
-1. Create legacy custom DUC in your uStore server.
+1. Create a legacy custom DUC in your uStore server.
 2. Download the ng_duc_project_sample.zip file from [here](http://www.google.com]).
 3. Extract the downloaded zip to a new directory.
 4. In the new directory do `npm install`.
