@@ -24,7 +24,7 @@
    * Change `export default Sample` to `export default NewNameOfDuc`
    * Change `sampleConfig: {}` to the JSON configuration you need to your custom DUC. 
 7. In the terminal, run `npm run build`. When the script is done you will find a ZIP file in `dist` directory. The file should be named **NewClassName.zip**.
-8. Register the new DUC in uStore admin. (TBD tool location)
+8. Register the new DUC in uStore admin (Presets > Input Control Management).
 9. Create a new property in your product and select the new custom DUC.
 10. In the theme directory, start development by running `npm start -- ducbuild=/path/to/duc/directory`
 11. You can now modify the files inside the DUC's directory. Note that when you update, the DUC's files will be compiled but the application will not be reloaded in the browser; you will need to do it manually.
@@ -33,5 +33,5 @@
 1. A DUC should be treated as an independent component and should not expect libraries to be present. Install the packages you need to use.
 2. DUC parameters will provide only the data that is related to the DUC and not a global model from uStore.
 3. For changes to take effect, you need to call `this.props.onChange(newValue)` or `this.props.onBlue(this.props.id, newValue)` in case of focus lost.
-4. The DUC should take into account `readonly`, `required`, `disabled` props to behave correctly and be influenced by the form.
+4. The DUC should take into account `readonly`, `required`, `disabled` properties to behave correctly and be influenced by the form.
 5. The DUC will accept `uiSchema` and `jsonschema` parameters, that describe the configuration and validation of the DUC by the form. See [json-schema.org](https://json-schema.org/) to understand the format.
