@@ -1,11 +1,11 @@
 **Prerequisite:** Use node js version 16 and above.
 
-**To develop a custom input control follow these steps:**
+**To develop a custom input control (also known as **DUC**) follow these steps:**
 
 1. Create a legacy custom DUC in your uStore server.
 2. Download the **ng_duc_project_sample.zip** file from [here](http://www.google.com]).
 3. Extract the downloaded ZIP file into a new directory.
-4. In the new directory, run `npm install`.
+4. In the new directory, run `npm install`
 5. In the new directory, rename **Sample.duc.js** (the name should start with a capital letter and end with the suffix **.duc.js**)
 6. Inside the file, do the following:
    * Change the class name (for examle NewNameOfDuc)
@@ -21,8 +21,8 @@
    * Change `name: 'Sample'` to `name: 'NewNameOfDuc'` (the name should have no spaces)
    * Change `component: Sample` to `component: NewClassName`
    * Change `displayName: 'Sample duc name'` to ` displayName: 'New DUC display name'`. The display name will be display in property edit beside the default DUCs.
-   6. Change `export default Sample` to `export default NewNameOfDuc`
-   7. Change `sampleConfig: {}` to the JSON configuration you need to your custom DUC. 
+   * Change `export default Sample` to `export default NewNameOfDuc`
+   * Change `sampleConfig: {}` to the JSON configuration you need to your custom DUC. 
 7. In the terminal, run `npm run build`. When the script is done you will find a ZIP file in `dist` directory. The file should be named **NewClassName.zip**.
 8. Register the new DUC in uStore admin. (TBD tool location)
 9. Create a new property in your product and select the new custom DUC.
