@@ -1,7 +1,7 @@
 ### Prerequisites
 * Use node js version 16 and above.
 
-###To develop a DUC follow these steps
+##To develop a DUC follow these steps
 
 1. Create legacy custom DUC in your uStore server.
 2. Download the ng_duc_project_sample.zip file from [here](http://www.google.com]).
