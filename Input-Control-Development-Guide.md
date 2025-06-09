@@ -22,7 +22,7 @@
    * Change `component: Sample` to `component: NewClassName`
    * Change `displayName: 'Sample duc name'` to ` displayName: 'New DUC display name'`. The display name will be displayed in property edit beside the default DUCs.
    * Change `export default Sample` to `export default NewNameOfDuc`
-   * Change `sampleConfig: {}` to the JSON configuration you need to your custom DUC. 
+   * Change `sampleConfig: {}` to the JSON configuration you need for your custom DUC. 
 7. In the terminal, run `npm run build`. When the script is done you will find a ZIP file in `dist` directory. The file should be named **NewClassName.zip**.
 8. Register the new DUC in uStore admin (Presets > Input Control Management).
 9. Create a new property in your product and select the new custom DUC.
