@@ -3,7 +3,7 @@
 **To develop a custom input control (also known as **DUC**) follow these steps:**
 
 1. Create a legacy custom DUC in your uStore server.
-2. Download the [Download the ng_duc_project_sample.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/ng_duc_project_sample.zip).
+2. Download the [ng_duc_project_sample.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/ng_duc_project_sample.zip).
 3. Extract the downloaded ZIP file into a new directory.
 4. In the new directory, run `npm install`
 5. In the new directory, rename **Sample.duc.js** (the name should start with a capital letter and end with the suffix **.duc.js**)
