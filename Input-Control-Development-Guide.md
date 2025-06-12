@@ -13,7 +13,7 @@
     ```
     if (typeof window !== 'undefined') {
     window.uStoreDucs = window.uStoreDucs || []
-    window.uStoreDucs.push({ name: 'Sample', component: Sample, displayName: 'Sample duc name' , sampleConfig: {}})
+    window.uStoreDucs.push({ name: 'Sample', component: Sample, displayName: 'Sample duc name' , configSample: {}})
     }
     
     export default Sample
