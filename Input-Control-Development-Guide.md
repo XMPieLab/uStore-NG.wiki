@@ -23,6 +23,8 @@
    * Change `displayName: 'Sample duc name'` to ` displayName: 'New DUC display name'`. The display name will be displayed in property edit beside the default DUCs.
    * Change `export default Sample` to `export default NewNameOfDuc`
    * Change `configSample: {}` to the JSON configuration you need for your custom DUC. 
+   * Change the `thumbnail.png` file to a new image with the sanme name that will be used as a thumbnail for the DUC in the uStore admin.
+
 7. In the terminal, run `npm run build`. When the script is done, you will find a ZIP file in the `dist` directory. The file should be named **NewClassName.zip**.
 8. Register the new DUC in uStore admin (Presets > Input Control Management).
 9. Create a new property in your product and select the new custom DUC.
