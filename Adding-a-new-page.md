@@ -104,6 +104,20 @@ In order to create a page in a B2C storefront which does not require login, you 
 
 Without this definition, the page will be accessible only to logged in users even though the store type is B2C. (All pages in a B2B store are accessible only to logged in users.)
 
+If you are adding multiple pages which should not be secured, duplicate the section like this:
+```javascript
+"customConfigurations": {
+    "nonSecuredPages": [
+      {
+        "url": "/pages/contact-us"
+      },
+      {
+        "url": "/pages/about-us"
+      }
+    ]
+  },
+```
+
 ### Add a link to the new page  
 Now that the "Contact us" page is ready, let’s add a link to it from another page.
 1. Open the component or page in the application where you’d like to place the link.
