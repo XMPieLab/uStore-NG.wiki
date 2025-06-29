@@ -1,6 +1,6 @@
 As of version 25.2, uStore can be used as a web component in external applications when using uStore Connect or uStore Connect Enterprise.
 
-To use uStore as a web component, you need to include the following script in your HTML:
+To use uStore as a web component, include the following script in your HTML:
 
 ```html
 <html>
@@ -33,18 +33,17 @@ You will need to make sure that the following requirements are met:
 3. If you are using npm packages, make sure they are compatible with web components and do not rely on global variables or styles that are not scoped to the component.
 
 ## Running development
-To run the development server, you can use the following command:
+To run the development server, use the following command:
 
 ```bash
 npm start -- server=<url to ustore> wc=1
 ```
-Once the development server is running, you can access the uStore instance in your browser at [http://localhost:3000](http://localhost:3000).
-You will get to a configuration page where you can enter the URL of your uStore instance.
-And a JSON with a list of payloads that will be used for the Rest API calls.
-Click "Save" and then you can use the "Connect to" menu to select the product or store you wish to connect to.
+Once the development server is running, you can access the uStore instance in your browser at [http://localhost:3000](http://localhost:3000).  
+You will get to a configuration page where you can enter the URL of your uStore instance, and a JSON with a list of payloads that will be used for the Rest API calls.  
+Click "Save", and then use the "Connect to" menu to select the product or store you wish to connect to.
 
 ## Building the theme
-Building the theme has not changed, use the following command to build the theme:
+Building the theme has not changed. Use the following command to build the theme:
 
 ```bash
 npm run publish -- name=<name> displayName=<display name>
