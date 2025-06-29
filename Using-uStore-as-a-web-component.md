@@ -1,5 +1,6 @@
+
 ## Using uStore as a web component
-As of version 25.2 uStore can be used as a web component in other applications when using uStore Connect or uStore Connect Enterprise.
+As of version 25.2, uStore can be used as a web component in external applications when using uStore Connect or uStore Connect Enterprise.
 
 To use uStore as a web component, you need to include the following script in your HTML:
 
@@ -26,7 +27,7 @@ The result of the call will be a URL that you can use in the `x-store` component
 When you supply the `url` attribute to the `x-store` component, it will load the uStore instance and display the store in your application.
 
 ## Developing a custom theme that supports web components
-The uStore AquaBlue theme was modified so it would support being used as a web component.
+The uStore AquaBlue theme has been modified to support it being used as a web component.
 If you are developing a custom theme, you can use the AquaBlue theme as a reference. 
 You will need to make sure that the following requirements are met:
 1. The theme must be able to run in a web component context, which means it should not rely on global variables or styles that are not scoped to the component.
