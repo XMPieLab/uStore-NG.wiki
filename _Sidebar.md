@@ -47,7 +47,7 @@
 **[[Manufacturer Webhook]]**  
 **[[Widgets]]**  
 **[[Cart Export Webhook]]**  
-**[[Input Control Development Guide]]**
+**[[Input Control Development Guide]]**  
 **[[Using uStore as a web component]]**
 
 ## 3D Visualization
