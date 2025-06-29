@@ -1,5 +1,3 @@
-
-## Using uStore as a web component
 As of version 25.2, uStore can be used as a web component in external applications when using uStore Connect or uStore Connect Enterprise.
 
 To use uStore as a web component, you need to include the following script in your HTML:
