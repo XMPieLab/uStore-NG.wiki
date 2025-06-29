@@ -48,6 +48,7 @@
 **[[Widgets]]**  
 **[[Cart Export Webhook]]**  
 **[[Input Control Development Guide]]**
+**[[Using uStore as a web component]]**
 
 ## 3D Visualization
 **[3D Product Configuration](https://github.com/XMPieLab/uStore-NG/wiki/uC3D-%E2%80%90-3D-Product-Visualization)**
