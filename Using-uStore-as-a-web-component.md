@@ -20,7 +20,7 @@ To use uStore as a web component, include the following script in your HTML:
 
 Replace `<theme name>` with the name of the theme you are using, and `<url to ustore>` with the URL of your uStore instance.
 
-See the [uStore Connect documentation](https://<ustore url>/uStoreRestAPI/#/SingleSignon/SingleSignon).
+See the uStore Connect documentation at https://<ustore url>/uStoreRestAPI/#/SingleSignon/SingleSignon.
 The result of the call will be a URL that you can use in the `x-store` component.
 When you supply the `url` attribute to the `x-store` component, it will load the uStore instance and display the store in your application.
 
