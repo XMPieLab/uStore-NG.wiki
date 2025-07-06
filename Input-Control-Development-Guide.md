@@ -8,7 +8,7 @@
 4. In the new directory, run `npm install`
 5. In the new directory, rename **Sample.duc.js** (the name should start with a capital letter and end with the suffix **.duc.js**)
 6. Inside the file, do the following:
-   * Change the class name (for examle NewNameOfDuc)
+   * Change the class name (for example NewNameOfDuc)
    * Locate these lines
     ```
     if (typeof window !== 'undefined') {
@@ -26,7 +26,7 @@
    * Change the `thumbnail.png` file to a new image with the sanme name that will be used as a thumbnail for the DUC in the uStore admin.
 
 7. In the terminal, run `npm run build`. When the script is done, you will find a ZIP file in the `dist` directory. The file should be named **NewClassName.zip**.
-8. Register the new DUC in uStore admin (Presets > Input Control Management).
+8. Upload the new DUC in uStore admin (Presets > Input Control Management).
 9. Create a new property in your product and select the new custom DUC.
 10. In the theme directory, start development by running `npm start -- ducbuild=/path/to/duc/directory`
 11. You can now modify the files inside the DUC's directory. Note that when you update, the DUC's files will be compiled but the application will not be reloaded in the browser; you will need to do it manually.
