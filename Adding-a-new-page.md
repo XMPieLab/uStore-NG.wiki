@@ -129,9 +129,9 @@ In **src\components\Layout\Header\index.js**, add a div with a link immediately 
 ```javascript
 <div className="right-icons">
   <div style={{marginRight: '20px', width: '90px'}}>
-    <Link to={urlGenerator.get({page:'pages', id:'contact-us'})}>
+    <LinkAria to={urlGenerator.get({page:'pages', id:'contact-us'})}>
       <a>CONTACT US</a>
-    </Link>
+    </LinkAria>
   </div>
 …
 ```
