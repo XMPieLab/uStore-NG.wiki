@@ -143,7 +143,7 @@ If the page requires log in, you can omit it.
 A link is a component which is used to redirect to an internal route in the application.  
 It is imported into the theme from the **$routes** path. The following is the import which already exists in the **index.js** component:
 ```javascript
-import {Router, Link} from '$routes'
+Import {LinkAria} from '$core-components'
 ```
 
 The link component expects the attribute with the value of the URL to the required route.   
