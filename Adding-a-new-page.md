@@ -84,10 +84,12 @@ In order to support custom pages that do not require login, an additional change
 In **src\src\generic.js** file, go to the render method and change the following command from this:
 ```javascript
 const pageComponentName = camelToPascal(dashToCamel(params.page))
+const getPageComponentName = (page) => {  return camelToPascal(dashToCamel(page))}
 ```
 To this:
 ```javascript
-const pageComponentName = camelToPascal(dashToCamel(params.page === 'pages'? params.id : params.page))
+const pageComponentName = camelToPascal(dashToCamel(params))
+const getPageComponentName = (params) => {  return camelToPascal(dashToCamel(params.page === 'pages'? params.id : params.page))}
 ```
 
 ### Configuring a custom page to not require login in a B2C storefront
