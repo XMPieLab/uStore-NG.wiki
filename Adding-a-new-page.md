@@ -81,7 +81,8 @@ ContactUs,
 
 
 ### Configuring a custom page to not require login in a B2C storefront
-In order to create a page in a B2C storefront which does not require login, you will need to add the following code to the **config.json** file (please make sure to upload the custom theme with this config json before you check the functionality in the DEV env):
+In order to create a page in a B2C storefront which does not require login, you will need to add the following code to the **config.json** file.
+**Please make sure to upload the custom theme with this config json before you check the functionality in the DEV env**.
 ```javascript
 "customConfigurations": {
     "nonSecuredPages": [
