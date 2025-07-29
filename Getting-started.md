@@ -81,4 +81,4 @@ Notice that while developing the new areas of the theme, changes that you make t
 
 ### Training video 
 
-For a detailed example, watch the [Setting up the development environment](https://campus.xmpie.com/e-LearningCourseDetails.aspx?id=b1bdbf95-4c61-468d-b907-2e87a51f78a1&mid=d683f807-d187-4857-abed-992910ca5556) video in XMPie Campus.
+For a detailed example, watch the [Setting up the development environment](https://campus.xmpie.com/eLearning/xmpie-storeflow-training/setting-up-the-development-environment) video in XMPie Campus.
