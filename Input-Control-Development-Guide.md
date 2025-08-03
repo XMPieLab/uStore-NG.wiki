@@ -1,4 +1,4 @@
-**Prerequisite:** Use node js version 16 and above.
+**Prerequisite:** Use node js version 16 and above.  
 **Note:** Download the fully compiled project sample: [ng_duc_project_sample_compiled.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/ng_duc_project_sample_compiled.zip)
 
 **To develop a custom input control (also known as **DUC**) follow these steps:**
