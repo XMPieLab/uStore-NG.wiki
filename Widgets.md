@@ -1,4 +1,4 @@
-Widgets are pieces of code that can be added to specific locations in the uStore theme, to allow the storefront to support new functionality with great felxibility.
+Widgets are pieces of code that can be added to specific locations in the uStore theme, to allow the storefront to support new functionality with great flexibility.
 
 Previously, to enhance the functionality of the AquaBlue theme, you had to create a custom theme. For example, footer, promotional text or banner, could only be added by creating a custom theme. 
 
