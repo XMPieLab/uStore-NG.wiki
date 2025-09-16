@@ -6,6 +6,9 @@ From uStore version 16.1, the AquaBlue theme comes with the option to add these 
 
 Read more about managing widgets in the [uStore user guide](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=Presets%2FManaging_Store_Widgets.htm). Or watch the widget video on [XMPe Campus](https://campus.xmpie.com/eLearning/xmpie-storeflow-training/installing-and-using-widgets).
 
+# Official XMPie widgets
+XMPie provides [official widgets](https://github.com/XMPieLab/uStore-NG/wiki/Official-XMPie-Widgets) for the storefront. These widgets are roduction-ready and supported by XMPie. Download them and use them to customize on your stores.
+
 # Beta widgets from XMPie
 
 There are several [[Beta widgets from XMPie]] that provide commonly requested features to the storefront. These widgets are free to download, use and customize on your stores.
