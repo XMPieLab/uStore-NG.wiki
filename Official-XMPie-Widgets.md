@@ -21,6 +21,7 @@ Widgets listed here are:
 ### Setup Instructions
 
 1. **Download the Widget ZIP and upload to uStore**  
+   - For details, see [widget management in uStore online help](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Managing_Store_Widgets.htm)
 
 2. **Enable in Store Theme**  
    - Go to `Customize Theme` for the relevant store  
