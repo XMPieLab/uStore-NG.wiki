@@ -20,9 +20,9 @@ To use uStore as a web component, include the following script in your HTML:
 
 Replace `<theme name>` with the name of the theme you are using, and `<url to ustore>` with the URL of your uStore instance.
 
-See the uStore Connect documentation at **https://&lt;ustore url&gt;/uStoreRestAPI/#/SingleSignon/SingleSignon**.
-The result of the call will be a URL that you can use in the `x-store` component.
-When you supply the `url` attribute to the `x-store` component, it will load the uStore instance and display the store in your application.
+See the uStore Connect documentation at **https://<ustore url>/uStoreRestAPI/#/SingleSignon/SingleSignon**. 
+The result of the call will be a URL that you can use in the `x-ustore` component. 
+When you supply the `url` attribute to the `x-ustore` component, it will load the uStore instance and display the store in your application.
 
 ## Developing a custom theme that supports web components
 The uStore AquaBlue theme has been modified to support it being used as a web component.
