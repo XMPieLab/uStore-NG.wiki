@@ -2,7 +2,7 @@ As of version 25.2, uStore can be used as a web component in external applicatio
 
 To use uStore as a web component, include the following script in your HTML:
 
-```html
+```
 <html>
   <head>
     <script>window.uStoreConfig = {
@@ -10,11 +10,17 @@ To use uStore as a web component, include the following script in your HTML:
       uStoreRemoteServerUrl: '<url to ustore>',
     }
     window.uStoreDucs = []</script>
-    <script src="<url to ustore>/ustorethemes/<theme name>/static/js/x-store.js"></script>
+    <script crossorigin=""
+		        src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+		<script crossorigin=""
+		        src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+		<script crossorigin="" src="https://cdnjs.cloudflare.com/ajax/libs/prop-types/15.7.2/prop-types.min.js"></script>
+
+    <script defer src="<url to ustore>/ustorethemes/<theme name>/static/js/x-store.js"></script>
   </head>
     <body>
-        <x-store url="<url you got from the uStore Connect Rest API>"></x-store>
-    </body>
+        <x-ustore url="<url you got from the uStore Connect Rest API>"></x-store>
+     </body>
 </html>
 ```
 
