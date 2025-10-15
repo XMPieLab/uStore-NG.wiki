@@ -46,7 +46,7 @@ Widgets listed here are:
 
 ### Documentation
 
-Under construction...
+[Official Adobe Express documentation.](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Setting_Up_Adobe_Express_Widget.htm).
 
 ---
 
