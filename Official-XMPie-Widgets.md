@@ -28,15 +28,22 @@ Widgets listed here are:
    - Under `Widgets`, click `Add Widget`, select **Adobe Express** and assign it to the available slot
 
 3. **Configure settings**  
-   - The settings are in JSON format, and there are only two fields that the admin must fill:
+   - The settings are in JSON format, and the full documentation is available below.
+
+<!--and there are only two fields that the admin must fill:
       - "Adobe API key": Retrieve a free Adobe API key via https://developer.adobe.com/express/ , and make sure that the project name and the field "Public app name" in your approval request are identical.
       - "Adobe app name": Use the exact same value that you entered in the field "Public app name" in your approval request.
+-->
 
 ### Downloads: 
 
+As of November 25, 2025, the Adobe Express widget has been taken down, and it is being re-written to conform with Adobe's additional requirements.
+
+This page will be updated once the new version is available.
+<!--
 * [Adobe Express Widget](https://raw.githubusercontent.com/XMPieLab/uStore-NG/master/widgets/AdobeExpress.zip) - upload to uStore Widget Preset to install and use.
 * [Adobe Express SDK](https://raw.githubusercontent.com/XMPieLab/uStore-NG/master/widgets/AdobeExpress_sdk.zip) - download, unzip and refer to readme.md file to customize or develop.
-
+-->
 ### Developer Notes
 
 - The widget supports customization of button labels and descriptions
