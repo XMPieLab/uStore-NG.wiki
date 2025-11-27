@@ -11,9 +11,15 @@ Widgets listed here are:
 
 ## Adobe Express Widget
 
-**Status**: Production-ready  
+**Status**: <!-- Production-ready  --> On-hold  
 **Compatible with**: uStore 25.3 and above  
 **Purpose**: Enables customers to create or edit designs using Adobe Express directly from the store interface, in Easy Upload products.
+
+### Notice
+As of November 25, 2025, the Adobe Express widget has been taken down, and it is being re-written to conform with Adobe's additional requirements.
+
+This page will be updated once the new version is available.
+
 
 ![Alt](https://github.com/XMPieLab/uStore-NG/blob/master/wiki-images/Adobe_Express_widget_in_storefront_500.png "Example of Adobe Express Widget in uStore storefront")
 
@@ -35,12 +41,9 @@ Widgets listed here are:
       - "Adobe app name": Use the exact same value that you entered in the field "Public app name" in your approval request.
 -->
 
+<!--
 ### Downloads: 
 
-As of November 25, 2025, the Adobe Express widget has been taken down, and it is being re-written to conform with Adobe's additional requirements.
-
-This page will be updated once the new version is available.
-<!--
 * [Adobe Express Widget](https://raw.githubusercontent.com/XMPieLab/uStore-NG/master/widgets/AdobeExpress.zip) - upload to uStore Widget Preset to install and use.
 * [Adobe Express SDK](https://raw.githubusercontent.com/XMPieLab/uStore-NG/master/widgets/AdobeExpress_sdk.zip) - download, unzip and refer to readme.md file to customize or develop.
 -->
