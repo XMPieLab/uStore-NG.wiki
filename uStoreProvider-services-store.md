@@ -76,14 +76,14 @@ Set **state.currentUser** with the user, that is logged-in to the store
 <a name="Store+loadStoreCultures"></a>
 
 ### store.loadStoreCultures() ⇒ [<code>Array.&lt;CultureModel&gt;</code>](#CultureModel)
-Set **state.cultures** with the list of the cultures [CultureModel[]](CultureModel[]), that are set for the store.
+Set **state.cultures** with the list of the cultures <a href="#CultureModel">CultureModel[]</a>, that are set for the store.
 
 **Kind**: instance method of [<code>Store</code>](#Store)  
 **Returns**: [<code>Array.&lt;CultureModel&gt;</code>](#CultureModel) - - list of the cultures  
 <a name="Store+loadStoreCurrencies"></a>
 
 ### store.loadStoreCurrencies() ⇒ [<code>Array.&lt;CurrencyModel&gt;</code>](#CurrencyModel)
-Set **state.currencies** with the list of the currencies [CurrencyModel[]](CurrencyModel[]), that are set for the store.
+Set **state.currencies** with the list of the currencies <a href="#CurrencyModel">CurrencyModel[]</a>, that are set for the store.
 
 **Kind**: instance method of [<code>Store</code>](#Store)  
 **Returns**: [<code>Array.&lt;CurrencyModel&gt;</code>](#CurrencyModel) - - list of the currencies  
