@@ -4,10 +4,7 @@ uStore provides the out-of-the-box tax calculator, which is suitable for simple 
 When the taxation is more complex, you can integrate an external tax service using the tax webhook.  
 The webhook gets the order data and returns the correct tax.  
 
-Read more:  
-[Adding a tax webhook in uStore](https://help.xmpie.com/uStore/Latest/Help/en/index.htm#t=Presets%2FAdding_a_Tax_Webhook.htm)  
-[Tax webhook sample application](https://downloads.xmpie.net/uStore/uStore15.1_SDK-IOHGRES/SDK/SampleExternalServiceAPI.zip)  
-[Tax webhook sample application documentation](https://downloads.xmpie.net/uStore/uStore15.1_SDK-IOHGRES/SDK/Tax%20Webhok%20Sample%20Application.pdf)  
+Eligible customers can contact XMPie Support, and receive the Tax webhook sample application and its documentation. 
   
 The following activity diagram shows uStore's communication with the tax webhook.  
   
