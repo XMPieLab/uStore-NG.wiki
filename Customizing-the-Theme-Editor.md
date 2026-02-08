@@ -171,6 +171,16 @@ To add the localizationKey to the uStore Localization database, follow these ste
 
 NOTE: If the localizationKey field is defined, the displayName or displayText field is ignored and a value is queried from the database. If the localizationKey is not found in the database for the culture used by uStore admin, "[no localization]" will be displayed instead.
 
+You can also set ThemeStringID in the Localization Resources table. Once you do that, you need to add in your custom theme the relevant ThemeStringID to the html, with a call to some translation function. For example:
+
+````{templateUrl && templateUrl.length && <span className="download-instructions">
+    <a className="download-instructions-title" download="template" href={templateUrl}>
+        <DownloadDocumentIcon/>
+        {t('UploadDocument.DownloadInstruction')}
+    </a>
+    </span>}
+````
+
 # Accessing the CSS Variables in your theme code
 
 If the control is setting a value that you want to use in your CSS files, you can use them easily in the usual way for CSS variables:
