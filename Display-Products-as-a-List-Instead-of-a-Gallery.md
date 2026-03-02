@@ -22,61 +22,54 @@ The gallery layout is driven by `.gallery .main` having `flex-wrap: wrap`, which
 Add the following to your store's custom CSS (edit store > Customize Theme > Custom CSS):
 ```css
 /* Product gallery as list */
-.main-content,
-.gallery,
-.gallery .main {
-  box-sizing: border-box;
-}
-
 .gallery .main {
   display: flex;
   flex-direction: column;
   flex-wrap: nowrap;
 }
-
+ 
 .product-item {
   display: flex;
   flex-direction: row;
   align-items: center;
-  width: 100% !important;
-  max-width: 100% !important;
-  padding: 10px 0 !important;
-  border-bottom: 1px solid #e0e0e0;
+  width: 100%;
+  border-bottom: 1px solid var(--color-line);
   box-sizing: border-box;
+gap: 16px;
 }
-
+ 
+.gallery .main > .product-item {
+padding: 10px 0;
+max-width: 100%; 
+}
+ 
 .product-item .image-wrapper {
   flex-shrink: 0;
-  width: 60px !important;
-  height: 60px !important;
-  margin-right: 16px;
+  width: 60px;
+  height: 60px;
 }
-
+ 
 .product-item .image-wrapper img {
   width: 60px !important;
   height: 60px !important;
   object-fit: contain;
 }
-
+ 
 .product-item .product-name {
-  flex: 1;
   max-height: none !important;
 }
-
+ 
 .product-item .product-description {
-  flex: 2;
   max-height: 3em !important;
   overflow: hidden;
-  color: #666;
-  font-size: 0.85em;
-  margin: 0 24px;
+ 
 }
-
+ 
 .product-item .add-to-cart {
   flex-shrink: 0;
   margin-left: auto;
 }
-
+ 
 .product-item .add-to-cart-controls {
   display: flex;
   flex-direction: row;
