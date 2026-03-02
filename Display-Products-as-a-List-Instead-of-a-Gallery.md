@@ -7,12 +7,11 @@ By default, uStore displays products in a gallery (grid) layout. The following C
 ### Before / After
 Before:
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/6f033107-4dad-4e1b-a4f2-6a5cfee7eca0" />
+<kbd><img alt="products-gallery-list-before-800" src="https://github.com/user-attachments/assets/6221c468-a655-4936-af6e-9ea55079583f" /></kbd>
 
 After:
 
-<img width="1000" alt="image" src="https://github.com/user-attachments/assets/5dc5cc06-267f-4243-bd44-9bcf7faf4121" />
-
+<kbd><img alt="products-gallery-list-after-800" src="https://github.com/user-attachments/assets/8b772b28-6f90-46da-b865-fedb15474ea8" /></kbd>
 
 ### The Problem that Needed Solving
 
