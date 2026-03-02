@@ -19,7 +19,7 @@ The gallery layout is driven by `.gallery .main` having `flex-wrap: wrap`, which
 
 ### CSS
 
-Add the following to your store's custom CSS:
+Add the following to your store's custom CSS (edit store > Customize Theme > Custom CSS):
 ```css
 /* Product gallery as list */
 .main-content,
