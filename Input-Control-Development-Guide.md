@@ -3,12 +3,11 @@
 
 **To develop a custom input control (also known as **DUC**) follow these steps:**
 
-1. Create a legacy custom DUC in your uStore server.
-2. Download the [ng_duc_project_sample.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/ng_duc_project_sample.zip)
-3. Extract the downloaded ZIP file into a new directory.
-4. In the new directory, run `npm install`
-5. In the new directory, rename **Sample.duc.js** (the name should start with a capital letter and end with the suffix **.duc.js**)
-6. Inside the file, do the following:
+1. Download the [ng_duc_project_sample.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/ng_duc_project_sample.zip)
+2. Extract the downloaded ZIP file into a new directory.
+3. In the new directory, run `npm install`
+4. In the new directory, rename **Sample.duc.js** (the name should start with a capital letter and end with the suffix **.duc.js**)
+5. Inside the file, do the following:
    * Change the class name (for example NewNameOfDuc)
    * Locate these lines
     ```
@@ -26,11 +25,11 @@
    * Change `configSample: {}` to the JSON configuration you need for your custom DUC. 
    * Change the `thumbnail.png` file to a new image with the sanme name that will be used as a thumbnail for the DUC in the uStore admin.
 
-7. In the terminal, run `npm run build`. When the script is done, you will find a ZIP file in the `dist` directory. The file should be named **NewClassName.zip**.
-8. Upload the new DUC in uStore admin (Presets > Input Control Management).
-9. Create a new property in your product and select the new custom DUC.
-10. In the theme directory, start development by running `npm start -- ducbuild=/path/to/duc/directory`
-11. You can now modify the files inside the DUC's directory. Note that when you update, the DUC's files will be compiled but the application will not be reloaded in the browser; you will need to do it manually.
+6. In the terminal, run `npm run build`. When the script is done, you will find a ZIP file in the `dist` directory. The file should be named **NewClassName.zip**.
+7. Upload the new DUC in uStore admin (Presets > Input Control Management).
+8. Create a new property in your product and select the new custom DUC.
+9. In the theme directory, start development by running `npm start -- ducbuild=/path/to/duc/directory`
+10. You can now modify the files inside the DUC's directory. Note that when you update, the DUC's files will be compiled but the application will not be reloaded in the browser; you will need to do it manually.
 
 ### DUC development guidelines
 * A DUC should be treated as an independent component and should not expect libraries to be present. Install the packages you need to use.
