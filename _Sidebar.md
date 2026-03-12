@@ -42,6 +42,7 @@
 **[Start here](https://github.com/XMPieLab/uStore-NG/wiki/Themes-and-Snippets-Overview)**
 
 ## uStore NG Extensibility
+<!--**[[AI Providers JSON Configuration Examples]]**-->
 **[[Tax Webhook]]**  
 **[[Order Approval Webhook]]**  
 **[[Manufacturer Webhook]]**  
