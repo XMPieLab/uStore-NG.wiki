@@ -1,6 +1,6 @@
 # AI Providers - JSON Configuration Examples
 
-When configuring an AI provider in uStore, you supply a JSON body that defines the model, parameters, and behavior for API requests. uStore automatically injects the end user's prompt into the request at runtime - you do not need to include it in the configuration.
+When configuring an AI provider in uStore, you supply a JSON body that defines the parameters and behavior for API requests. The model is configured separately in the provider settings and does not need to be included in the JSON body. uStore automatically injects the end user's prompt into the request at runtime - you do not need to include it in the configuration.
 
 > **Note**: AI provider APIs evolve frequently. The examples below are a starting point. Always refer to the provider's official documentation for the most current options and parameters.
 
@@ -14,7 +14,6 @@ The user's prompt is injected by uStore as a `{"role": "user"}` message at runti
 
 ```json
 {
-  "model": "gpt-4.1",
   "messages": [
     {
       "role": "system",
@@ -32,7 +31,6 @@ The user's prompt is injected by uStore into the `prompt` field at runtime.
 
 ```json
 {
-  "model": "gpt-image-1",
   "size": "1024x1024",
   "quality": "medium",
   "n": 1
