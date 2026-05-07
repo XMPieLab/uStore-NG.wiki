@@ -39,8 +39,8 @@ The user's prompt is injected by uStore into the `prompt` field at runtime.
 
 ### OpenAI Documentation
 
-- [Chat Completions API Reference](https://platform.openai.com/docs/api-reference/chat)
-- [Image Generation API Reference](https://platform.openai.com/docs/api-reference/images)
+- [Chat Completions API Reference](https://developers.openai.com/api/docs/guides/text)
+- [Image Generation API Reference](https://developers.openai.com/api/docs/guides/images-vision)
 - [Models Overview](https://platform.openai.com/docs/models)
 
 ---
