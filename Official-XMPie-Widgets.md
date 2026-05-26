@@ -27,7 +27,7 @@ This page will be updated once the new version is available. -->
 ### Setup Instructions
 
 1. **Download the Widget ZIP and upload to uStore**  
-   - For details, see [widget management in uStore online help](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Managing_Store_Widgets.htm)
+   - For details regarding installing widgets in uStore, see [widget management in uStore online help](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Managing_Store_Widgets.htm)
 
 2. **Enable in Store Theme**  
    - Go to `Customize Theme` for the relevant store  
@@ -56,7 +56,7 @@ This page will be updated once the new version is available. -->
 
 ### Documentation
 
-[Official Adobe Express uStore widget documentation](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Setting_Up_Adobe_Express_Widget.htm).
+[Official Adobe Express uStore widget documentation, for store set up and for hiding in specific products](https://help.xmpie.com/uStore/Latest/Help/en/Presets/Setting_Up_Adobe_Express_Widget.htm).
 
 ---
 
