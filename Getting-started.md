@@ -44,8 +44,10 @@ Note that this technology can be used in stores built in version 10.0 and above.
 
    The theme will compile and you can browse to the local development server. If there are compilation errors, they will be listed in the terminal.
 
-   **NOTE**: `<uStoreServerUrl>` is the full URL to the server containing the protocol and the external domain or server IP, e.g. http://uStoreServer/  or http://216.58.216.164/. 
-During the development process for uStore versions before 17.2, the protocol must be set as "http". Therefore, the store should be defined as "Not Secured" (it's recommend to have a staging server or a testing store). If you are developing themes for v17.2 or later, you can use https, but hybrid pages (where .net components are loaded into an iframe) will not be available.
+   **NOTE**: `<uStoreServerUrl>` is the full URL to the server, including the protocol and the external domain or server IP, e.g. https://uStoreServer-address.com/ or http://216.58.216.164/ 
+   * **uStore 26.3 or later** — both http and https server URLs are fully supported, so the store can be defined as Secured. API calls are routed through the local dev proxy, so no extra setup is needed. To also run the local dev server itself over HTTPS (required for hybrid pages — where .NET components are loaded into an iframe — when working against an https server), install mkcert and run npm run cert once; the dev server will then automatically start on https://localhost:3000/.                                                 
+   * **uStore 17.2 – 26.2** — you can use https, but hybrid pages will not be available.                                                                                                
+   * **uStore before 17.2** — the protocol must be http, and the store should be defined as "Not Secured" (it is recommended to have a staging server or a testing store).
 
 6. Open a browser and in the address line type the following URL: 
 
