@@ -45,7 +45,7 @@ Note that this technology can be used in stores built in version 10.0 and above.
    The theme will compile and you can browse to the local development server. If there are compilation errors, they will be listed in the terminal.
 
    **NOTE**: `<uStoreServerUrl>` is the full URL to the server, including the protocol and the external domain or server IP, e.g. https://uStoreServer-address.com/ or http://216.58.216.164/ 
-   * **uStore 26.3 or later** — both http and https server URLs are fully supported, so the store can be defined as Secured. API calls are routed through the local dev proxy, so no extra setup is needed. To also run the local dev server itself over HTTPS (required for hybrid pages — where .NET components are loaded into an iframe — when working against an https server), install mkcert and run `npm run cert` once; the dev server will then automatically start on https://localhost:3000/.                                                 
+   * **uStore 26.3 or later** — both http and https server URLs are fully supported, so the store can be defined as Secured. API calls are routed through the local dev proxy, so no extra setup is needed. To also run the local dev server itself over HTTPS (required for hybrid pages — where .NET components are loaded into an iframe — when working against an https server), install mkcert and run `npm run cert` once ([read here](#mkcert-installation-and-first-use) about installation and first use of mkcert); the dev server will then automatically start on https://localhost:3000/.                                                 
    * **uStore 17.2 – 26.2** — you can use https, but hybrid pages will not be available.                                                                                                
    * **uStore before 17.2** — the protocol must be http, and the store should be defined as "Not Secured" (it is recommended to have a staging server or a testing store).
 
@@ -81,6 +81,14 @@ The legacy pages are hosted inside an iframe in the new React pages, so in fact 
 The React areas in the application and their style are entirely controlled by the theme development process. This is not the case for legacy pages. The code of legacy pages cannot be modified and the page style can be controlled only via the existing variables of the theme. 
 
 Notice that while developing the new areas of the theme, changes that you make to variables cannot be seen in legacy pages in the development environment. They will be visible only when you publish the theme and assign it to a store.
+
+### mkcert Installation and First Use
+
+[See here for mkcert installation methods](https://github.com/FiloSottile/mkcert#installation)
+
+Notes:
+1. After installing mkcert, you need to open a new terminal window before running `npm run cert`, so that the updated PATH is picked up.
+2. The first run of npm run cert will ask for elevated permissions (UAC prompt on Windows, password on macOS). This is expected, because mkcert is adding its local certificate authority to the system trust store. This happens only once; after that, `npm start` will automatically serve on https://localhost:3000
 
 ### Training video 
 
