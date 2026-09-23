@@ -15,4 +15,4 @@ There are several [[Beta widgets from XMPie]] that provide commonly requested fe
 
 # Developing custom widgets
 
-In addition to the beta sample widgets from XMPie provided above, you can purchase custom widgets from XMPie Professional Services or [[Develop you own widget]] that matches your exact requirements. 
+In addition to the beta sample widgets from XMPie provided above, you can purchase custom widgets from XMPie Professional Services or [[Develop your own widget]] that matches your exact requirements. 
