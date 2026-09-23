@@ -39,3 +39,5 @@ Changing the user profile icon:
    background-image: url("../assets/<image-file>");
 }
 ```
+
+If your custom CSS stopped working after a uStore upgrade, you should read [[Creating upgrade compatible themes]], and modify your theme accordingly.
