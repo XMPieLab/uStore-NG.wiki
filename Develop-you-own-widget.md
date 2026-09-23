@@ -1,0 +1,1 @@
+This page has moved to [Develop your Own Widget](https://github.com/XMPieLab/uStore-NG/wiki/Develop-your-own-widget)
