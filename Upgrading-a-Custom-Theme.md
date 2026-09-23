@@ -1,4 +1,4 @@
-Before you go on to upgrade your custom theme, you should check that it written with keeping upgrade compatibility in mind. For that matter, you should read [Creating upgrade compatible themes].
+Before you go on to upgrade your custom theme, you should check that it written with keeping upgrade compatibility in mind. For that matter, you should read [[Creating upgrade compatible themes]].
 
 
 When upgrading the uStore server to a new version, you can continue using your custom themes in your live stores since the new uStore versions are backward compatible. 
