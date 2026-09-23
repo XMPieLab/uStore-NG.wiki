@@ -13,8 +13,9 @@ uStore NG technology is present in a few pages and components of the Storefront:
 
 ### uStore NG technology
 Before you start developing a theme you'll need to understand basic concepts:  
-1. Setting up your environment for theme development. See [[Getting started]]  
-2. Locating the files and components you'd like to edit. See [[Theme file structure]]  
-3. Editing static content. See [[Editing HTML content]].  
-4. Coding dynamic content and changing Storefront behavior. See the **Coding a Theme** section  
-5. Reading and writing uStore data using REST API. See [[Working with REST API]]  
+1. Develop your theme to be upgrade compatible. See [[Creating upgrade compatible themes]]  
+2. Setting up your environment for theme development. See [[Getting started]]  
+3. Locating the files and components you'd like to edit. See [[Theme file structure]]  
+4. Editing static content. See [[Editing HTML content]].  
+5. Coding dynamic content and changing Storefront behavior. See the **Coding a Theme** section  
+6. Reading and writing uStore data using REST API. See [[Working with REST API]]  
