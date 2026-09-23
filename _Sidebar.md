@@ -11,6 +11,7 @@
 
 ## Theme development
 **[[Theme development overview]]**  
+**[[Creating upgrade compatible themes]]**  
 **[[Getting started]]**   
 **[[Theme file structure]]**  
 **[[Publishing the theme]]**<br />
