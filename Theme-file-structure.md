@@ -1,4 +1,4 @@
-Once a them has been downloaded and extracted, the following file structure is presented under the root:
+Once a theme has been downloaded and extracted, the following file structure is presented under the root:
 
 * **skin folder** – uStore’s legacy skin files, which have been adapted to support the new theme engine. These files and images are used in uStore's legacy pages, which are contained in an iframe inside the React application theme. 
 
@@ -11,11 +11,11 @@ Once a them has been downloaded and extracted, the following file structure is p
 * **thumbnail.png** – The theme’s thumbnail, which is displayed in the uStore Back Office application when uploading the theme or when assigning it to a store. If the default thumbnail is replaced, the file name should be kept as is.
 
 ## src folder
-This folder contains React components with layout, logic, style and asset files, which together control the UI of the new areas of the application (homepage, header, footer). The src folder structure holds the entire React application, and contains other areas that are either environment specific (React/Next.js) or uStore specific.
+This folder contains React components with layout, logic, style and asset files, which together control the UI of the new areas of the application (homepage, header, footer). The src folder structure holds the entire React application, and contains other areas that are either environment specific (React) or uStore specific.
 
 * **Environment-specific** – These files and folders should not be modified or removed.
 
-   * Folders: .next, node_modules, npm_packages, out, pages.
+   * Folders: node_modules, npm_packages, out, dist.
 
    * All configuration files contained in the root folder. 
 
@@ -25,7 +25,9 @@ This folder contains React components with layout, logic, style and asset files,
 
 * **core-components** – Components which are common to the entire React application and are often repeated in more than one place. Their matching style files (.scss files) are also contained in the folder.
 
-* **localization** – Localization files for each of the out-of-the-box cultures provided with uStore. For details on how to use and modify these files, see [Working with localizations](https://github.com/XMPieLab/uStore-NG/wiki/Working-with-localization).
+* **hooks** – Custom React hooks used by the theme's components.
+
+* **localizations** – Localization files for each of the out-of-the-box cultures provided with uStore. For details on how to use and modify these files, see [Working with localizations](https://github.com/XMPieLab/uStore-NG/wiki/Working-with-localizations).
 
 * **routes** – React components which behave as pages in the application, i.e. they can be accessed through a specific route (URL) in the application.
 
@@ -36,7 +38,21 @@ This folder contains React components with layout, logic, style and asset files,
 * **ustore-internal** – Contains [general services](https://github.com/XMPieLab/uStore-NG/wiki/General-services) and specific behavior, which is internally used in the application. Do not modify or remove this folder.
 
 ## Alias names for theme folders
-Several folders in the theme have alias names: **$assets**, **$core-components**, **$themelocalization**, **$routes**, **$themeservices** (services folder), **$styles**, **$ustoreinternal**. By using alias names we ensure that the folder is accessible from all working environments (development and production). The path to these folders should be constructed using the alias names. 
+Several folders in the theme have alias names. By using alias names we ensure that the folder is accessible from all working environments (development and production). The path to these folders should be constructed using the alias names.
+
+| Alias | Target |
+|---|---|
+| **$assets** | assets folder |
+| **$theme-components** | components folder |
+| **$core-components** | core-components folder |
+| **$themehooks** | hooks folder |
+| **$themelocalization** | localizations folder |
+| **$themepages** | routes folder |
+| **$themeservices** | services folder |
+| **$styles** | styles folder |
+| **$ustoreinternal** | ustore-internal folder |
+| **$features** | features.json |
+| **$routes** | the route list module, not a folder |
 
 Examples of alias name usage:
 
