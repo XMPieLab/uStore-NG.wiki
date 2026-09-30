@@ -1,7 +1,7 @@
 A new page can be easily added to a store using the theme engine.  
 The page can be added to a B2B (since version 10.0) or B2C store (since version 13.1).  
 In a B2C store you'd be able to decide whether the new page requires to log in.  
-Pages in the theme can be constructed from a class component or a functional component. Choose the appropriate [component type](https://reactjs.org/docs/components-and-props.html) according to the capabilities that you wish the component to have.  
+Write pages as [function components](https://react.dev/learn/your-first-component). The theme's own pages are function components, and React hooks cannot be used in [class components](https://react.dev/reference/react/Component).  
 
 Let’s create a new “Contact us” page for the theme and add a link to it from another page in the application.  
 1. Create a new file in the **src/routes** folder and name it **ContactUs.js**. Ensure the file name uses Pascal case format. 
@@ -73,10 +73,12 @@ import './ContactUs.scss'
 …
 import ContactUs from './ContactUs'
 …
-Export default {
+const routes = {
 …
-ContactUs,
+    ContactUs,
 }
+
+export default routes
 ```   
 
 
@@ -119,7 +121,7 @@ In **src\components\Layout\Header\index.js**, add a div with a link immediately 
 <div className="right-icons">
   <div style={{marginRight: '20px', width: '90px'}}>
     <LinkAria to={urlGenerator.get({page:'pages', id:'contact-us'})}>
-      <a>CONTACT US</a>
+      CONTACT US
     </LinkAria>
   </div>
 …
@@ -129,16 +131,15 @@ This will create a link to /pages/contact-us.
 Note that if the page does not require log in, it must be in a subfolder named "pages".  
 If the page requires log in, you can omit it.  
 
-A link is a component which is used to redirect to an internal route in the application.  
-It is imported into the theme from the **$routes** path. The following is the import which already exists in the **index.js** component:
+A link is a component which is used to redirect to an internal route in the application.
+It is imported from the **$core-components** alias. The following import already exists in the **index.js** component:
 ```javascript
-Import {LinkAria} from '$core-components'
+import { LinkAria } from '$core-components'
 ```
 
-The link component expects the attribute with the value of the URL to the required route.   
-Read more about the link component in the [next-routes](https://github.com/fridays/next-routes) page.    
+LinkAria expects the **to** attribute with the value of the URL of the required route, and renders the anchor element itself — do not wrap its children in an `<a>` tag.
 
-The route to a specific page in the application can be automatically generated using the **urlGenerator** uStore service, which is supplied with the theme. The page name to supply is the compatible name of the page in kebab-case (in this example - contact-us will lead to the page named ContactUs in the ContactUs.js file). You can read more about the **urlGenerator** service and its capabilities in [Supplementary services](https://github.com/XMPieLab/uStore-NG/wiki/Supplementary-services).
+The route to a specific page in the application can be automatically generated using the **urlGenerator** uStore service, which is supplied with the theme. The page name to supply is the compatible name of the page in kebab-case (in this example - contact-us will lead to the page named ContactUs in the ContactUs.js file). You can read more about the **urlGenerator** service and its capabilities in [General services](https://github.com/XMPieLab/uStore-NG/wiki/General-services).
 
 If you now check your browser, you will see in the header that a "Contact us" link has been added to the header strip: 
  
