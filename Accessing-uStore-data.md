@@ -9,7 +9,7 @@ Let’s look at an example of a state:
 	cultures:'...', //All cultures defined in the current store  
 	currentCulture:'...', //Culture by which the UI is defined  
 	currencies:'...', //Currencies defined in the current store  
-        currentCurrency:'...', //Currency model by which the UI is displayed  
+  currentCurrency:'...', //Currency model by which the UI is displayed  
 }
 ```
 
@@ -19,31 +19,37 @@ You can access all data models in the state by installing and opening the Redux 
 
 ### Pages vs. components
 **Pages** and **components** are the application’s building blocks. 
-A **page** contains multiple components, and it is the first HTML that is served from the server upon the initial load of the application. A **component** is a [React component](https://reactjs.org/docs/react-component.html) that defines UI and logic.   
+A **page** contains multiple components, and it is the first HTML that is served from the server upon the initial load of the application. A **component** is a [React component](https://react.dev/learn/your-first-component) that defines UI and logic.   
 
 The method of data retrieval differs between a page and a component.  
 
 If you wish to access uStore data, first decide whether to access it from a page or from a component. 
  
-If you wish to access data from a page (located under the **routes** folder), you will be able to access it automatically, as follows:  
+If you wish to access data from a page (located under the **routes** folder), you will be able to access it automatically. Pages receive `state` and `customState` as props:
 
-```javascript 
-const { state: {currentStore, currentUser}} = this.props
+```javascript
+const Home = ({ state, customState }) => {
+  const { currentStore, currentUser } = state
+  ...
+}
 ```
 
-If you wish to access the data from a **component**, you have two options. You can pass props from the parent component, which may already have the data. However, if the required component is a child component located down the components tree, and you don’t want to pass the data through the entire tree, you can use the **withState** [HOC](https://reactjs.org/docs/higher-order-components.html).
+If you wish to access the data from a **component**, you have two options. You can pass props from the parent component, which may already have the data. However, if the required component is a child component located down the components tree, and you don’t want to pass the data through the entire tree, you can use the **withState** [HOC](https://legacy.reactjs.org/docs/higher-order-components.html).
 
 ### Example of state retrieval
-In order to retrieve the state object inside the component:
-* If the component is a [class component ](https://reactjs.org/docs/components-and-props.html): 
-```javascript 
-const {state} = this.props
+In order to retrieve the state object inside a [function component](https://react.dev/learn/your-first-component), take it from the props:
+
+```javascript
+const Price = ({ state }) => {}
 ```
 
-* If thw component is a [functional component](https://reactjs.org/docs/components-and-props.html):
-```javascript 
-const Price = ({props, state}) => {}
+In a [class component](https://react.dev/reference/react/Component), take it from `this.props`:
+
+```javascript
+const { state } = this.props
 ```
+
+Write function components for new code. The theme's own components were migrated to function components, and hooks cannot be used in class components.
 
 All uStore data will be in the state object. For example:
 ```javascript 
@@ -76,6 +82,26 @@ const Price = ({state}) => {
 
 export default withState(Price)
 ```
+
+### Reading the state with a hook
+
+In a function component you can also read the state through the **useUStoreState** hook, without wrapping the component:
+
+```javascript
+import { useUStoreState } from '$ustoreinternal/services/hooks'
+
+const Price = () => {
+  const { currentCurrency, currentCulture } = useUStoreState()
+
+  return (
+    <span>{currentCurrency.Code} - {currentCulture.Code}</span>
+  )
+}
+
+export default Price
+```
+
+The hook and the HOC return the same state object. Use the HOC when the component also needs `customState` as a separate prop, and the hook otherwise.
 
 ### Training video 
 
