@@ -15,13 +15,15 @@ Widgets listed here are:
 **Compatible with**: uStore 26.2 and above  
 **Purpose**: Enables customers to create or edit designs using Adobe Express directly from the store interface, in Easy Upload products.
 
+> **uStore 26.3 (React 19):** the widget package you upload in uStore admin contains no React of its own — it binds to the storefront's React at load time. Widgets installed on 26.2 keep working on 26.3 without being re-uploaded. Only the SDK, which is a source project with its own dependencies, has a separate 26.3 download.
+
 <!-- ### Notice
 As of November 25, 2025, the Adobe Express widget has been taken down, and it is being re-written to conform with Adobe's additional requirements.
 
 This page will be updated once the new version is available. -->
 
 
-![Alt](https://github.com/XMPieLab/uStore-NG/blob/master/wiki-images/Adobe_Express_widget_in_storefront_500.png "Example of Adobe Express Widget in uStore storefront")
+![Alt](https://github.com/XMPieLab/uStore-NG/raw/master/wiki-images/Adobe_Express_widget_in_storefront_500.png "Example of Adobe Express Widget in uStore storefront")
 
 
 ### Setup Instructions
@@ -44,8 +46,15 @@ This page will be updated once the new version is available. -->
 
 ### Downloads: 
 
-* [Adobe Express Widget](https://raw.githubusercontent.com/XMPieLab/uStore-NG/master/widgets/AdobeExpress.zip) - upload to uStore Widget Preset to install and use.
-* [Adobe Express SDK](https://raw.githubusercontent.com/XMPieLab/uStore-NG/master/widgets/AdobeExpress_sdk.zip) - download, unzip and refer to readme.md file to customize or develop.
+* [Adobe Express Widget](https://raw.githubusercontent.com/XMPieLab/uStore-NG/master/widgets/AdobeExpress.zip) - upload to uStore Widget Preset to install and use. Works on uStore 26.2 and above.
+* Adobe Express SDK - download, unzip and refer to readme.md file to customize or develop:
+
+  | uStore version | SDK | Node.js |
+  |---|---|---|
+  | 26.3 and above | [AdobeExpress_sdk_26.3.zip](https://raw.githubusercontent.com/XMPieLab/uStore-NG/master/widgets/AdobeExpress_sdk_26.3.zip) | 24 |
+  | 26.2 and below | [AdobeExpress_sdk.zip](https://raw.githubusercontent.com/XMPieLab/uStore-NG/master/widgets/AdobeExpress_sdk.zip) | 16 and above |
+
+  The 26.3 SDK is a separate download because both the Node floor and the React version changed. See [Develop your own widget](https://github.com/XMPieLab/uStore-NG/wiki/Develop-you-own-widget) for what differs.
 
 ### Developer Notes
 
