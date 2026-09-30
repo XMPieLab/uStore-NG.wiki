@@ -72,7 +72,7 @@ If you need an extension point and no slot exists for it, ask XMPie for a new sl
 | `name` | Internal theme name |
 | `displayName` | Name shown in the Back Office |
 | `uStoreVersion` | The uStore version this theme was built for |
-| `customConfigurations` | Optional, and not present in the shipped `config.json`. Theme-level configuration. Today it holds one setting: `nonSecuredPages`, the theme's own pages that open without login |
+| `customConfigurations` | Optional, and not present in the shipped `config.json`. Theme-level configuration. Today it holds one mandatory setting: `nonSecuredPages`, the theme's own pages that open without login |
 | `customization` | Theme editor controls and widget slot declarations |
 | `features` | Internal. Build-time flags for XMPie's own components. Leave the block exactly as shipped |
 
@@ -115,14 +115,14 @@ Every NG page marks itself in the DOM, so Custom CSS and widgets can target one 
 
 | Attribute | Element | Value |
 |---|---|---|
-| `data-page` | `<body>` | The page name in kebab case: `home`, `category`, `products`, `customization`, `uedit-customization`, and the id of your own pages |
+| `data-page` | `<body>` and the div with `class="layout home"` | The page name in kebab case. For example: `home`, `category`, `products`, `customization`, `uedit-customization`, and the id of your own pages |
 | `data-item-guid` | `<body>` | The GUID of the entity the page shows, on the pages that show one |
 | `data-category-guid` | The layout element | The GUID of the current category, on the category page |
 | `data-product-guid` | The layout element | The GUID of the current product, on the product and customization pages |
 
 The `<body>` attributes are written by the theme shell and are the ones to rely on. The attributes on the layout element come from the base theme's layout component and disappear if you replace that component with your own.
 
-The GUID attributes appear only once the entity has loaded, and all of them are removed when you navigate away.
+These are some basic examples of how the attributes are shown in the page:
 
 ```css
 body[data-page="category"] .my-widget { display: none; }
