@@ -5,7 +5,15 @@ Theme customization of one store does not affect the customization of another st
 
 ## uStore NG HTML structure  
 uStore NG introduces a new store type - uStore NG - which comes with a new homepage, category page, header and footer.  These pages are built using a new frontend technology based on React.js.  
-All other pages (such as cart, checkout) have a header and footer in the new frontend technology, and an iFrame that shows the main content in the old ASP.net technology. More pages will be converted to the new technology in the coming versions.
+The remaining pages have a header and footer in the new frontend technology, and an iFrame that shows the main content in the old ASP.net technology. More pages are converted to the new technology with each version.
+
+Pages still served through the iFrame:
+
+`OrderFinalStep.aspx`, `CheckoutComplete.aspx`, `CheckoutFinal.aspx`, `CheckoutPaymentSubmission.aspx`, `Clearing/UnknownOrder.aspx`, `Customization.aspx`, `CustomMain.aspx`, `EmptyPage.aspx`, `FileSubmission/FileSubmission.aspx`, `OrderApprovalList.aspx`, `OrderDetails.aspx`, `ProductUnavailable.aspx`, `Recipient.aspx`, `SplitShipping/Addresses.aspx`, `SplitShipping/Items.aspx`, `uEditCustomization.aspx`
+
+`ProductProperties.aspx` is also embedded, for the items of a kit product, and `login.aspx` / `logout.aspx` handle the sign-in round trip.
+
+Already converted to the new technology, and no longer served in an iFrame: the cart, order history, product details and recipient lists pages.
 
 The HTML and CSS built with the React.js technology are controlled by the theme, whereas the CSS of the ASP.net content is controlled by the skin, as was the case in previous versions of uStore. The skin files are embedded within the theme. 
 [Read more](https://github.com/XMPieLab/uStore-NG/wiki/Theme-file-structure).
@@ -17,7 +25,7 @@ To enable easy editing of the CSS of both the theme and the skin, uStore introdu
 ## WYSIWYG theme editor  
 uStore NG stores come with a WYSIWYG editor that enables you to customize the theme's look & feel within minutes.  
 Unlike previous versions, you must not edit the CSS directly in uStore's file system. You can now do it all via the WYSIWYG theme editor.  
-Learn about the theme editor in the [online help](https://help.xmpie.com/uStore/v.10.0/Help/en/StoreSetup/Customizing_a_Theme.htm).  
+Learn about the theme editor in the [online help](https://help.xmpie.com/uStore/Latest/Help/en/StoreSetup/Customizing_a_Theme.htm).  
 
 ## CSS variables
 uStore NG provides a set of CSS variables that affect various UI elements throughout uStore.  
