@@ -1,10 +1,23 @@
-XMPie provides a sample Widget SDK which you can download and use as a sample to create your own custom uStore widgets. 
+XMPie provides a sample Widget SDK which you can download and use as a sample to create your own custom uStore widgets.
+
+## Prerequisites
+
+* uStore 26.3 and above: Node.js 24.
+* uStore 17.0 to 26.2: Node.js 16 and above.
+
+**React version:** a widget never bundles its own React. Its build externalizes `react`, `react-dom` and `prop-types` to the globals the storefront publishes, so a widget always runs against the host storefront's React — **19.2.8 on uStore 26.3**, 18.2.0 on 25.2–26.2. Do not add React to your widget's bundle.
+
+## Download
 
 Download and unzip the sample application for your uStore version:
 
-[Version 16 Widget sample application](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip)
-<br/>
-[Version 17.0+ Widget sample application](https://github.com/XMPieLab/uStore-NG/wiki/widget_project_sample_17.2.zip)
+| uStore version | Sample application |
+|---|---|
+| 26.3 and above | [widget_project_sample_26.3.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/widget_project_sample_26.3.zip) |
+| 17.0 to 26.2 | [widget_project_sample_17.2.zip](https://github.com/XMPieLab/uStore-NG/wiki/widget_project_sample_17.2.zip) |
+| 16 | [widget_project_sample.zip](https://downloads.xmpie.net/uStore/uStore16.1_SDK-D11EC3/widget_project_sample.zip) |
+
+The 26.3 sample is a separate download because both the Node floor and the React version changed; one package cannot serve both.
 
 The information below is also provided in the README.md file included in the above zips.
 
@@ -79,6 +92,31 @@ Example:
         |-- styles
             |-- index.widget.css
 ```
+## Upgrading an existing widget project to uStore 26.3
+
+From uStore 26.3 the storefront runs on React 19. A widget package uploaded to uStore contains no React of its own, so a widget built for an earlier version keeps working without being rebuilt. Only the project source needs attention, and only in one place.
+
+`src/index.js` is the standalone development entry — the file that mounts the widget when you run `npm start`. React 19 removed `ReactDOM.render`, so replace it:
+
+```javascript
+// before
+ReactDOM.render(<Widget />, document.getElementById('root'))
+
+// after
+import { createRoot } from 'react-dom/client'
+createRoot(document.getElementById('root')).render(<Widget />)
+```
+
+`src/index.widget.js` — the real widget entry — mounts nothing and does not change.
+
+If a third-party React package in your project declares a peer range ending at React 18, add an `overrides` entry pointing at the project's pinned React rather than installing with `--legacy-peer-deps`, which permits a second React runtime in which every hook throws:
+
+```json
+"overrides": {
+  "some-react-18-package": { "react": "$react", "react-dom": "$react-dom" }
+}
+```
+
 ## Features
 
 ### Installation
@@ -86,7 +124,7 @@ Install with NPM
 
 ```bash
 cd widget_project_sample
-npm Install
+npm install
 ```
 
 ### Local Development
