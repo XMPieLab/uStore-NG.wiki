@@ -13,6 +13,8 @@
 
 The two versions need separate downloads because both the Node floor and the React version changed; one package cannot serve both.
 
+You can find some examples of user-made custom input controls in the [uStore Input Controls page in the uStore JS Wiki](https://github.com/xmpie-users/uStore-js/wiki/uStore-Input-Controls).
+
 **To develop a custom input control (also known as **DUC**) follow these steps:**
 
 1. Download the project sample for your uStore version from the table above.
