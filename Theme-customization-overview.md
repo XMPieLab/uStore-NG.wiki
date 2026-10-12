@@ -52,11 +52,11 @@ Learn about widgets in the [online help](https://help.xmpie.com/uStore/Latest/He
 
 The AquaBlue theme is built to be used with a keyboard and with assistive technology. In the pages built with the new frontend technology (see uStore NG HTML structure below):
 
-- **Keyboard.** All functions can be operated with a keyboard. Tab and Shift+Tab move between links, buttons and fields, and Enter or Space activates the focused one. The focused element always shows a visible focus indicator. [2.1.1, 2.1.2, 2.4.3, 2.4.7]
-- **Screen readers.** Pages have landmark regions (banner, navigation, main and footer), headings, and labelled fields and buttons, so screen reader users can move by landmark or by heading. Status and error messages, such as cart errors, are announced automatically. [1.3.1, 2.4.1, 2.4.6, 4.1.2, 4.1.3]
-- **Zoom and small screens.** Text can be enlarged to 200 percent with browser zoom, and the layout adapts down to a width of 320 CSS pixels, in portrait or landscape. Text spacing can be increased without losing content. [1.3.4, 1.4.4, 1.4.10, 1.4.12]
-- **Nothing to turn on.** The storefront has no accessibility settings of its own. It uses the accessibility features of the shopper's browser and operating system. [5.2]
+- **Keyboard.** All functions can be operated with a keyboard. Tab and Shift+Tab move between links, buttons and fields, and Enter or Space activates the focused one. The focused element always shows a visible focus indicator.
+- **Screen readers.** Pages have landmark regions (banner, navigation, main and footer), headings, and labelled fields and buttons, so screen reader users can move by landmark or by heading. Status and error messages, such as cart errors, are announced automatically.
+- **Zoom and small screens.** Text can be enlarged to 200 percent with browser zoom, and the layout adapts down to a width of 320 CSS pixels, in portrait or landscape. Text spacing can be increased without losing content.
+- **Nothing to turn on.** The storefront has no accessibility settings of its own. It uses the accessibility features of the shopper's browser and operating system.
 
-Customizing a theme can reduce its accessibility. The theme editor does not check color contrast, so after changing colors, fonts or Custom CSS, check that text keeps a contrast ratio of at least 4.5:1 against its background (3:1 for large text). Widgets and custom themes are not covered by this description. [1.4.3]
+Customizing a theme can reduce its accessibility. The theme editor does not check color contrast, so after changing colors, fonts or Custom CSS, check that text keeps a contrast ratio of at least 4.5:1 against its background (3:1 for large text). Widgets and custom themes are not covered by this description.
 
 For the conformance of uStore with each WCAG criterion, see the StoreFlow Accessibility Conformance Report, available from XMPie Support.
