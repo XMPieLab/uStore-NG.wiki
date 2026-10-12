@@ -50,7 +50,7 @@ Learn about widgets in the [online help](https://help.xmpie.com/uStore/Latest/He
 
 ## Accessibility
 
-The AquaBlue theme is built to be used with a keyboard and with assistive technology. In the pages built with the new frontend technology (see uStore NG HTML structure below):
+The AquaBlue theme is built to be used with a keyboard and with assistive technology. In the pages built with the new frontend technology (see uStore NG HTML structure above):
 
 - **Keyboard.** All functions can be operated with a keyboard. Tab and Shift+Tab move between links, buttons and fields, and Enter or Space activates the focused one. The focused element always shows a visible focus indicator.
 - **Screen readers.** Pages have landmark regions (banner, navigation, main and footer), headings, and labelled fields and buttons, so screen reader users can move by landmark or by heading. Status and error messages, such as cart errors, are announced automatically.
