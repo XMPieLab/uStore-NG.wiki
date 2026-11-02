@@ -44,7 +44,7 @@ If there is no new text, there is no need to add the culture to the theme, since
 When adding a new culture to a theme, you must make sure that the required culture is defined in the Backoffice and assigned to the store.    
 
 If the culture is not defined for the store, follow these steps:
-1.	In uStore Backoffice go to **Presets > Localizations**, click **New** and add the required culture. For example Bulgarian-Bulgaria. 
+1.	In uStore Backoffice go to **Global Settings > Localizations**, click **New** and add the required culture. For example Bulgarian-Bulgaria. 
 2.	In the **Cultures Sections** window, click **Resources > Save** and then **Back**. (You can also reach this window by clicking the **Translate** icon in the **Localization – Culture List** window.)
 3.	Open your test store and go to **Store Setup > Appearance** tab and add the culture.
 4.	Click **Save** and **Place Online**.  
@@ -65,7 +65,7 @@ Add the culture to the theme:
 ```
 We’ve used the internal function `t()`, which gets as a parameter the localization key for the requested string to translate.
 
-3.	Create a json file under **src\localizations**, similar to the other culture files. The name of the file should be the culture code of this culture that can be found in the **Presets > Localization** window in the Backoffice. In this example the file name should be **bg-BG.json**. Place the following lines in the file and save it:
+3.	Create a json file under **src\localizations**, similar to the other culture files. The name of the file should be the culture code of this culture that can be found in the **Global Settings > Localization** window in the Backoffice. In this example the file name should be **bg-BG.json**. Place the following lines in the file and save it:
 
 `{
     "Header.Contact_us":"Contact Us bg-BG"
