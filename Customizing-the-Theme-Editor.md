@@ -157,7 +157,7 @@ The localizationKey should be a unique and descriptive value.
 
 To add the localizationKey to the uStore Localization database, follow these steps:
 
-1. Login to uStore admin and go to Presets > System Setup > Localization Resource.
+1. Login to uStore admin and go to Global Settings > System Setup > Localization Resource.
 2. Click Add New.
 3. In the StringID field, enter the localizationKey name exactly as defined in the config.json. Select "AdminApp" as the ApplicationTypeID, and Save.
 4. At the bottom of the list, click the arrow to go to the last page.
