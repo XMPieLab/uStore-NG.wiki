@@ -8,7 +8,7 @@
 
 | uStore version | Project sample | Fully compiled sample |
 |---|---|---|
-| 26.3 and above | [ng_duc_project_sample_26.3.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/ng_duc_project_sample_26.3.zip) | [ng_duc_project_sample_compiled_26.3.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/ng_duc_project_sample_compiled_26.3.zip) |
+| 26.3 and above | [ng_duc_project_sample_26.3.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/ng_duc_project_sample_26.3.zip) | N/A |
 | 26.2 and below | [ng_duc_project_sample.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/ng_duc_project_sample.zip) | [ng_duc_project_sample_compiled.zip](https://github.com/XMPieLab/uStore-NG/raw/master/Assets/ng_duc_project_sample_compiled.zip) |
 
 The two versions need separate downloads because both the Node floor and the React version changed; one package cannot serve both.
